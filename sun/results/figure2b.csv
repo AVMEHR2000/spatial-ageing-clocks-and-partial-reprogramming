@@ -1,0 +1,109 @@
+cell_type,metric,calculated,published,matches
+Neuron-Excitatory,r,0.7858038066824107,0.79,True
+Neuron-Excitatory,low,0.7844565329012868,0.78,True
+Neuron-Excitatory,high,0.7871436637252728,0.79,True
+Neuron-Excitatory,mouse_r,0.9192538870079144,0.92,True
+Neuron-Excitatory,mouse_low,0.8036483880613439,0.80,True
+Neuron-Excitatory,mouse_high,0.9680021086711358,0.97,True
+Neuron-Inhibitory,r,0.7036256379093909,0.70,True
+Neuron-Inhibitory,low,0.7019151085948631,0.70,True
+Neuron-Inhibitory,high,0.7053280510315655,0.71,True
+Neuron-Inhibitory,mouse_r,0.9028665057657214,0.90,True
+Neuron-Inhibitory,mouse_low,0.7666515189925966,0.77,True
+Neuron-Inhibitory,mouse_high,0.9613087064136918,0.96,True
+Neuron-MSN,r,0.8384888754381308,0.84,True
+Neuron-MSN,low,0.8368300366651946,0.84,True
+Neuron-MSN,high,0.840132317694257,0.84,True
+Neuron-MSN,mouse_r,0.945602472033826,0.95,True
+Neuron-MSN,mouse_low,0.8650685318180164,0.87,True
+Neuron-MSN,mouse_high,0.9786206646951002,0.98,True
+Astrocyte,r,0.7362621671767958,0.74,True
+Astrocyte,low,0.7339411042128177,0.73,True
+Astrocyte,high,0.7385660344698142,0.74,True
+Astrocyte,mouse_r,0.8894863226042253,0.89,True
+Astrocyte,mouse_low,0.7371000479621354,0.74,True
+Astrocyte,mouse_high,0.9557919323991696,0.96,True
+Microglia,r,0.8621786398686979,0.86,True
+Microglia,low,0.8600282735789255,0.86,True
+Microglia,high,0.8642983805615109,0.86,True
+Microglia,mouse_r,0.9572956924090147,0.96,True
+Microglia,mouse_low,0.8931222503958027,0.89,True
+Microglia,mouse_high,0.9832773423825627,0.98,True
+Oligodendrocyte,r,0.8465420797575967,0.85,True
+Oligodendrocyte,low,0.8453611142796039,0.85,True
+Oligodendrocyte,high,0.847714770564263,0.85,True
+Oligodendrocyte,mouse_r,0.9506792183687345,0.95,True
+Oligodendrocyte,mouse_low,0.8771868174359092,0.88,True
+Oligodendrocyte,mouse_high,0.9806465816075982,0.98,True
+OPC,r,0.8066413945793802,0.81,True
+OPC,low,0.8029742508885546,0.80,True
+OPC,high,0.8102474669367049,0.81,True
+OPC,mouse_r,0.9271204659044167,0.93,True
+OPC,mouse_low,0.8217315455064685,0.82,True
+OPC,mouse_high,0.9711907481964935,0.97,True
+Endothelial,r,0.8150263218999225,0.82,True
+Endothelial,low,0.8131367109914444,0.81,True
+Endothelial,high,0.816898754227342,0.82,True
+Endothelial,mouse_r,0.915468527300162,0.92,True
+Endothelial,mouse_low,0.7950222813957156,0.80,True
+Endothelial,mouse_high,0.966462120256888,0.97,True
+Pericyte,r,0.8544087615333122,0.85,True
+Pericyte,low,0.8512291258519239,0.85,True
+Pericyte,high,0.8575256699455307,0.86,True
+Pericyte,mouse_r,0.9595934767625723,0.96,True
+Pericyte,mouse_low,0.8986942867667357,0.90,True
+Pericyte,mouse_high,0.9841884292966943,0.98,True
+VSMC,r,0.7666188365920192,0.77,True
+VSMC,low,0.7598645470591969,0.76,True
+VSMC,high,0.7732076305355675,0.77,True
+VSMC,mouse_r,0.9279581056225151,0.93,True
+VSMC,mouse_low,0.8236696391142032,0.82,True
+VSMC,mouse_high,0.9715293500320853,0.97,True
+VLMC,r,0.5783553476081463,0.58,True
+VLMC,low,0.5705398539495712,0.57,True
+VLMC,high,0.5860660979253678,0.59,True
+VLMC,mouse_r,0.9045232818610902,0.90,True
+VLMC,mouse_low,0.7703512738372608,0.77,True
+VLMC,mouse_high,0.9619885644621343,0.96,True
+Ependymal,r,0.9460299159607946,0.95,True
+Ependymal,low,0.9436159728443146,0.94,True
+Ependymal,high,0.9483432587747603,0.95,True
+Ependymal,mouse_r,0.9810818649828602,0.98,True
+Ependymal,mouse_low,0.9517720947181162,0.95,True
+Ependymal,mouse_high,0.9926461851088296,0.99,True
+Neuroblast,r,0.7739218607451821,0.77,True
+Neuroblast,low,0.7608886392723831,0.76,True
+Neuroblast,high,0.7863308827638267,0.79,True
+Neuroblast,mouse_r,0.9383137147743505,0.94,True
+Neuroblast,mouse_low,0.8478329398253432,0.85,True
+Neuroblast,mouse_high,0.9757007805208341,0.98,True
+NSC,r,0.7874344161868556,0.79,True
+NSC,low,0.7723187851512142,0.77,True
+NSC,high,0.8016588330654554,0.80,True
+NSC,mouse_r,0.9396479047006033,0.94,True
+NSC,mouse_low,0.8509736439369086,0.85,True
+NSC,mouse_high,0.9762362532079872,0.98,True
+Macrophage,r,0.8185936693079342,0.82,True
+Macrophage,low,0.810338214427381,0.81,True
+Macrophage,high,0.8265242204980384,0.83,True
+Macrophage,mouse_r,0.9217535442915573,0.92,True
+Macrophage,mouse_low,0.8093713827242688,0.81,True
+Macrophage,mouse_high,0.9690170290760626,0.97,True
+Neutrophil,r,0.31359442974499285,0.31,True
+Neutrophil,low,0.261088107608284,0.26,True
+Neutrophil,high,0.36425062955906007,0.36,True
+Neutrophil,mouse_r,0.6230222753077339,0.62,True
+Neutrophil,mouse_low,0.24920829636456446,0.25,True
+Neutrophil,mouse_high,0.8352612707268372,0.84,True
+T cell,r,0.7430509489830164,0.74,True
+T cell,low,0.714565934257166,0.71,True
+T cell,high,0.7690761509699515,0.77,True
+T cell,mouse_r,0.8096733585683298,0.81,True
+T cell,mouse_low,0.5721536928327126,0.57,True
+T cell,mouse_high,0.9218851807004129,0.92,True
+B cell,r,0.6716896582473226,0.67,True
+B cell,low,0.6301224587599998,0.63,True
+B cell,high,0.7094182013416459,0.71,True
+B cell,mouse_r,0.7219606320218412,0.72,True
+B cell,mouse_low,0.41062850578342247,0.41,True
+B cell,mouse_high,0.8825288250696096,0.88,True

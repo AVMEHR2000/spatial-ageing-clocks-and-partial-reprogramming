@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.ruff_cache/
+.pytest_cache/
+sun-data/
+*.h5ad
+*.npy
+*.npz
+*.part
+supp.zip
+coronal-*/

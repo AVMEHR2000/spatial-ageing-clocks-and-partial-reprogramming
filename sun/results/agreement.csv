@@ -1,0 +1,6 @@
+comparison,matching,total,criterion
+Table S3,20,20,Final cell count
+Table S4,20,20,"Age, slide and final cell count"
+Table S6,90,90,"Correlation, p-value and both interval limits within 1e-10 per row"
+Figure 2b,108,108,Two Pearson correlations and four interval limits per cell type at two decimals
+Table S10,4200,4200,Absolute coefficient difference below 1e-10 for 14 published clocks
