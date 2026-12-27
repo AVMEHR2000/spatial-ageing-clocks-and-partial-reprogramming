@@ -21,9 +21,9 @@ from scipy.stats import pearsonr
 here = Path(__file__).resolve().parent
 
 
-def acquire(root, fetch):
+def acquire(root, fetch, manifest="inputs.json"):
     root.mkdir(exist_ok=True, parents=True)
-    for name, item in json.loads((here / "inputs.json").read_text()).items():
+    for name, item in json.loads((here / manifest).read_text()).items():
         f = root / name
         if not f.exists() and fetch:
             tmp = f.with_suffix(f.suffix + ".part")
@@ -60,8 +60,10 @@ def fit_type(c, d, scratch):
         preds = {}
         for held, (coef, alpha, scaled) in crossvalidate(blocks, ages):
             if held is None:
-                # The last fit uses all 20 mice, exclusively for the coefficient check.
-                full = scaled
+                # Use all 20 mice only for the published weights and out-of-cohort predictions.
+                if method == "SpatialSmooth":
+                    full = scaled
+                    parameters = np.r_[coef[:-2], coef[-1]]
             else:
                 preds[held] = blocks[held] @ coef[:-2] + coef[-1]
         estimates = np.concatenate([preds[j] for j in range(len(ages))])
@@ -98,7 +100,7 @@ def fit_type(c, d, scratch):
             }
         )
     print(cell_type, len(observed), flush=True)
-    return summaries, mouse_results, full
+    return summaries, mouse_results, full, parameters
 
 
 def composition(d):
@@ -139,6 +141,13 @@ def train(root, out, workers):
             [
                 dict(gene=g, **{name: fits[c][2][i] for c, name in enumerate(d["types"])})
                 for i, g in enumerate(d["genes"])
+            ],
+        )
+        write(
+            out / "transfer_parameters.csv",
+            [
+                dict(term=g, **{name: fits[c][3][i] for c, name in enumerate(d["types"])})
+                for i, g in enumerate([*d["genes"], "(intercept)"])
             ],
         )
 
