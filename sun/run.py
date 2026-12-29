@@ -69,6 +69,8 @@ def fit_type(c, d, scratch):
         estimates = np.concatenate([preds[j] for j in range(len(ages))])
         if not np.isfinite(estimates).all() or len(estimates) != len(observed):
             raise ValueError("Incomplete held-out predictions")
+        if method == "SpatialSmooth":
+            spatial_predictions = estimates
         medians = [np.median(preds[j]) for j in range(len(ages))]
         for j, m in enumerate(d["mice"]):
             mouse_results.append(
@@ -100,7 +102,7 @@ def fit_type(c, d, scratch):
             }
         )
     print(cell_type, len(observed), flush=True)
-    return summaries, mouse_results, full, parameters
+    return summaries, mouse_results, full, parameters, spatial_predictions
 
 
 def composition(d):
@@ -124,7 +126,7 @@ def composition(d):
     return rows
 
 
-def train(root, out, workers):
+def train(root, out, workers, proximity=False):
     with TemporaryDirectory(dir=root, prefix="coronal-") as folder:
         scratch = Path(folder)
         d = prepare(root / "aging_coronal.h5ad", scratch)
@@ -134,6 +136,13 @@ def train(root, out, workers):
         order = np.argsort(np.bincount(d["ct"]))
         with ThreadPoolExecutor(max_workers=workers) as pool:
             fits = dict(zip(order, pool.map(lambda c: fit_type(c, d, scratch), order)))
+        if proximity:
+            # Restore the original H5AD order across all cell types.
+            predicted = np.full(len(d["ct"]), np.nan)
+            for c, result in fits.items():
+                predicted[d["ct"] == c] = result[4]
+            if not np.isfinite(predicted).all():
+                raise ValueError("Missing out-of-fold predictions")
         write(out / "clocks.csv", [row for c in range(len(fits)) for row in fits[c][0]])
         write(out / "mouse_predictions.csv", [row for c in range(len(fits)) for row in fits[c][1]])
         write(
@@ -150,6 +159,10 @@ def train(root, out, workers):
                 for i, g in enumerate([*d["genes"], "(intercept)"])
             ],
         )
+    if proximity:
+        from proximity import reproduce
+
+        reproduce(root, out, predicted, workers)
 
 
 def main():
@@ -160,7 +173,11 @@ def main():
     parser.add_argument(
         "--download", action="store_true", help="Fetch missing inputs and verify checksums"
     )
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--proximity", action="store_true", help="Also reproduce the coronal proximity analysis"
+    )
+    mode.add_argument(
         "--check-only", action="store_true", help="Compare the existing estimates with the article"
     )
     parser.add_argument(
@@ -173,7 +190,7 @@ def main():
     out.mkdir(exist_ok=True, parents=True)
     acquire(root, args.download)
     if not args.check_only:
-        train(root, out, args.workers)
+        train(root, out, args.workers, args.proximity)
     from figures import draw
 
     check(root, out)
