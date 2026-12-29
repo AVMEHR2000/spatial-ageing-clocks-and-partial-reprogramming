@@ -19,6 +19,16 @@ These correlations use all held-out cells. A separate calculation gives each mou
 
 [All clock estimates](sun/results/clocks.csv) · [Predictions by mouse](sun/results/mouse_predictions.csv) · [Figure 2b comparisons](sun/results/figure2b.csv)
 
+## Neighbourhood size and regional prediction
+
+Extended Data Figure 5a compares eight settings in the same 20 coronal mice. At 40 neighbours, all 14 plotted cell types had their highest correlation and lowest mean absolute error among the settings tested. Going from 20 to 40 neighbours reduced error from 4.14 to 3.63 months for NSCs and from 4.46 to 3.96 months for neuroblasts. The study used 20 for its main clocks. We retained that choice for intervention predictions. Evaluating a choice made from this sweep would require independent validation.
+
+![Correlations and absolute errors across eight neighbourhood sizes](sun/results/sensitivity.png)
+
+The regional reconstruction identified two issues that affect interpretation of Extended Data Figure 5i–j. Some cells have no regional clock prediction. Also, the released cross-region code can put cells from the test mouse in the training data. The [regional analysis](sun/REGIONS.md) documents the discrepancies and the original code paths. These issues concern the regional models. The whole-section validation above holds out one mouse at a time.
+
+[All 112 settings](sun/results/sensitivity.csv) · [Direct LassoCV checks](sun/results/neural_validation.csv) · [Regional results and methods](sun/REGIONS.md)
+
 ## Cell composition across ages
 
 Older mice had smaller fractions of NSCs and neuroblasts in their coronal sections and larger fractions of T cells. Each point below represents one mouse. The proportions describe cells present in a section. They cannot establish the rate at which an animal produces neurons.
@@ -46,6 +56,14 @@ The figure below shows the six comparisons between older mice that received an i
 In the partial reprogramming cohort, four older mice received OSKM and four older mice served as controls. Median predicted age was 2.72 months lower for NSCs and 2.81 months lower for neuroblasts in the OSKM group. For both cell types, the published and recalculated 95% intervals include zero. The data are compatible with either a decrease or an increase in predicted age.
 
 [All 32 comparisons and intervals](sun/results/contrasts.csv) · [Cell counts and medians by mouse](sun/results/transfer_mice.csv) · [Clock parameters](sun/results/transfer_parameters.csv)
+
+### Where do the OSKM differences occur?
+
+Among neuroblasts, the pooled median predicted age difference of −2.81 months combines distinct regional patterns. In the striatum it was −3.57 months. In the ventricular region it was +0.01 months. The corresponding NSC differences were −2.96 and −2.31 months. Each of these four comparisons included four older mice per group. These are descriptive estimates. We have not tested whether the treatment association differs between regions.
+
+![Regional differences in median predicted age after exercise or partial reprogramming](sun/results/intervention_regions.png)
+
+The two heat maps use a shared colour scale for comparison. [Regional estimates and sample counts](sun/results/intervention_regions.csv) include both eligible and excluded groups. The [figure checks](sun/REGIONS.md) use the separate colour scales in the paper.
 
 ## Does predicted age vary with nearby cell types?
 
@@ -134,6 +152,10 @@ We followed notebooks 5A and 5B and [the authors' matching code](https://github.
 
 Counts and blank entries must match exactly. For t-statistics and standardized effects the absolute tolerance is 10⁻⁸. For p-values the relative tolerance is 10⁻⁸. The seven calculated cutoffs agree with notebook 5B to within 10⁻⁸. The individual shuffle results lack a separate published numerical reference.
 
+### Neighbourhood and regional analyses
+
+See the [commands, checks and limitations](sun/REGIONS.md) for Figures 3f–g and Extended Data 5a and 5h–j.
+
 ## Analysis decisions
 
 1. **Cell composition.** Within each mouse, divide the number of cells of each type by the number in the whole section or in the specified region. Calculate Pearson correlations across the 20 mice.
@@ -148,4 +170,4 @@ Counts and blank entries must match exactly. For t-statistics and standardized e
 
 ## Scope
 
-This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. The coronal results and three additional cohorts all come from Sun et al. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. Regional intervention analyses, external cohorts, graph neural network perturbations and image-based validation remain outside its scope.
+This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. The coronal results and three additional cohorts all come from Sun et al. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. External cohorts, graph neural network perturbations and image-based validation remain outside its scope.

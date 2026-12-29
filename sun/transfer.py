@@ -58,12 +58,14 @@ def control_offset(panel, groups, ages):
     return treated.mean() - control.mean()
 
 
-def predict(path, panel, selected, params, training_ids):
+def predict(path, panel, selected, params, training_ids, regional=None):
     key, arms = COHORTS[panel]
     with h5py.File(path) as f:
         names, mid = labels(f, "mouse_id")
         types, ct = labels(f, "celltype")
         cohorts, cid = labels(f, "cohort")
+        if regional is not None:
+            regions, rid = labels(f, "region")
         genes = f["var/_index"].asstr()[:]
         ages = f["obs/age"][:]
         xy = f["obsm/spatial"][:]
@@ -101,6 +103,12 @@ def predict(path, panel, selected, params, training_ids):
                 if not np.isfinite(scores).all():
                     raise ValueError("Nonfinite predictions")
                 values[group, name][mouse] = scores
+                if regional is not None:
+                    # Preserve the whole-section neighbourhoods. Split only the predictions.
+                    region_codes = rid[block][mask]
+                    for j, region in enumerate(regions):
+                        key_region = (group, name, region)
+                        regional.setdefault(key_region, {})[mouse] = scores[region_codes == j]
                 rows.append(
                     {
                         "dataset": key,
