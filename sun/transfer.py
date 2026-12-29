@@ -58,7 +58,14 @@ def control_offset(panel, groups, ages):
     return treated.mean() - control.mean()
 
 
-def predict(path, panel, selected, params, training_ids, regional=None):
+def restrict_panel(counts, keep):
+    """Renormalize retained linear expression and preserve cells with zero counts."""
+    x = counts[:, keep]
+    total = x.sum(axis=1, keepdims=True)
+    return np.log1p(250 * x / np.where(total > 0, total, 1.0))
+
+
+def predict(path, panel, selected, params, training_ids, regional=None, *, panel_genes=None):
     key, arms = COHORTS[panel]
     with h5py.File(path) as f:
         names, mid = labels(f, "mouse_id")
@@ -67,6 +74,11 @@ def predict(path, panel, selected, params, training_ids, regional=None):
         if regional is not None:
             regions, rid = labels(f, "region")
         genes = f["var/_index"].asstr()[:]
+        if panel_genes is not None:
+            keep = np.isin(genes, panel_genes)
+            genes = genes[keep]
+            if len(genes) != len(panel_genes) or set(genes) != set(panel_genes):
+                raise ValueError("Incomplete gene panel")
         ages = f["obs/age"][:]
         xy = f["obsm/spatial"][:]
         starts = np.r_[0, np.flatnonzero(np.diff(mid)) + 1, len(mid)]
@@ -91,8 +103,11 @@ def predict(path, panel, selected, params, training_ids, regional=None):
             if np.any(volume <= 0) or np.any(x.sum(axis=1) <= 0):
                 raise ValueError("Empty cell or nonpositive volume")
             x /= volume[:, None]
-            x /= x.sum(axis=1, keepdims=True) / 250.0
-            np.log1p(x, out=x)
+            if panel_genes is None:
+                x /= x.sum(axis=1, keepdims=True) / 250.0
+                np.log1p(x, out=x)
+            else:
+                x = restrict_panel(x, keep)
             for name, (beta, intercept) in models.items():
                 mask = ct[block] == list(types).index(name)
                 if not mask.any():

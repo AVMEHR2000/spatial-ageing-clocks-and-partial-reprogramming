@@ -1,0 +1,7 @@
+source,matches,checked,available,unchecked,criterion
+S7 gene associations,3960,3960,3960,0,"rho, p and both interval limits within 1e-10"
+S12 main,32,32,130,98,"Median difference at three significant figures, point estimates only"
+S12 filtered,18,18,56,38,"Median difference at three significant figures, point estimates only"
+S16 near counts,28,28,28,0,Exact count
+"Figure 5e, k, l",6,6,6,0,Two significant figures using the tests in the legend
+Supplementary Figure 7b,18,18,18,0,Descending rank only

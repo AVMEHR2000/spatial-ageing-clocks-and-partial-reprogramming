@@ -86,24 +86,41 @@ Across the nine target types with a reported effect for nearby NSCs, the mean di
 
 [Near and far counts and statistics](sun/results/proximity.csv) · [Subregion distances](sun/results/proximity_distances.csv) · [Mean effects](sun/results/proximity_summary.csv) · [All spatial shuffles](sun/results/proximity_permutations.csv)
 
+## How sensitive are the results to the gene panel?
+
+Sun et al. removed 80 genes that might be assigned to the wrong cell during image segmentation. We repeated their analysis using the remaining 220 genes. The estimated difference between older OSKM and control mice moved from −2.72 to −1.83 months for NSCs and from −2.81 to −1.56 months for neuroblasts. With either panel, all four 95% intervals include zero.
+
+![Predicted ages after OSKM and standardized proximity differences for the two panels](sun/results/filtered.png)
+
+The average difference near NSCs became smaller across nine eligible target types. When we looked specifically at neuroblasts near NSCs, the difference became more negative. The same was true for NSCs near neuroblasts. These descriptive comparisons use the same cells and cannot identify the cause of the change.
+
+[Methods, statistical checks and remaining gaps](sun/COVERAGE.md) · [Filtered intervention estimates](sun/results/filtered_contrasts.csv) · [Filtered proximity estimates](sun/results/filtered_proximity.csv)
+
 ## Agreement with the paper
 
 | Published result | What was checked | Agreement |
 | --- | --- | ---: |
 | Tables S3 and S4 | Final counts, ages and slide identifiers | 20 of 20 mice |
 | Figure 1c and Table S6 | Whole-section and regional correlations, p-values and interval bounds | 90 of 90 rows |
+| Table S7 | Spearman correlations, p-values and interval bounds by gene and cell type | 3,960 of 3,960 associations |
 | Figure 2b | Cell and mouse correlations and their 95% interval bounds | 108 of 108 displayed values |
 | Table S10 | Standardized coefficients for the 14 published clocks | 4,200 of 4,200 coefficients |
 | Table S12, Figures 2e, 3d and 3e | Differences in median predicted age at three significant figures | 32 of 32 estimates |
+| Table S12, filtered exercise and OSKM comparisons | Differences in median predicted age at three significant figures | 18 of 18 estimates |
 | Table S14, Figure 4a–b | Near counts, t-statistics and p-values | 252 of 252 rows |
 | Table S14 | Standardized differences and omitted values | 214 estimates and 38 blanks |
 | Table S15, Figure 4c | Coronal mean effects for NSCs and T cells | 2 of 2 estimates |
+| Table S16 | Numbers of cells near NSCs or T cells | 28 of 28 counts |
+| Supplementary Figure 7b | Ordering by mean proximity effect after filtering | 18 of 18 positions |
+| Figure 5e, k and l | Printed p-values at two significant figures using the tests in the legend | 6 of 6 tests |
 
-[Verification criteria](sun/results/agreement.csv) · [Full-cohort coefficients for all 18 clocks](sun/results/coefficients.csv)
+These counts cover selected results. For Table S12 we checked 32 of 130 main estimates and 18 of 56 filtered estimates. For Figure 5e, the paired Wilcoxon test specified in the legend recovers the four displayed STAT1 p-values. The Mann–Whitney test named in the article text produces different values. The [workbook analysis](sun/COVERAGE.md#which-statistical-test-reproduces-figure-5) reports both.
+
+[Additional verification counts](sun/results/followup_checks.csv) · [Verification criteria](sun/results/agreement.csv) · [Full-cohort coefficients for all 18 clocks](sun/results/coefficients.csv)
 
 The SingleCell comparison follows Figure 2c. The published panel encodes the results with dot size and colour. The table above counts only comparisons with numerical references. The 108 values were transcribed from Figure 2b into [the reference file](sun/figure2b.json). Their order is cell correlation, lower and upper limits, then mouse correlation, lower and upper limits.
 
-The Table S12 count covers point estimates only. The bootstrap endpoints vary with the random draws. For one of the 32 comparisons, the two intervals differ in whether they include zero. For endothelial cells in older exercising mice versus young sedentary mice, the published lower bound was +0.0309 months and the recalculated lower bound was −0.0256 months. Both upper bounds round to +3.95 months.
+The Table S12 counts cover point estimates only. The bootstrap endpoints vary with the random draws. For one of the 32 main comparisons, the two intervals differ in whether they include zero. For endothelial cells in older exercising mice versus young sedentary mice, the published lower bound was +0.0309 months and the recalculated lower bound was −0.0256 months. Both upper bounds round to +3.95 months.
 
 ## Reproduce the analysis
 
@@ -156,6 +173,18 @@ Counts and blank entries must match exactly. For t-statistics and standardized e
 
 See the [commands, checks and limitations](sun/REGIONS.md) for Figures 3f–g and Extended Data 5a and 5h–j.
 
+### Restricted panel and Figure 5 checks
+
+The commands below use the original 300-gene summaries included in `sun/results`. To compare against freshly calculated summaries, first run the transfer and proximity commands above and add `--baseline ../sun-rerun` to each line below. The [input list](sun/followup_inputs.json) reuses the coronal, exercise and reprogramming files and supplementary tables, and adds the Figure 5 workbook. Allow about 16 GB for these inputs and temporary files.
+
+```sh
+python sun/filtered.py ../sun-data --download --workers 2 --output ../sun-rerun
+python sun/audit.py ../sun-data --output ../sun-rerun
+python sun/plot_filtered.py --output ../sun-rerun
+```
+
+The first command normalizes the retained genes, refits all 18 clocks and evaluates intervention and proximity estimates. The second compares the results with the supplementary tables, repeats 40 neural folds with LassoCV and checks the Figure 5 statistics from the source workbook. The final command draws the comparison above.
+
 ## Analysis decisions
 
 1. **Cell composition.** Within each mouse, divide the number of cells of each type by the number in the whole section or in the specified region. Calculate Pearson correlations across the 20 mice.
@@ -170,4 +199,4 @@ See the [commands, checks and limitations](sun/REGIONS.md) for Figures 3f–g an
 
 ## Scope
 
-This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. The coronal results and three additional cohorts all come from Sun et al. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. External cohorts, graph neural network perturbations and image-based validation remain outside its scope.
+This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. The coronal results and three additional cohorts all come from Sun et al. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. External validation, graph neural network perturbations and raw image quantification remain open. The [coverage guide](sun/COVERAGE.md) lists the evidence for each figure and table.

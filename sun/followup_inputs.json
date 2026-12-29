@@ -1,0 +1,27 @@
+{
+  "aging_coronal.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/aging_coronal.h5ad?download=1",
+    "bytes": 4227749424,
+    "sha256": "fd8952a6e5cbbc4a1d3f421a06e2ba765f2129ef8afdb8902223ab014b9bfad1"
+  },
+  "supp.zip": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM4_ESM.zip",
+    "bytes": 980857,
+    "sha256": "734397fa60093a928c7728c1bfc7cf009b0e8627fc3cdffbc00f458c088a62da"
+  },
+  "exercise.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/exercise.h5ad?download=1",
+    "bytes": 2627689459,
+    "sha256": "6833b9d27c2352249d6ac967971555a9145a96680bf79960665ad29e9f4c0050"
+  },
+  "reprogramming.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/reprogramming.h5ad?download=1",
+    "bytes": 3177749082,
+    "sha256": "8ea1861dee95295f93bc61a114a976ca36978e803537ccd8db9bdf9bc5fca7eb"
+  },
+  "fig5.xlsx": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM5_ESM.xlsx",
+    "bytes": 12886,
+    "sha256": "234b20a4a82dc3f600336d9250051196e2282d760d3da7e338d86fc05b5e54fd"
+  }
+}
