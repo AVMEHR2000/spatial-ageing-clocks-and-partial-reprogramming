@@ -1,0 +1,41 @@
+sheet,assay,cell_type,comparison,published,paper_low,paper_high,variant,shared_genes,principal_vectors,months,error,match_3sf
+main,snRNA,Astrocyte,Old vs Juvenile,2.61,2.06,3.05,symbol,294,,2.5965924211842,-0.013407578815799681,False
+mean,snRNA,Astrocyte,Old vs Juvenile,2.61,2.06,3.05,symbol,294,,2.5965924211842,-0.013407578815799681,False
+main,snRNA,Astrocyte,Old vs Juvenile,2.61,2.06,3.05,identifier,295,,2.606320537186161,-0.0036794628138387964,True
+mean,snRNA,Astrocyte,Old vs Juvenile,2.61,2.06,3.05,identifier,295,,2.606320537186161,-0.0036794628138387964,True
+main,snRNA,Endothelial,Old vs Juvenile,7.43,4.4,10.7,symbol,294,,7.4303333107873755,0.00033331078737575126,True
+mean,snRNA,Endothelial,Old vs Juvenile,7.43,4.4,10.7,symbol,294,,7.4303333107873755,0.00033331078737575126,True
+main,snRNA,Endothelial,Old vs Juvenile,7.43,4.4,10.7,identifier,295,,7.430333310787377,0.0003333107873775276,True
+mean,snRNA,Endothelial,Old vs Juvenile,7.43,4.4,10.7,identifier,295,,7.430333310787377,0.0003333107873775276,True
+main,snRNA,Macrophage,Old vs Juvenile,8.25,7.44,9.21,symbol,294,,8.16799866525162,-0.08200133474838012,False
+mean,snRNA,Macrophage,Old vs Juvenile,8.25,7.44,9.21,symbol,294,,8.16799866525162,-0.08200133474838012,False
+main,snRNA,Macrophage,Old vs Juvenile,8.25,7.44,9.21,identifier,295,,8.249354982965624,-0.0006450170343761386,True
+mean,snRNA,Macrophage,Old vs Juvenile,8.25,7.44,9.21,identifier,295,,8.249354982965624,-0.0006450170343761386,True
+main,snRNA,Microglia,Old vs Juvenile,5.5,4.96,6,symbol,294,,3.884252788184443,-1.615747211815557,False
+mean,snRNA,Microglia,Old vs Juvenile,5.5,4.96,6,symbol,294,,3.884252788184443,-1.615747211815557,False
+main,snRNA,Microglia,Old vs Juvenile,5.5,4.96,6,identifier,295,,5.500400452614413,0.00040045261441257196,True
+mean,snRNA,Microglia,Old vs Juvenile,5.5,4.96,6,identifier,295,,5.500400452614413,0.00040045261441257196,True
+main,snRNA,Neuron-Excitatory,Old vs Juvenile,1.22,1.06,1.57,symbol,294,,1.2380488381850443,0.018048838185044325,False
+mean,snRNA,Neuron-Excitatory,Old vs Juvenile,1.22,1.06,1.57,symbol,294,,1.2380488381850443,0.018048838185044325,False
+main,snRNA,Neuron-Excitatory,Old vs Juvenile,1.22,1.06,1.57,identifier,295,,1.2200010781947623,1.0781947623605959e-06,True
+mean,snRNA,Neuron-Excitatory,Old vs Juvenile,1.22,1.06,1.57,identifier,295,,1.2200010781947623,1.0781947623605959e-06,True
+main,snRNA,Neuron-MSN,Old vs Juvenile,1.34,0.854,1.81,symbol,294,,1.3365750715965958,-0.003424928403404248,True
+mean,snRNA,Neuron-MSN,Old vs Juvenile,1.34,0.854,1.81,symbol,294,,1.3365750715965958,-0.003424928403404248,True
+main,snRNA,Neuron-MSN,Old vs Juvenile,1.34,0.854,1.81,identifier,295,,1.3365750715965965,-0.003424928403403582,True
+mean,snRNA,Neuron-MSN,Old vs Juvenile,1.34,0.854,1.81,identifier,295,,1.3365750715965965,-0.003424928403403582,True
+main,snRNA,Oligodendrocyte,Old vs Juvenile,8.85,7.02,10.6,symbol,294,,8.895515335608986,0.04551533560898591,False
+mean,snRNA,Oligodendrocyte,Old vs Juvenile,8.85,7.02,10.6,symbol,294,,8.895515335608986,0.04551533560898591,False
+main,snRNA,Oligodendrocyte,Old vs Juvenile,8.85,7.02,10.6,identifier,295,,8.851866413261162,0.0018664132611618811,True
+mean,snRNA,Oligodendrocyte,Old vs Juvenile,8.85,7.02,10.6,identifier,295,,8.851866413261162,0.0018664132611618811,True
+main,snRNA,OPC,Old vs Juvenile,4.71,3.56,5.77,symbol,294,,4.72463453034702,0.01463453034701967,False
+mean,snRNA,OPC,Old vs Juvenile,4.71,3.56,5.77,symbol,294,,4.72463453034702,0.01463453034701967,False
+main,snRNA,OPC,Old vs Juvenile,4.71,3.56,5.77,identifier,295,,4.710817850264892,0.000817850264891895,True
+mean,snRNA,OPC,Old vs Juvenile,4.71,3.56,5.77,identifier,295,,4.710817850264892,0.000817850264891895,True
+main,snRNA,Pericyte,Old vs Juvenile,5.63,3.46,8.87,symbol,294,,5.587143725132227,-0.04285627486777255,False
+mean,snRNA,Pericyte,Old vs Juvenile,5.63,3.46,8.87,symbol,294,,5.587143725132227,-0.04285627486777255,False
+main,snRNA,Pericyte,Old vs Juvenile,5.63,3.46,8.87,identifier,295,,5.633290942463499,0.003290942463499036,True
+mean,snRNA,Pericyte,Old vs Juvenile,5.63,3.46,8.87,identifier,295,,5.633290942463499,0.003290942463499036,True
+main,snRNA,T cell,Old vs Juvenile,0.143,-2.74,3.46,symbol,294,,0.14331778392207062,0.0003177839220706302,True
+mean,snRNA,T cell,Old vs Juvenile,0.143,-2.74,3.46,symbol,294,,0.14331778392207062,0.0003177839220706302,True
+main,snRNA,T cell,Old vs Juvenile,0.143,-2.74,3.46,identifier,295,,0.14331778392207084,0.00031778392207085226,True
+mean,snRNA,T cell,Old vs Juvenile,0.143,-2.74,3.46,identifier,295,,0.14331778392207084,0.00031778392207085226,True

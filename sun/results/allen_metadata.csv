@@ -1,0 +1,4 @@
+file,old_cells,old_features,old_gene_overlap,old_ENSMUSG00000015852,old_donors,old_slice_keys,old_donor12_slices,current_cells,current_features,current_gene_overlap,current_ENSMUSG00000015852,current_donors,current_slice_keys,current_donor12_slices,donor_id_unchanged,section_unchanged,xy_unchanged
+allen.h5ad,378918,374,75,,12,31,"0,1",378918,374,75,,12,31,"0,1",True,True,True
+allen_lps.h5ad,345934,374,75,,8,18,"0,1",345934,374,75,,8,18,"0,1",True,True,True
+allen_sn.h5ad,79667,20993,295,Fcrls,4,,,79667,20929,294,Fcrl2,4,,,True,,

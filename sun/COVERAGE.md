@@ -1,6 +1,6 @@
 # Which results can be reproduced from this repository?
 
-This guide covers [Sun et al., Nature (2025)](https://doi.org/10.1038/s41586-024-08334-8), the [supplementary figures](https://pmc-oa-opendata.s3.amazonaws.com/PMC11798877.1/41586_2024_8334_MOESM1_ESM.pdf) and the [supplementary tables](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM4_ESM.zip). The starting point is the [processed MERFISH release](https://zenodo.org/records/13883177). Each row below describes the evidence included here. A missing comparison means the repository cannot yet establish agreement. All cohorts analysed here come from the original study.
+This guide covers [Sun et al., Nature (2025)](https://doi.org/10.1038/s41586-024-08334-8), the [supplementary figures](https://pmc-oa-opendata.s3.amazonaws.com/PMC11798877.1/41586_2024_8334_MOESM1_ESM.pdf) and the [supplementary tables](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM4_ESM.zip). The starting point is the [processed MERFISH release](https://zenodo.org/records/13883177). Each row below describes the evidence included here. A missing comparison means the repository cannot yet establish agreement. The four Sun cohorts and the separate [Allen validation data](ALLEN.md) are reported separately.
 
 ## What changes with the gene panel?
 
@@ -51,7 +51,7 @@ For CD9 and CPT1A, the Mann–Whitney calculation recovers both printed values. 
 | --- | --- | --- |
 | 1 | [Coronal counts](results/mice.csv), [fractions](results/fractions.csv), [composition](results/composition.csv) and Table S7 associations | Image processing, annotations, spatial maps, age trajectories and pathway analyses |
 | 2 | [Figure 2b](results/figure2b.csv), [SingleCell comparison](results/clocks.csv) and 14 sagittal comparisons in [Table S12](results/contrasts.csv) | Exact Figure 2c plotting values, six-section pilot in 2d and remaining external validation |
-| 3 | All 18 main exercise and OSKM comparisons, 18 restricted comparisons and [regional heat maps](results/intervention_regions.csv) | Embeddings, spatial insets and external LPS and disease cohorts |
+| 3 | All 18 main exercise and OSKM comparisons, 18 restricted comparisons and [regional heat maps](results/intervention_regions.csv) | Embeddings, spatial insets, regional LPS estimates and disease cohorts |
 | 4 | [Coronal proximity](results/proximity.csv), [mean effects](results/proximity_summary.csv) and [20 spatial shuffles](results/proximity_permutations.csv) | Full numerical reference for shuffles, graph neural network training and perturbations in 4d–f |
 | 5 | Six tests for 5e, k and l and 28 cell counts in Table S16 | Molecular signatures, imputation, pathway tests, imaging and individual cell pairs in 5m |
 
@@ -62,7 +62,7 @@ For CD9 and CPT1A, the Mann–Whitney calculation recovers both printed values. 
 | 1–3 | Coronal composition uses supplied labels. Raw quality control, external comparisons, marker maps and anatomical annotation remain open. |
 | 4 | Gene associations are available. Cluster profiles, trajectory assignments and gene ontology results remain open. |
 | 5 | [Neighbourhood sweep and regional checks](REGIONS.md) cover 5a and 5h–j. Mouse overlap and missing regional predictions limit interpretation. Batch, cross-type and enrichment comparisons remain open. |
-| 6–8 | Selected main sagittal and intervention estimates are available. Regional external validation, cell composition tests and disease or injury analyses remain open. |
+| 6–8 | Selected sagittal and intervention estimates and [Allen point estimates for 6a, 6b and 8a](ALLEN.md) are available. Regional external validation, cell composition tests and disease or injury analyses remain open. |
 | 9–11 | Main coronal matching is available. Additional distance, activation, age and intervention comparisons remain open. |
 | 12 | Selected source workbook tests are available. Imputation quality, pathway and imaging checks remain open. |
 
@@ -77,7 +77,7 @@ For CD9 and CPT1A, the Mann–Whitney calculation recovers both printed values. 
 | Tables S6–S7 | 90 coronal composition rows and 3,960 gene associations agree. Other composition rows and trajectory labels remain open. |
 | Tables S8–S9, S11, S13 | Gene ontology analyses remain outside this release. |
 | Table S10 | All [4,200 published coefficients](results/agreement.csv) agree within 10⁻¹⁰. |
-| Table S12 | [32 of 130 main and 18 of 56 filtered estimates](results/followup_checks.csv) checked. All checked estimates agree. The remaining 98 main and 38 filtered comparisons and separate mean-imputation analysis remain open here. |
+| Table S12 | [Sun cohort checks](results/followup_checks.csv) and [Allen checks](results/allen_checks.csv) together cover 76 of 130 main estimates, 44 of 56 mean-imputation estimates and 52 of 56 filtered estimates. The remaining 54, 12 and 4 estimates are open. See [the Allen analysis](ALLEN.md) for the repeated donor label and sensitivity to grouping. |
 | Tables S14–S16 | All 252 coronal pair counts and tests, 214 numerical effects, 38 omitted effects, two coronal means and 28 near counts agree. Remaining cohorts and downstream expression analyses remain open. |
 
-An exact table match measures computational reproducibility conditional on the supplied data. Generalization to another laboratory requires a separate cohort with comparable gene coverage, cell labels and animal identifiers. The next priority is reconciling the Allen input files and preprocessing with those used by Sun et al. before judging external prediction accuracy.
+An exact table match measures computational reproducibility conditional on the supplied data. Generalization to another laboratory requires a separate cohort with comparable gene coverage, cell labels and animal identifiers. The Allen comparisons are sensitive to spatial grouping and do not test neural stem cells or neuroblasts.

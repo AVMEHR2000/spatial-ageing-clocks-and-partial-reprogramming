@@ -96,6 +96,18 @@ The average difference near NSCs became smaller across nine eligible target type
 
 [Methods, statistical checks and remaining gaps](sun/COVERAGE.md) · [Filtered intervention estimates](sun/results/filtered_contrasts.csv) · [Filtered proximity estimates](sun/results/filtered_proximity.csv)
 
+## Checking the Allen validation data
+
+The two [Allen et al.](https://doi.org/10.1016/j.cell.2022.12.010) spatial files reuse donor label 12 and slice numbers 0 and 1 at 24 weeks. Reconstructing the graph from donor and slice alone gives 34 of 34 published spatial contrasts at three significant figures. Under that reconstruction, 23,943 of 30,704 young control cells in the two reused labels and ten analysed cell types receive direct smoothing input from LPS cells.
+
+![Old versus young age contrasts and the fraction of cells with cross-cohort inputs](sun/results/allen.png)
+
+Keeping the two cohorts separate removes every cross-cohort edge. The difference in median predicted age between old and young control astrocytes changes from 4.52 to 5.89 months. We recommend retaining the cohort identifier when constructing spatial graphs. The original processed Allen input would be needed to confirm which identifiers Sun et al. used.
+
+In the single-nucleus data, the gene name changed from `Fcrls` to `Fcrl2` between releases. Aligning the shared Ensembl identifier recovers all ten published estimates. The Allen files lack separate NSC and neuroblast labels, so these checks cannot validate the original OSKM estimates for those cell types.
+
+[Methods, results and rerun commands](sun/ALLEN.md) · [Graph audit](sun/results/allen_graphs.csv) · [All Allen point estimates](sun/results/allen_spatial.csv) · [Single-nucleus results](sun/results/allen_nuclei.csv)
+
 ## Agreement with the paper
 
 | Published result | What was checked | Agreement |
@@ -107,6 +119,8 @@ The average difference near NSCs became smaller across nine eligible target type
 | Table S10 | Standardized coefficients for the 14 published clocks | 4,200 of 4,200 coefficients |
 | Table S12, Figures 2e, 3d and 3e | Differences in median predicted age at three significant figures | 32 of 32 estimates |
 | Table S12, filtered exercise and OSKM comparisons | Differences in median predicted age at three significant figures | 18 of 18 estimates |
+| Table S12, Allen main comparisons | 34 spatial and 10 single-nucleus point estimates at three significant figures | 44 of 44 estimates |
+| Table S12, Allen sensitivity analyses | Mean imputation and 220-gene clocks | 44 of 44 and 34 of 34 estimates |
 | Table S14, Figure 4a–b | Near counts, t-statistics and p-values | 252 of 252 rows |
 | Table S14 | Standardized differences and omitted values | 214 estimates and 38 blanks |
 | Table S15, Figure 4c | Coronal mean effects for NSCs and T cells | 2 of 2 estimates |
@@ -114,13 +128,13 @@ The average difference near NSCs became smaller across nine eligible target type
 | Supplementary Figure 7b | Ordering by mean proximity effect after filtering | 18 of 18 positions |
 | Figure 5e, k and l | Printed p-values at two significant figures using the tests in the legend | 6 of 6 tests |
 
-These counts cover selected results. For Table S12 we checked 32 of 130 main estimates and 18 of 56 filtered estimates. For Figure 5e, the paired Wilcoxon test specified in the legend recovers the four displayed STAT1 p-values. The Mann–Whitney test named in the article text produces different values. The [workbook analysis](sun/COVERAGE.md#which-statistical-test-reproduces-figure-5) reports both.
+These counts cover selected results. For Table S12 we checked 76 of 130 main, 44 of 56 mean-imputation and 52 of 56 filtered estimates. The mean-imputation sheet repeats the ten Allen single-nucleus estimates. The Allen spatial counts use the reconstruction with shared donor and slice labels. For Figure 5e, the paired Wilcoxon test specified in the legend recovers the four displayed STAT1 p-values. The Mann–Whitney test named in the article text produces different values. The [workbook analysis](sun/COVERAGE.md#which-statistical-test-reproduces-figure-5) reports both.
 
 [Additional verification counts](sun/results/followup_checks.csv) · [Verification criteria](sun/results/agreement.csv) · [Full-cohort coefficients for all 18 clocks](sun/results/coefficients.csv)
 
 The SingleCell comparison follows Figure 2c. The published panel encodes the results with dot size and colour. The table above counts only comparisons with numerical references. The 108 values were transcribed from Figure 2b into [the reference file](sun/figure2b.json). Their order is cell correlation, lower and upper limits, then mouse correlation, lower and upper limits.
 
-The Table S12 counts cover point estimates only. The bootstrap endpoints vary with the random draws. For one of the 32 main comparisons, the two intervals differ in whether they include zero. For endothelial cells in older exercising mice versus young sedentary mice, the published lower bound was +0.0309 months and the recalculated lower bound was −0.0256 months. Both upper bounds round to +3.95 months.
+The Table S12 counts cover point estimates only. The bootstrap endpoints vary with the random draws. For one of the 32 comparisons in Sun's own cohorts, the two intervals differ in whether they include zero. For endothelial cells in older exercising mice versus young sedentary mice, the published lower bound was +0.0309 months and the recalculated lower bound was −0.0256 months. Both upper bounds round to +3.95 months.
 
 ## Reproduce the analysis
 
@@ -185,6 +199,10 @@ python sun/plot_filtered.py --output ../sun-rerun
 
 The first command normalizes the retained genes, refits all 18 clocks and evaluates intervention and proximity estimates. The second compares the results with the supplementary tables, repeats 40 neural folds with LassoCV and checks the Figure 5 statistics from the source workbook. The final command draws the comparison above.
 
+### External validation in Allen et al.
+
+Follow the [Allen instructions](sun/ALLEN.md#reproduce-the-checks) to generate the training references, compare the section definitions and inspect the archived metadata. The [agreement counts](sun/results/allen_checks.csv) cover point estimates only.
+
 ## Analysis decisions
 
 1. **Cell composition.** Within each mouse, divide the number of cells of each type by the number in the whole section or in the specified region. Calculate Pearson correlations across the 20 mice.
@@ -199,4 +217,4 @@ The first command normalizes the retained genes, refits all 18 clocks and evalua
 
 ## Scope
 
-This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. The coronal results and three additional cohorts all come from Sun et al. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. External validation, graph neural network perturbations and raw image quantification remain open. The [coverage guide](sun/COVERAGE.md) lists the evidence for each figure and table.
+This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. Sun et al. provide four cohorts. The external comparisons use the separate Allen et al. release. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. Other external cohorts, graph neural network perturbations and raw image quantification remain open. The [coverage guide](sun/COVERAGE.md) lists the evidence for each figure and table.

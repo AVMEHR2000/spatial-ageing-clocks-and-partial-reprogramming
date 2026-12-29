@@ -1,0 +1,17 @@
+{
+  "allen.h5ad": {
+    "filesize": 333040460,
+    "filetype": "H5AD",
+    "url": "https://datasets.cellxgene.cziscience.com/8ecc1f1e-255f-474a-b8e9-795c2cfd2a0c.h5ad"
+  },
+  "allen_lps.h5ad": {
+    "filesize": 389977245,
+    "filetype": "H5AD",
+    "url": "https://datasets.cellxgene.cziscience.com/cee5d370-1600-4bb7-9d3a-7a4e642b5cee.h5ad"
+  },
+  "allen_sn.h5ad": {
+    "filesize": 2533232335,
+    "filetype": "H5AD",
+    "url": "https://datasets.cellxgene.cziscience.com/c8b8173b-f788-45aa-a842-ad80ec783192.h5ad"
+  }
+}

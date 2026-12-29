@@ -1,0 +1,27 @@
+{
+  "aging_coronal.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/aging_coronal.h5ad?download=1",
+    "bytes": 4227749424,
+    "sha256": "fd8952a6e5cbbc4a1d3f421a06e2ba765f2129ef8afdb8902223ab014b9bfad1"
+  },
+  "supp.zip": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM4_ESM.zip",
+    "bytes": 980857,
+    "sha256": "734397fa60093a928c7728c1bfc7cf009b0e8627fc3cdffbc00f458c088a62da"
+  },
+  "allen.h5ad": {
+    "url": "https://datasets.cellxgene.cziscience.com/c93d78c2-ee17-4504-8d1c-17cf093ad7b5.h5ad",
+    "bytes": 351268636,
+    "sha256": "a574aa0bf779fd7ed0789bdc60597163ce0a5784333cf1ab4dc8655c5a1e221e"
+  },
+  "allen_lps.h5ad": {
+    "url": "https://datasets.cellxgene.cziscience.com/9a610e48-3fb3-4813-9cd0-ec5ae190e49c.h5ad",
+    "bytes": 412101372,
+    "sha256": "8bb1b1de4774c318d086f3f9eab427ddb8348f4de095b39308cb43db86681ca9"
+  },
+  "allen_sn.h5ad": {
+    "url": "https://datasets.cellxgene.cziscience.com/752ed29d-bbb0-45bd-9c57-19edf68ef73e.h5ad",
+    "bytes": 2532195193,
+    "sha256": "a32ea8e7cb28d76101bec36cd40378b99d608f18beb89f9991ce97ea18493c6a"
+  }
+}
