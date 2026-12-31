@@ -1,0 +1,1044 @@
+sheet,term_id,term,background,selected,annotated,significant,expected,p,published_p,p_matches,listed_genes,listed_in_reconstructed_set
+Decreasing Gradual,GO:0000302,response to reactive oxygen species,215,39,10,7,1.81,0.00031308475885526805,0.00031,True,7,7
+Decreasing Gradual,GO:0034614,cellular response to reactive oxygen species,215,39,10,7,1.81,0.00031308475885526805,0.00031,True,7,7
+Decreasing Gradual,GO:0006281,DNA repair,215,39,11,7,2,0.0007445126287757551,0.00074,True,7,7
+Decreasing Gradual,GO:0009411,response to UV,215,39,11,7,2,0.0007445126287757551,0.00074,True,7,7
+Decreasing Gradual,GO:0034599,cellular response to oxidative stress,215,39,12,7,2.18,0.001544769030628267,0.00154,True,7,7
+Decreasing Gradual,GO:0009416,response to light stimulus,215,39,13,7,2.36,0.002892984249512794,0.00289,True,7,7
+Decreasing Gradual,GO:0062197,cellular response to chemical stress,215,39,13,7,2.36,0.002892984249512794,0.00289,True,7,7
+Decreasing Gradual,GO:0090277,positive regulation of peptide hormone secretion,215,39,10,6,1.81,0.0029931669810885973,0.00299,True,6,6
+Decreasing Gradual,GO:0032024,positive regulation of insulin secretion,215,39,5,4,0.91,0.004120248117354598,0.00412,True,4,4
+Decreasing Gradual,GO:0045739,positive regulation of DNA repair,215,39,5,4,0.91,0.004120248117354598,0.00412,True,4,4
+Decreasing Gradual,GO:0046483,heterocycle metabolic process,215,39,84,23,15.24,0.004551125217740185,0.00455,True,23,23
+Decreasing Gradual,GO:0000731,DNA synthesis involved in DNA repair,215,39,3,3,0.54,0.005595231899985001,0.00560,True,3,3
+Decreasing Gradual,GO:0043618,regulation of transcription from RNA polymerase II promoter in response to stress,215,39,3,3,0.54,0.005595231899985001,0.00560,True,3,3
+Decreasing Gradual,GO:0043620,regulation of DNA-templated transcription in response to stress,215,39,3,3,0.54,0.005595231899985001,0.00560,True,3,3
+Decreasing Gradual,GO:1901522,positive regulation of transcription from RNA polymerase II promoter involved in cellular response to chemical stimulus,215,39,3,3,0.54,0.005595231899985001,0.00560,True,3,3
+Decreasing Gradual,GO:0002793,positive regulation of peptide secretion,215,39,11,6,2,0.005691552203864009,0.00569,True,6,6
+Decreasing Gradual,GO:0046887,positive regulation of hormone secretion,215,39,11,6,2,0.005691552203864009,0.00569,True,6,6
+Decreasing Gradual,GO:0009314,response to radiation,215,39,18,8,3.27,0.006402789860094937,0.00640,True,8,8
+Decreasing Gradual,GO:0060429,epithelium development,215,39,43,14,7.8,0.007861650924905181,0.00786,True,14,14
+Decreasing Gradual,GO:0006979,response to oxidative stress,215,39,15,7,2.72,0.008100659666831309,0.00810,True,7,7
+Decreasing Gradual,GO:0006725,cellular aromatic compound metabolic process,215,39,88,23,15.96,0.009709727524801997,0.00971,True,23,23
+Decreasing Gradual,GO:0061564,axon development,215,39,12,6,2.18,0.00983833537709975,0.00984,True,6,6
+Decreasing Gradual,GO:0000122,negative regulation of transcription by RNA polymerase II,215,39,27,10,4.9,0.010328688865332883,0.01033,True,10,10
+Decreasing Gradual,GO:0006282,regulation of DNA repair,215,39,6,4,1.09,0.010724653114207143,0.01072,True,4,4
+Decreasing Gradual,GO:0048232,male gamete generation,215,39,6,4,1.09,0.010724653114207143,0.01072,True,4,4
+Decreasing Gradual,GO:0034641,cellular nitrogen compound metabolic process,215,39,94,24,17.05,0.010873456925282717,0.01087,True,24,24
+Decreasing Gradual,GO:0048588,developmental cell growth,215,39,9,5,1.63,0.011128004785043876,0.01113,True,5,5
+Decreasing Gradual,GO:1901360,organic cyclic compound metabolic process,215,39,89,23,16.14,0.011592841408248416,0.01159,True,23,23
+Decreasing Gradual,GO:0007507,heart development,215,39,24,9,4.35,0.014149666947665332,0.01415,True,9,9
+Decreasing Gradual,GO:0010035,response to inorganic substance,215,39,13,6,2.36,0.015791493486459997,0.01579,True,6,6
+Decreasing Gradual,GO:0071897,DNA biosynthetic process,215,39,13,6,2.36,0.015791493486459997,0.01579,True,6,6
+Decreasing Gradual,GO:0045892,negative regulation of DNA-templated transcription,215,39,29,10,5.26,0.018341163672573005,0.01834,True,10,10
+Decreasing Gradual,GO:1902679,negative regulation of RNA biosynthetic process,215,39,29,10,5.26,0.018341163672573005,0.01834,True,10,10
+Decreasing Gradual,GO:0050714,positive regulation of protein secretion,215,39,10,5,1.81,0.01926284258899916,0.01926,True,5,5
+Decreasing Gradual,GO:0006302,double-strand break repair,215,39,7,4,1.27,0.021721461434325254,0.02172,True,4,4
+Decreasing Gradual,GO:0016071,mRNA metabolic process,215,39,7,4,1.27,0.021721461434325254,0.02172,True,4,4
+Decreasing Gradual,GO:0001938,positive regulation of endothelial cell proliferation,215,39,14,6,2.54,0.02388498876261375,0.02388,True,6,6
+Decreasing Gradual,GO:0009888,tissue development,215,39,58,16,10.52,0.02605184410878656,0.02605,True,16,16
+Decreasing Gradual,GO:0006974,DNA damage response,215,39,22,8,3.99,0.026057414362855868,0.02606,True,8,8
+Decreasing Gradual,GO:0009792,embryo development ending in birth or egg hatching,215,39,22,8,3.99,0.026057414362855868,0.02606,True,8,8
+Decreasing Gradual,GO:0045934,negative regulation of nucleobase-containing compound metabolic process,215,39,35,11,6.35,0.02768740482410128,0.02769,True,11,11
+Decreasing Gradual,GO:0006139,nucleobase-containing compound metabolic process,215,39,79,20,14.33,0.030112307685968377,0.03011,True,20,20
+Decreasing Gradual,GO:0048666,neuron development,215,39,31,10,5.62,0.030331552254810185,0.03033,True,10,10
+Decreasing Gradual,GO:0051253,negative regulation of RNA metabolic process,215,39,31,10,5.62,0.030331552254810185,0.03033,True,10,10
+Decreasing Gradual,GO:0006260,DNA replication,215,39,11,5,2,0.030572251243278465,0.03057,True,5,5
+Decreasing Gradual,GO:0048812,neuron projection morphogenesis,215,39,11,5,2,0.030572251243278465,0.03057,True,5,5
+Decreasing Gradual,GO:0090287,regulation of cellular response to growth factor stimulus,215,39,11,5,2,0.030572251243278465,0.03057,True,5,5
+Decreasing Gradual,GO:0001569,branching involved in blood vessel morphogenesis,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0006284,base-excision repair,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0006401,RNA catabolic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0006402,mRNA catabolic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0007628,adult walking behavior,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0008344,adult locomotory behavior,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0009116,nucleoside metabolic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0016241,regulation of macroautophagy,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0019229,regulation of vasoconstriction,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0019985,translesion synthesis,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0021781,glial cell fate commitment,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0030516,regulation of axon extension,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0032007,negative regulation of TOR signaling,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0032069,regulation of nuclease activity,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0032070,regulation of deoxyribonuclease activity,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0033151,V(D)J recombination,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0035633,maintenance of blood-brain barrier,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0036003,positive regulation of transcription from RNA polymerase II promoter in response to stress,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0042278,purine nucleoside metabolic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0043116,negative regulation of vascular permeability,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0043392,negative regulation of DNA binding,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0044346,fibroblast apoptotic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0045773,positive regulation of axon extension,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0048546,digestive tract morphogenesis,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0051303,establishment of chromosome localization,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0051985,negative regulation of chromosome segregation,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0061029,eyelid development in camera-type eye,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0061418,regulation of transcription from RNA polymerase II promoter in response to hypoxia,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0061419,positive regulation of transcription from RNA polymerase II promoter in response to hypoxia,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0070059,intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0090400,stress-induced premature senescence,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0090659,walking behavior,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:1900181,negative regulation of protein localization to nucleus,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:1901532,regulation of hematopoietic progenitor cell differentiation,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:1901657,glycosyl compound metabolic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:1903348,positive regulation of bicellular tight junction assembly,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:2000269,regulation of fibroblast apoptotic process,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:2000779,regulation of double-strand break repair,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:2000781,positive regulation of double-strand break repair,215,39,2,2,0.36,0.0322103890458596,0.03221,True,2,2
+Decreasing Gradual,GO:0006259,DNA metabolic process,215,39,36,11,6.53,0.034465639560997886,0.03447,True,11,11
+Decreasing Gradual,GO:0050679,positive regulation of epithelial cell proliferation,215,39,23,8,4.17,0.034497792779899124,0.03450,True,8,8
+Decreasing Gradual,GO:0006275,regulation of DNA replication,215,39,8,4,1.45,0.037727633159881785,0.03773,True,4,4
+Decreasing Gradual,GO:0007409,axonogenesis,215,39,8,4,1.45,0.037727633159881785,0.03773,True,4,4
+Decreasing Gradual,GO:0007548,sex differentiation,215,39,8,4,1.45,0.037727633159881785,0.03773,True,4,4
+Decreasing Gradual,GO:0046777,protein autophosphorylation,215,39,8,4,1.45,0.037727633159881785,0.03773,True,4,4
+Decreasing Gradual,GO:0048667,cell morphogenesis involved in neuron differentiation,215,39,8,4,1.45,0.037727633159881785,0.03773,True,4,4
+Decreasing Gradual,GO:0031175,neuron projection development,215,39,28,9,5.08,0.04159639162759015,0.04160,True,9,9
+Decreasing Gradual,GO:0001836,release of cytochrome c from mitochondria,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0006520,amino acid metabolic process,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0006790,sulfur compound metabolic process,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0007283,spermatogenesis,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0008585,female gonad development,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0009952,anterior/posterior pattern specification,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0016236,macroautophagy,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0034655,nucleobase-containing compound catabolic process,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0035282,segmentation,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0042542,response to hydrogen peroxide,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0043516,"regulation of DNA damage response, signal transduction by p53 class mediator",215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0044270,cellular nitrogen compound catabolic process,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0046545,development of primary female sexual characteristics,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0046660,female sex differentiation,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0046700,heterocycle catabolic process,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0070301,cellular response to hydrogen peroxide,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:1901890,positive regulation of cell junction assembly,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:2000772,regulation of cellular senescence,215,39,5,3,0.91,0.042645943932327776,0.04265,True,3,3
+Decreasing Gradual,GO:0080135,regulation of cellular response to stress,215,39,24,8,4.35,0.044671855696016005,0.04467,True,8,8
+Decreasing Gradual,GO:0031668,cellular response to extracellular stimulus,215,39,12,5,2.18,0.04538219114769182,0.04538,True,5,5
+Decreasing Gradual,GO:0071496,cellular response to external stimulus,215,39,12,5,2.18,0.04538219114769182,0.04538,True,5,5
+Decreasing Gradual,GO:0043009,chordate embryonic development,215,39,20,7,3.63,0.046911176203084916,0.04691,True,7,7
+Decreasing Gradual,GO:0050673,epithelial cell proliferation,215,39,33,10,5.99,0.04721376352814679,0.04721,True,10,10
+Decreasing Gradual,GO:0090276,regulation of peptide hormone secretion,215,39,16,6,2.9,0.04758778962144706,0.04759,True,6,6
+Decreasing Gradual,GO:0071495,cellular response to endogenous stimulus,215,39,47,13,8.53,0.047994088368511836,0.04799,True,13,13
+Decreasing Gradual,GO:0090304,nucleic acid metabolic process,215,39,77,19,13.97,0.048618172217878834,0.04862,True,19,19
+Midlife Peak,GO:0045730,respiratory burst,215,38,3,3,0.53,0.005164829446140001,0.0052,True,3,3
+Midlife Peak,GO:0007204,positive regulation of cytosolic calcium ion concentration,215,38,15,7,2.65,0.006908162276353237,0.0069,True,7,7
+Midlife Peak,GO:0001706,endoderm formation,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0009988,cell-cell recognition,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0032410,negative regulation of transporter activity,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0034111,negative regulation of homotypic cell-cell adhesion,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0035987,endodermal cell differentiation,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0060263,regulation of respiratory burst,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0106016,positive regulation of inflammatory response to wounding,215,38,2,2,0.35,0.030558574222995002,0.0306,True,2,2
+Midlife Peak,GO:0007186,G protein-coupled receptor signaling pathway,215,38,28,9,4.95,0.035204337299925,0.0352,True,9,9
+Midlife Peak,GO:0006367,transcription initiation at RNA polymerase II promoter,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0014911,positive regulation of smooth muscle cell migration,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0032204,regulation of telomere maintenance,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0034109,homotypic cell-cell adhesion,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0034110,regulation of homotypic cell-cell adhesion,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0043954,cellular component maintenance,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0060260,regulation of transcription initiation by RNA polymerase II,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0060261,positive regulation of transcription initiation by RNA polymerase II,215,38,5,3,0.88,0.03968242886963753,0.0397,True,3,3
+Midlife Peak,GO:0051051,negative regulation of transport,215,38,20,7,3.53,0.04096122062298765,0.0410,True,7,7
+Increasing Late,GO:0019731,antibacterial humoral response,215,31,4,4,0.58,0.00036347226737789326,0.00036,True,4,4
+Increasing Late,GO:0001906,cell killing,215,31,21,9,3.03,0.0007543950579349337,0.00075,True,9,9
+Increasing Late,GO:0001913,T cell mediated cytotoxicity,215,31,7,5,1.01,0.0007855099933412062,0.00079,True,5,5
+Increasing Late,GO:0002886,regulation of myeloid leukocyte mediated immunity,215,31,8,5,1.15,0.0018782881824588038,0.00188,True,5,5
+Increasing Late,GO:0002428,antigen processing and presentation of peptide antigen via MHC class Ib,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0002475,antigen processing and presentation via MHC class Ib,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0002477,antigen processing and presentation of exogenous peptide antigen via MHC class Ib,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0002483,antigen processing and presentation of endogenous peptide antigen,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0019883,antigen processing and presentation of endogenous antigen,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0019885,antigen processing and presentation of endogenous peptide antigen via MHC class I,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0032814,regulation of natural killer cell activation,215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:2001185,"regulation of CD8-positive, alpha-beta T cell activation",215,31,3,3,0.43,0.0027520043101469057,0.00275,True,3,3
+Increasing Late,GO:0001909,leukocyte mediated cytotoxicity,215,31,16,7,2.31,0.0029952229655279914,0.00300,True,7,7
+Increasing Late,GO:0002444,myeloid leukocyte mediated immunity,215,31,9,5,1.3,0.003789330232992959,0.00379,True,5,5
+Increasing Late,GO:0002704,negative regulation of leukocyte mediated immunity,215,31,9,5,1.3,0.003789330232992959,0.00379,True,5,5
+Increasing Late,GO:0001914,regulation of T cell mediated cytotoxicity,215,31,6,4,0.87,0.004393412585983431,0.00439,True,4,4
+Increasing Late,GO:0001910,regulation of leukocyte mediated cytotoxicity,215,31,13,6,1.87,0.004616132784272444,0.00462,True,6,6
+Increasing Late,GO:0009617,response to bacterium,215,31,37,11,5.33,0.006299524360425217,0.00630,True,11,11
+Increasing Late,GO:0001912,positive regulation of leukocyte mediated cytotoxicity,215,31,10,5,1.44,0.006795046856163183,0.00680,True,5,5
+Increasing Late,GO:0031341,regulation of cell killing,215,31,14,6,2.02,0.007241223081594482,0.00724,True,6,6
+Increasing Late,GO:0006950,response to stress,215,31,121,24,17.45,0.00769263529240283,0.00769,True,24,24
+Increasing Late,GO:0006952,defense response,215,31,80,18,11.53,0.009078351138731476,0.00908,True,18,18
+Increasing Late,GO:0001911,negative regulation of leukocyte mediated cytotoxicity,215,31,7,4,1.01,0.009203949376173064,0.00920,True,4,4
+Increasing Late,GO:0002888,positive regulation of myeloid leukocyte mediated immunity,215,31,7,4,1.01,0.009203949376173064,0.00920,True,4,4
+Increasing Late,GO:0031342,negative regulation of cell killing,215,31,7,4,1.01,0.009203949376173064,0.00920,True,4,4
+Increasing Late,GO:0031348,negative regulation of defense response,215,31,19,7,2.74,0.009515246092232477,0.00952,True,7,7
+Increasing Late,GO:0001794,type IIa hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0001796,regulation of type IIa hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0001798,positive regulation of type IIa hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0001916,positive regulation of T cell mediated cytotoxicity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002445,type II hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002474,antigen processing and presentation of peptide antigen via MHC class I,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002478,antigen processing and presentation of exogenous peptide antigen,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002716,negative regulation of natural killer cell mediated immunity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002892,regulation of type II hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0002894,positive regulation of type II hypersensitivity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0010977,negative regulation of neuron projection development,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0019884,antigen processing and presentation of exogenous antigen,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0030216,keratinocyte differentiation,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0036037,"CD8-positive, alpha-beta T cell activation",215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0045953,negative regulation of natural killer cell mediated cytotoxicity,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0048002,antigen processing and presentation of peptide antigen,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0098883,synapse pruning,215,31,4,3,0.58,0.009917600438453944,0.00992,True,3,3
+Increasing Late,GO:0031343,positive regulation of cell killing,215,31,11,5,1.59,0.011169219828093832,0.01117,True,5,5
+Increasing Late,GO:0045087,innate immune response,215,31,40,11,5.77,0.012444759798447063,0.01244,True,11,11
+Increasing Late,GO:0002703,regulation of leukocyte mediated immunity,215,31,25,8,3.6,0.014074339806864351,0.01407,True,8,8
+Increasing Late,GO:0002252,immune effector process,215,31,41,11,5.91,0.015306646591465155,0.01531,True,11,11
+Increasing Late,GO:0042742,defense response to bacterium,215,31,16,6,2.31,0.01550974962340817,0.01551,True,6,6
+Increasing Late,GO:0002228,natural killer cell mediated immunity,215,31,8,4,1.15,0.01652961056988733,0.01653,True,4,4
+Increasing Late,GO:0042267,natural killer cell mediated cytotoxicity,215,31,8,4,1.15,0.01652961056988733,0.01653,True,4,4
+Increasing Late,GO:0002526,acute inflammatory response,215,31,12,5,1.73,0.017166860359634602,0.01717,True,5,5
+Increasing Late,GO:0002698,negative regulation of immune effector process,215,31,12,5,1.73,0.017166860359634602,0.01717,True,5,5
+Increasing Late,GO:0050830,defense response to Gram-positive bacterium,215,31,12,5,1.73,0.017166860359634602,0.01717,True,5,5
+Increasing Late,GO:0001787,natural killer cell proliferation,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0001813,regulation of antibody-dependent cellular cytotoxicity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0001815,positive regulation of antibody-dependent cellular cytotoxicity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002370,natural killer cell cytokine production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002476,antigen processing and presentation of endogenous peptide antigen via MHC class Ib,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002484,antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002485,"antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway, TAP-dependent",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002486,"antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway, TAP-independent",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002519,natural killer cell tolerance induction,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002727,regulation of natural killer cell cytokine production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002729,positive regulation of natural killer cell cytokine production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0014060,regulation of epinephrine secretion,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032616,interleukin-13 production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032639,TRAIL production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032656,regulation of interleukin-13 production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032679,regulation of TRAIL production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032736,positive regulation of interleukin-13 production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032759,positive regulation of TRAIL production,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032816,positive regulation of natural killer cell activation,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032817,regulation of natural killer cell proliferation,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0032819,positive regulation of natural killer cell proliferation,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0035740,"CD8-positive, alpha-beta T cell proliferation",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0042270,protection from natural killer cell mediated cytotoxicity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0045736,negative regulation of cyclin-dependent protein serine/threonine kinase activity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0045745,positive regulation of G protein-coupled receptor signaling pathway,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0048241,epinephrine transport,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0048242,epinephrine secretion,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0050432,catecholamine secretion,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0050433,regulation of catecholamine secretion,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0090402,oncogene-induced cell senescence,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0090634,microglial cell mediated cytotoxicity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0150062,complement-mediated synapse pruning,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0150064,vertebrate eye-specific patterning,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:1904030,negative regulation of cyclin-dependent protein kinase activity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:1904149,regulation of microglial cell mediated cytotoxicity,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:1990000,amyloid fibril formation,215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:2000564,"regulation of CD8-positive, alpha-beta T cell proliferation",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:2000566,"positive regulation of CD8-positive, alpha-beta T cell proliferation",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:2001187,"positive regulation of CD8-positive, alpha-beta T cell activation",215,31,2,2,0.29,0.020212997174527274,0.02021,True,2,2
+Increasing Late,GO:0002443,leukocyte mediated immunity,215,31,32,9,4.61,0.02222951440834726,0.02223,True,9,9
+Increasing Late,GO:0002697,regulation of immune effector process,215,31,32,9,4.61,0.02222951440834726,0.02223,True,9,9
+Increasing Late,GO:0002524,hypersensitivity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002717,positive regulation of natural killer cell mediated immunity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002864,regulation of acute inflammatory response to antigenic stimulus,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002866,positive regulation of acute inflammatory response to antigenic stimulus,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002883,regulation of hypersensitivity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002885,positive regulation of hypersensitivity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0031345,negative regulation of cell projection organization,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0045954,positive regulation of natural killer cell mediated cytotoxicity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0048167,regulation of synaptic plasticity,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0050829,defense response to Gram-negative bacterium,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0150146,cell junction disassembly,215,31,5,3,0.72,0.022347023106512598,0.02235,True,3,3
+Increasing Late,GO:0002460,adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,215,31,27,8,3.89,0.0232253901728934,0.02323,True,8,8
+Increasing Late,GO:0002376,immune system process,215,31,107,21,15.43,0.023834827142600788,0.02383,True,21,21
+Increasing Late,GO:0002456,T cell mediated immunity,215,31,13,5,1.87,0.025011065094235955,0.02501,True,5,5
+Increasing Late,GO:0043207,response to external biotic stimulus,215,31,63,14,9.08,0.032547838425077136,0.03255,True,14,14
+Increasing Late,GO:0051707,response to other organism,215,31,63,14,9.08,0.032547838425077136,0.03255,True,14,14
+Increasing Late,GO:0050867,positive regulation of cell activation,215,31,34,9,4.9,0.033438479857066314,0.03344,True,9,9
+Increasing Late,GO:0009607,response to biotic stimulus,215,31,64,14,9.23,0.037580156186902115,0.03758,True,14,14
+Increasing Late,GO:0002438,acute inflammatory response to antigenic stimulus,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0002715,regulation of natural killer cell mediated immunity,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0030101,natural killer cell activation,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0030308,negative regulation of cell growth,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0032091,negative regulation of protein binding,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0035455,response to interferon-alpha,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0035456,response to interferon-beta,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0042269,regulation of natural killer cell mediated cytotoxicity,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0045824,negative regulation of innate immune response,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:1902075,cellular response to salt,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:1905954,positive regulation of lipid localization,215,31,6,3,0.87,0.04030063362704177,0.04030,True,3,3
+Increasing Late,GO:0050896,response to stimulus,215,31,175,29,25.23,0.04264087159910093,0.04264,True,29,29
+Increasing Late,GO:0009605,response to external stimulus,215,31,105,20,15.14,0.044773542348600655,0.04477,True,20,20
+Increasing Late,GO:0002822,regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,215,31,20,6,2.88,0.04837219715023451,0.04837,True,6,6
+Increasing Late,GO:0044419,biological process involved in interspecies interaction between organisms,215,31,66,14,9.52,0.049395462373034854,0.04940,True,14,14
+Increasing Late,GO:0048523,negative regulation of cellular process,215,31,113,21,16.29,0.04995792003831185,0.04996,True,21,21
+Increasing Gradual,GO:1902532,negative regulation of intracellular signal transduction,215,9,12,4,0.5,0.0006171317238839389,0.00062,True,4,4
+Increasing Gradual,GO:0001944,vasculature development,215,9,37,6,1.55,0.0010152409146774706,0.00102,True,6,6
+Increasing Gradual,GO:2001234,negative regulation of apoptotic signaling pathway,215,9,14,4,0.59,0.0011998513761981339,0.00120,True,4,4
+Increasing Gradual,GO:0035239,tube morphogenesis,215,9,39,6,1.63,0.0013851176477486,0.00139,True,6,6
+Increasing Gradual,GO:0006357,regulation of transcription by RNA polymerase II,215,9,57,7,2.39,0.0015547151172172,0.00155,True,7,7
+Increasing Gradual,GO:0006366,transcription by RNA polymerase II,215,9,57,7,2.39,0.0015547151172172,0.00155,True,7,7
+Increasing Gradual,GO:0034238,macrophage fusion,215,9,2,2,0.08,0.0015648772006085633,0.00156,True,2,2
+Increasing Gradual,GO:0043330,response to exogenous dsRNA,215,9,2,2,0.08,0.0015648772006085633,0.00156,True,2,2
+Increasing Gradual,GO:0014070,response to organic cyclic compound,215,9,26,5,1.09,0.0016007156597002345,0.00160,True,5,5
+Increasing Gradual,GO:0030522,intracellular receptor signaling pathway,215,9,7,3,0.29,0.0016514479397837095,0.00165,True,3,3
+Increasing Gradual,GO:0010467,gene expression,215,9,112,9,4.69,0.0024068377090466116,0.00241,True,9,9
+Increasing Gradual,GO:0031347,regulation of defense response,215,9,44,6,1.84,0.00278943434637549,0.00279,True,6,6
+Increasing Gradual,GO:0009059,macromolecule biosynthetic process,215,9,116,9,4.86,0.003339440041392869,0.00334,True,9,9
+Increasing Gradual,GO:0007259,receptor signaling pathway via JAK-STAT,215,9,18,4,0.75,0.00338787961671809,0.00339,True,4,4
+Increasing Gradual,GO:0006351,DNA-templated transcription,215,9,65,7,2.72,0.0037535649792536977,0.00375,True,7,7
+Increasing Gradual,GO:0006355,regulation of DNA-templated transcription,215,9,65,7,2.72,0.0037535649792536977,0.00375,True,7,7
+Increasing Gradual,GO:0032774,RNA biosynthetic process,215,9,65,7,2.72,0.0037535649792536977,0.00375,True,7,7
+Increasing Gradual,GO:2001141,regulation of RNA biosynthetic process,215,9,65,7,2.72,0.0037535649792536977,0.00375,True,7,7
+Increasing Gradual,GO:0035295,tube development,215,9,47,6,1.97,0.004061115352664546,0.00406,True,6,6
+Increasing Gradual,GO:0072359,circulatory system development,215,9,47,6,1.97,0.004061115352664546,0.00406,True,6,6
+Increasing Gradual,GO:0097696,receptor signaling pathway via STAT,215,9,19,4,0.8,0.004206294430485223,0.00421,True,4,4
+Increasing Gradual,GO:0009968,negative regulation of signal transduction,215,9,32,5,1.34,0.004412496119036704,0.00441,True,5,5
+Increasing Gradual,GO:0051252,regulation of RNA metabolic process,215,9,67,7,2.8,0.0045854451077129935,0.00459,True,7,7
+Increasing Gradual,GO:0080134,regulation of response to stress,215,9,67,7,2.8,0.0045854451077129935,0.00459,True,7,7
+Increasing Gradual,GO:0001655,urogenital system development,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0030850,prostate gland development,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0033143,regulation of intracellular steroid hormone receptor signaling pathway,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0033144,negative regulation of intracellular steroid hormone receptor signaling pathway,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0043331,response to dsRNA,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0060442,branching involved in prostate gland morphogenesis,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0060512,prostate gland morphogenesis,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0060740,prostate gland epithelium morphogenesis,215,9,3,2,0.13,0.004591775823381934,0.00459,True,2,2
+Increasing Gradual,GO:0016070,RNA metabolic process,215,9,68,7,2.85,0.005054545315093564,0.00505,True,7,7
+Increasing Gradual,GO:0097190,apoptotic signaling pathway,215,9,33,5,1.38,0.005109118717642984,0.00511,True,5,5
+Increasing Gradual,GO:2001233,regulation of apoptotic signaling pathway,215,9,20,4,0.84,0.005153369481238069,0.00515,True,4,4
+Increasing Gradual,GO:0034654,nucleobase-containing compound biosynthetic process,215,9,69,7,2.89,0.00556204235753074,0.00556,True,7,7
+Increasing Gradual,GO:0045944,positive regulation of transcription by RNA polymerase II,215,9,50,6,2.09,0.0057489473690393745,0.00575,True,6,6
+Increasing Gradual,GO:0001816,cytokine production,215,9,51,6,2.13,0.006418817480358904,0.00642,True,6,6
+Increasing Gradual,GO:0001568,blood vessel development,215,9,35,5,1.47,0.006743644993324789,0.00674,True,5,5
+Increasing Gradual,GO:0009725,response to hormone,215,9,35,5,1.47,0.006743644993324789,0.00674,True,5,5
+Increasing Gradual,GO:1904019,epithelial cell apoptotic process,215,9,11,3,0.46,0.007137269811309136,0.00714,True,3,3
+Increasing Gradual,GO:1904035,regulation of epithelial cell apoptotic process,215,9,11,3,0.46,0.007137269811309136,0.00714,True,3,3
+Increasing Gradual,GO:0044249,cellular biosynthetic process,215,9,126,9,5.27,0.0072129572178409335,0.00721,True,9,9
+Increasing Gradual,GO:0023057,negative regulation of signaling,215,9,36,5,1.51,0.00769219664002032,0.00769,True,5,5
+Increasing Gradual,GO:0009653,anatomical structure morphogenesis,215,9,73,7,3.06,0.00802369540924658,0.00802,True,7,7
+Increasing Gradual,GO:0018130,heterocycle biosynthetic process,215,9,73,7,3.06,0.00802369540924658,0.00802,True,7,7
+Increasing Gradual,GO:0019219,regulation of nucleobase-containing compound metabolic process,215,9,73,7,3.06,0.00802369540924658,0.00802,True,7,7
+Increasing Gradual,GO:0009058,biosynthetic process,215,9,128,9,5.36,0.008350223083123645,0.00835,True,9,9
+Increasing Gradual,GO:1901576,organic substance biosynthetic process,215,9,128,9,5.36,0.008350223083123645,0.00835,True,9,9
+Increasing Gradual,GO:0010648,negative regulation of cell communication,215,9,37,5,1.55,0.008735470972105143,0.00874,True,5,5
+Increasing Gradual,GO:0033993,response to lipid,215,9,37,5,1.55,0.008735470972105143,0.00874,True,5,5
+Increasing Gradual,GO:0000768,syncytium formation by plasma membrane fusion,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:0002221,pattern recognition receptor signaling pathway,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:0030518,intracellular steroid hormone receptor signaling pathway,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:0043401,steroid hormone mediated signaling pathway,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:0140253,cell-cell fusion,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:1904036,negative regulation of epithelial cell apoptotic process,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:2001243,negative regulation of intrinsic apoptotic signaling pathway,215,9,4,2,0.17,0.008982206608772554,0.00898,True,2,2
+Increasing Gradual,GO:0048545,response to steroid hormone,215,9,12,3,0.5,0.009310649173784206,0.00931,True,3,3
+Increasing Gradual,GO:0071356,cellular response to tumor necrosis factor,215,9,12,3,0.5,0.009310649173784206,0.00931,True,3,3
+Increasing Gradual,GO:0045893,positive regulation of DNA-templated transcription,215,9,55,6,2.3,0.009725874398861335,0.00973,True,6,6
+Increasing Gradual,GO:0051254,positive regulation of RNA metabolic process,215,9,55,6,2.3,0.009725874398861335,0.00973,True,6,6
+Increasing Gradual,GO:1902680,positive regulation of RNA biosynthetic process,215,9,55,6,2.3,0.009725874398861335,0.00973,True,6,6
+Increasing Gradual,GO:0022603,regulation of anatomical structure morphogenesis,215,9,38,5,1.59,0.009878916690518845,0.00988,True,5,5
+Increasing Gradual,GO:0019438,aromatic compound biosynthetic process,215,9,76,7,3.18,0.010395201156590055,0.01040,True,7,7
+Increasing Gradual,GO:0035556,intracellular signal transduction,215,9,76,7,3.18,0.010395201156590055,0.01040,True,7,7
+Increasing Gradual,GO:0030162,regulation of proteolysis,215,9,24,4,1,0.010423518857398043,0.01042,True,4,4
+Increasing Gradual,GO:0045765,regulation of angiogenesis,215,9,24,4,1,0.010423518857398043,0.01042,True,4,4
+Increasing Gradual,GO:1901342,regulation of vasculature development,215,9,24,4,1,0.010423518857398043,0.01042,True,4,4
+Increasing Gradual,GO:0009719,response to endogenous stimulus,215,9,56,6,2.34,0.010727581666233282,0.01073,True,6,6
+Increasing Gradual,GO:0032101,regulation of response to external stimulus,215,9,56,6,2.34,0.010727581666233282,0.01073,True,6,6
+Increasing Gradual,GO:0090304,nucleic acid metabolic process,215,9,77,7,3.22,0.011300456424609865,0.01130,True,7,7
+Increasing Gradual,GO:1901362,organic cyclic compound biosynthetic process,215,9,77,7,3.22,0.011300456424609865,0.01130,True,7,7
+Increasing Gradual,GO:0043281,regulation of cysteine-type endopeptidase activity involved in apoptotic process,215,9,13,3,0.54,0.011841619032351224,0.01184,True,3,3
+Increasing Gradual,GO:0061138,morphogenesis of a branching epithelium,215,9,13,3,0.54,0.011841619032351224,0.01184,True,3,3
+Increasing Gradual,GO:0097193,intrinsic apoptotic signaling pathway,215,9,13,3,0.54,0.011841619032351224,0.01184,True,3,3
+Increasing Gradual,GO:2000116,regulation of cysteine-type endopeptidase activity,215,9,13,3,0.54,0.011841619032351224,0.01184,True,3,3
+Increasing Gradual,GO:0043170,macromolecule metabolic process,215,9,133,9,5.57,0.011919959092387994,0.01192,True,9,9
+Increasing Gradual,GO:0010468,regulation of gene expression,215,9,103,8,4.31,0.012764067908276631,0.01276,True,8,8
+Increasing Gradual,GO:1902531,regulation of intracellular signal transduction,215,9,58,6,2.43,0.012967208041272995,0.01297,True,6,6
+Increasing Gradual,GO:0006139,nucleobase-containing compound metabolic process,215,9,79,7,3.31,0.013300836916732318,0.01330,True,7,7
+Increasing Gradual,GO:0006915,apoptotic process,215,9,79,7,3.31,0.013300836916732318,0.01330,True,7,7
+Increasing Gradual,GO:0009889,regulation of biosynthetic process,215,9,104,8,4.35,0.013727448373701868,0.01373,True,8,8
+Increasing Gradual,GO:0010556,regulation of macromolecule biosynthetic process,215,9,104,8,4.35,0.013727448373701868,0.01373,True,8,8
+Increasing Gradual,GO:0031326,regulation of cellular biosynthetic process,215,9,104,8,4.35,0.013727448373701868,0.01373,True,8,8
+Increasing Gradual,GO:0051171,regulation of nitrogen compound metabolic process,215,9,104,8,4.35,0.013727448373701868,0.01373,True,8,8
+Increasing Gradual,GO:0006949,syncytium formation,215,9,5,2,0.21,0.014641908853446722,0.01464,True,2,2
+Increasing Gradual,GO:0034114,regulation of heterotypic cell-cell adhesion,215,9,5,2,0.21,0.014641908853446722,0.01464,True,2,2
+Increasing Gradual,GO:0001763,morphogenesis of a branching structure,215,9,14,3,0.59,0.014743919302211165,0.01474,True,3,3
+Increasing Gradual,GO:0045861,negative regulation of proteolysis,215,9,14,3,0.59,0.014743919302211165,0.01474,True,3,3
+Increasing Gradual,GO:0050728,negative regulation of inflammatory response,215,9,14,3,0.59,0.014743919302211165,0.01474,True,3,3
+Increasing Gradual,GO:0071407,cellular response to organic cyclic compound,215,9,14,3,0.59,0.014743919302211165,0.01474,True,3,3
+Increasing Gradual,GO:0080090,regulation of primary metabolic process,215,9,105,8,4.4,0.0147510457104219,0.01475,True,8,8
+Increasing Gradual,GO:0045935,positive regulation of nucleobase-containing compound metabolic process,215,9,60,6,2.51,0.015547729206752946,0.01555,True,6,6
+Increasing Gradual,GO:0071396,cellular response to lipid,215,9,27,4,1.13,0.016190536785989224,0.01619,True,4,4
+Increasing Gradual,GO:0034612,response to tumor necrosis factor,215,9,15,3,0.63,0.018028861149938208,0.01803,True,3,3
+Increasing Gradual,GO:0008219,cell death,215,9,83,7,3.47,0.018149168304997822,0.01815,True,7,7
+Increasing Gradual,GO:0012501,programmed cell death,215,9,83,7,3.47,0.018149168304997822,0.01815,True,7,7
+Increasing Gradual,GO:0044271,cellular nitrogen compound biosynthetic process,215,9,84,7,3.52,0.019557011931799633,0.01956,True,7,7
+Increasing Gradual,GO:0046483,heterocycle metabolic process,215,9,84,7,3.52,0.019557011931799633,0.01956,True,7,7
+Increasing Gradual,GO:0051246,regulation of protein metabolic process,215,9,63,6,2.64,0.02012741489864102,0.02013,True,6,6
+Increasing Gradual,GO:0001562,response to protozoan,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0001783,B cell apoptotic process,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0002218,activation of innate immune response,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0002758,innate immune response-activating signaling pathway,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0002902,regulation of B cell apoptotic process,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0042832,defense response to protozoan,215,9,6,2,0.25,0.021480715732428008,0.02148,True,2,2
+Increasing Gradual,GO:0045787,positive regulation of cell cycle,215,9,16,3,0.67,0.02170546914104808,0.02171,True,3,3
+Increasing Gradual,GO:0052548,regulation of endopeptidase activity,215,9,16,3,0.67,0.02170546914104808,0.02171,True,3,3
+Increasing Gradual,GO:0010628,positive regulation of gene expression,215,9,64,6,2.68,0.021859227649862697,0.02186,True,6,6
+Increasing Gradual,GO:0048646,anatomical structure formation involved in morphogenesis,215,9,46,5,1.93,0.023286705686840076,0.02329,True,5,5
+Increasing Gradual,GO:0032944,regulation of mononuclear cell proliferation,215,9,30,4,1.26,0.023762801986962838,0.02376,True,4,4
+Increasing Gradual,GO:0050670,regulation of lymphocyte proliferation,215,9,30,4,1.26,0.023762801986962838,0.02376,True,4,4
+Increasing Gradual,GO:0051248,negative regulation of protein metabolic process,215,9,30,4,1.26,0.023762801986962838,0.02376,True,4,4
+Increasing Gradual,GO:0051336,regulation of hydrolase activity,215,9,30,4,1.26,0.023762801986962838,0.02376,True,4,4
+Increasing Gradual,GO:0070663,regulation of leukocyte proliferation,215,9,30,4,1.26,0.023762801986962838,0.02376,True,4,4
+Increasing Gradual,GO:0009891,positive regulation of biosynthetic process,215,9,87,7,3.64,0.02430560882768467,0.02431,True,7,7
+Increasing Gradual,GO:0010557,positive regulation of macromolecule biosynthetic process,215,9,87,7,3.64,0.02430560882768467,0.02431,True,7,7
+Increasing Gradual,GO:0031328,positive regulation of cellular biosynthetic process,215,9,87,7,3.64,0.02430560882768467,0.02431,True,7,7
+Increasing Gradual,GO:0052547,regulation of peptidase activity,215,9,17,3,0.71,0.025780618271179927,0.02578,True,3,3
+Increasing Gradual,GO:0006725,cellular aromatic compound metabolic process,215,9,88,7,3.68,0.026075445757954046,0.02608,True,7,7
+Increasing Gradual,GO:0051173,positive regulation of nitrogen compound metabolic process,215,9,88,7,3.68,0.026075445757954046,0.02608,True,7,7
+Increasing Gradual,GO:0001525,angiogenesis,215,9,31,4,1.3,0.02672183483940282,0.02672,True,4,4
+Increasing Gradual,GO:1901360,organic cyclic compound metabolic process,215,9,89,7,3.73,0.02794487212946963,0.02794,True,7,7
+Increasing Gradual,GO:0007163,establishment or maintenance of cell polarity,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:0032720,negative regulation of tumor necrosis factor production,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:0043154,negative regulation of cysteine-type endopeptidase activity involved in apoptotic process,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:0043536,positive regulation of blood vessel endothelial cell migration,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:2000117,negative regulation of cysteine-type endopeptidase activity,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:2001242,regulation of intrinsic apoptotic signaling pathway,215,9,7,2,0.29,0.029412422849485725,0.02941,True,2,2
+Increasing Gradual,GO:0048514,blood vessel morphogenesis,215,9,32,4,1.34,0.029908883228026553,0.02991,True,4,4
+Increasing Gradual,GO:0001558,regulation of cell growth,215,9,18,3,0.75,0.030259166002072294,0.03026,True,3,3
+Increasing Gradual,GO:0001935,endothelial cell proliferation,215,9,18,3,0.75,0.030259166002072294,0.03026,True,3,3
+Increasing Gradual,GO:0001936,regulation of endothelial cell proliferation,215,9,18,3,0.75,0.030259166002072294,0.03026,True,3,3
+Increasing Gradual,GO:0001817,regulation of cytokine production,215,9,49,5,2.05,0.030617875251776897,0.03062,True,5,5
+Increasing Gradual,GO:0000165,MAPK cascade,215,9,33,4,1.38,0.033329540401872554,0.03333,True,4,4
+Increasing Gradual,GO:0006508,proteolysis,215,9,33,4,1.38,0.033329540401872554,0.03333,True,4,4
+Increasing Gradual,GO:0051172,negative regulation of nitrogen compound metabolic process,215,9,50,5,2.09,0.033381089460969945,0.03338,True,5,5
+Increasing Gradual,GO:0065009,regulation of molecular function,215,9,70,6,2.93,0.0346917270492415,0.03469,True,6,6
+Increasing Gradual,GO:2000026,regulation of multicellular organismal development,215,9,70,6,2.93,0.0346917270492415,0.03469,True,6,6
+Increasing Gradual,GO:0002009,morphogenesis of an epithelium,215,9,19,3,0.8,0.03514407942174487,0.03514,True,3,3
+Increasing Gradual,GO:0031348,negative regulation of defense response,215,9,19,3,0.8,0.03514407942174487,0.03514,True,3,3
+Increasing Gradual,GO:0051607,defense response to virus,215,9,19,3,0.8,0.03514407942174487,0.03514,True,3,3
+Increasing Gradual,GO:0140546,defense response to symbiont,215,9,19,3,0.8,0.03514407942174487,0.03514,True,3,3
+Increasing Gradual,GO:0044237,cellular metabolic process,215,9,150,9,6.28,0.036334140847579514,0.03633,True,9,9
+Increasing Gradual,GO:0071704,organic substance metabolic process,215,9,150,9,6.28,0.036334140847579514,0.03633,True,9,9
+Increasing Gradual,GO:0060255,regulation of macromolecule metabolic process,215,9,119,8,4.98,0.037215784565917065,0.03722,True,8,8
+Increasing Gradual,GO:0009755,hormone-mediated signaling pathway,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0034113,heterotypic cell-cell adhesion,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0042531,positive regulation of tyrosine phosphorylation of STAT protein,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0043122,regulation of canonical NF-kappaB signal transduction,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0071383,cellular response to steroid hormone stimulus,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0072577,endothelial cell apoptotic process,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0097305,response to alcohol,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:1903556,negative regulation of tumor necrosis factor superfamily cytokine production,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:2000351,regulation of endothelial cell apoptotic process,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:2001237,negative regulation of extrinsic apoptotic signaling pathway,215,9,8,2,0.33,0.03835465995982243,0.03835,True,2,2
+Increasing Gradual,GO:0034641,cellular nitrogen compound metabolic process,215,9,94,7,3.93,0.038917738322718276,0.03892,True,7,7
+Increasing Gradual,GO:0032496,response to lipopolysaccharide,215,9,20,3,0.84,0.04043655764654019,0.04044,True,3,3
+Increasing Gradual,GO:0043009,chordate embryonic development,215,9,20,3,0.84,0.04043655764654019,0.04044,True,3,3
+Increasing Gradual,GO:0048729,tissue morphogenesis,215,9,20,3,0.84,0.04043655764654019,0.04044,True,3,3
+Increasing Gradual,GO:0002224,toll-like receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002317,plasma cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002756,MyD88-independent toll-like receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002875,negative regulation of chronic inflammatory response to antigenic stimulus,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002901,mature B cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002905,regulation of mature B cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0002906,negative regulation of mature B cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0003161,cardiac conduction system development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0003162,atrioventricular node development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0003292,cardiac septum cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0007528,neuromuscular junction development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0010087,phloem or xylem histogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0010742,macrophage derived foam cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0014834,skeletal muscle satellite cell maintenance involved in skeletal muscle regeneration,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0014904,myotube cell development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0030166,proteoglycan biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0030520,intracellular estrogen receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0030886,negative regulation of myeloid dendritic cell activation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0031398,positive regulation of protein ubiquitination,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0031643,positive regulation of myelination,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0031663,lipopolysaccharide-mediated signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0032878,regulation of establishment or maintenance of cell polarity,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0033031,positive regulation of neutrophil apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0033146,regulation of intracellular estrogen receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0033147,negative regulation of intracellular estrogen receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0034239,regulation of macrophage fusion,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0034240,negative regulation of macrophage fusion,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0034242,negative regulation of syncytium formation by plasma membrane fusion,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0034350,regulation of glial cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0034351,negative regulation of glial cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0035067,negative regulation of histone acetylation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0035630,bone mineralization involved in bone maturation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0035634,response to stilbenoid,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0035666,TRIF-dependent toll-like receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0036480,neuron intrinsic apoptotic signaling pathway in response to oxidative stress,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0043567,regulation of insulin-like growth factor receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0043568,positive regulation of insulin-like growth factor receptor signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0043931,ossification involved in bone maturation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0044546,NLRP3 inflammasome complex assembly,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0045019,negative regulation of nitric oxide biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0045347,negative regulation of MHC class II biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0046719,regulation by virus of viral protein levels in host cell,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0046725,negative regulation by virus of viral protein levels in host cell,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0048799,animal organ maturation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0050650,chondroitin sulfate proteoglycan biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0051045,negative regulation of membrane protein ectodomain proteolysis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0051124,synaptic assembly at neuromuscular junction,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0051450,myoblast proliferation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0051865,protein autoubiquitination,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060281,regulation of oocyte development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060283,negative regulation of oocyte development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060300,regulation of cytokine activity,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060302,negative regulation of cytokine activity,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060462,lung lobe development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060463,lung lobe morphogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060479,lung cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060487,lung epithelial cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060509,type I pneumocyte differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060510,type II pneumocyte differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060525,prostate glandular acinus development,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060526,prostate glandular acinus morphogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060527,prostate epithelial cord arborization involved in prostate glandular acinus morphogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060736,prostate gland growth,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060741,prostate gland stromal morphogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060920,cardiac pacemaker cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0060922,atrioventricular node cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0061140,lung secretory cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0061535,"glutamate secretion, neurotransmission",215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0061762,CAMKK-AMPK signaling cascade,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0070106,interleukin-27-mediated signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0070977,bone maturation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0071680,response to indole-3-methanol,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0071681,cellular response to indole-3-methanol,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0085020,protein K6-linked ubiquitination,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086001,cardiac muscle cell action potential,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086002,cardiac muscle cell action potential involved in contraction,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086003,cardiac muscle cell contraction,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086005,ventricular cardiac muscle cell action potential,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086009,membrane repolarization,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086011,membrane repolarization during action potential,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0086013,membrane repolarization during cardiac muscle cell action potential,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0090030,regulation of steroid hormone biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0090031,positive regulation of steroid hormone biosynthetic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0090077,foam cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0097306,cellular response to alcohol,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0098915,membrane repolarization during ventricular cardiac muscle cell action potential,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0099004,calmodulin dependent kinase signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0099170,postsynaptic modulation of chemical synaptic transmission,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0099622,cardiac muscle cell membrane repolarization,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0099625,ventricular cardiac muscle cell membrane repolarization,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0110025,DNA strand resection involved in replication fork processing,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0140632,canonical inflammasome complex assembly,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0141084,inflammasome-mediated signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900098,regulation of plasma cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900100,positive regulation of plasma cell differentiation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900141,regulation of oligodendrocyte apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900142,negative regulation of oligodendrocyte apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900623,regulation of monocyte aggregation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1900625,positive regulation of monocyte aggregation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1902042,negative regulation of extrinsic apoptotic signaling pathway via death domain receptors,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1902430,negative regulation of amyloid-beta formation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1902488,cholangiocyte apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1902992,negative regulation of amyloid precursor protein catabolic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1903376,regulation of oxidative stress-induced neuron intrinsic apoptotic signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1903377,negative regulation of oxidative stress-induced neuron intrinsic apoptotic signaling pathway,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1904192,regulation of cholangiocyte apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1904193,negative regulation of cholangiocyte apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1904406,negative regulation of nitric oxide metabolic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1904638,response to resveratrol,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1905879,regulation of oogenesis,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1990009,retinal cell apoptotic process,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1990314,cellular response to insulin-like growth factor stimulus,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1990573,potassium ion import across plasma membrane,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:1990775,endothelin production,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:2000001,regulation of DNA damage checkpoint,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:2000288,positive regulation of myoblast proliferation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:2000291,regulation of myoblast proliferation,215,9,1,1,0.04,0.04186046511627907,0.04186,True,1,1
+Increasing Gradual,GO:0048585,negative regulation of response to stimulus,215,9,53,5,2.22,0.042692911489705915,0.04269,True,5,5
+Increasing Gradual,GO:0031323,regulation of cellular metabolic process,215,9,122,8,5.11,0.044568519715364505,0.04457,True,8,8
+Increasing Gradual,GO:0015031,protein transport,215,9,36,4,1.51,0.04504141772865691,0.04504,True,4,4
+Increasing Gradual,GO:0018193,peptidyl-amino acid modification,215,9,36,4,1.51,0.04504141772865691,0.04504,True,4,4
+Increasing Gradual,GO:0002237,response to molecule of bacterial origin,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:0016049,cell growth,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:0043434,response to peptide hormone,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:0045766,positive regulation of angiogenesis,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:0050731,positive regulation of peptidyl-tyrosine phosphorylation,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:1904018,positive regulation of vasculature development,215,9,21,3,0.88,0.046136149580935155,0.04614,True,3,3
+Increasing Gradual,GO:0051247,positive regulation of protein metabolic process,215,9,54,5,2.26,0.04615159321238673,0.04615,True,5,5
+Increasing Gradual,GO:0007260,tyrosine phosphorylation of STAT protein,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0010466,negative regulation of peptidase activity,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0010951,negative regulation of endopeptidase activity,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0032615,interleukin-12 production,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0032655,regulation of interleukin-12 production,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0042509,regulation of tyrosine phosphorylation of STAT protein,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0042770,signal transduction in response to DNA damage,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0043535,regulation of blood vessel endothelial cell migration,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0048754,branching morphogenesis of an epithelial tube,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:1904705,regulation of vascular associated smooth muscle cell proliferation,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:1990874,vascular associated smooth muscle cell proliferation,215,9,9,2,0.38,0.048228765809745645,0.04823,True,2,2
+Increasing Gradual,GO:0045184,establishment of protein localization,215,9,37,4,1.55,0.04944213854763288,0.04944,True,4,4
+Midlife Decrease,GO:0002855,regulation of natural killer cell mediated immune response to tumor cell,215,15,2,2,0.14,0.0045642251684416425,0.0046,True,2,2
+Midlife Decrease,GO:0002858,regulation of natural killer cell mediated cytotoxicity directed against tumor cell target,215,15,2,2,0.14,0.0045642251684416425,0.0046,True,2,2
+Midlife Decrease,GO:0060038,cardiac muscle cell proliferation,215,15,2,2,0.14,0.0045642251684416425,0.0046,True,2,2
+Midlife Decrease,GO:0060043,regulation of cardiac muscle cell proliferation,215,15,2,2,0.14,0.0045642251684416425,0.0046,True,2,2
+Midlife Decrease,GO:0060045,positive regulation of cardiac muscle cell proliferation,215,15,2,2,0.14,0.0045642251684416425,0.0046,True,2,2
+Midlife Decrease,GO:0001657,ureteric bud development,215,15,8,3,0.56,0.012553958070393136,0.0126,True,3,3
+Midlife Decrease,GO:0001823,mesonephros development,215,15,8,3,0.56,0.012553958070393136,0.0126,True,3,3
+Midlife Decrease,GO:0072163,mesonephric epithelium development,215,15,8,3,0.56,0.012553958070393136,0.0126,True,3,3
+Midlife Decrease,GO:0072164,mesonephric tubule development,215,15,8,3,0.56,0.012553958070393136,0.0126,True,3,3
+Midlife Decrease,GO:0051054,positive regulation of DNA metabolic process,215,15,23,5,1.6,0.01310570241408991,0.0131,True,5,5
+Midlife Decrease,GO:0002420,natural killer cell mediated cytotoxicity directed against tumor cell target,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0002423,natural killer cell mediated immune response to tumor cell,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0010714,positive regulation of collagen metabolic process,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0018107,peptidyl-threonine phosphorylation,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0018210,peptidyl-threonine modification,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0032967,positive regulation of collagen biosynthetic process,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0043552,positive regulation of phosphatidylinositol 3-kinase activity,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0060563,neuroepithelial cell differentiation,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0061180,mammary gland epithelium development,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0070306,lens fiber cell differentiation,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0090218,positive regulation of lipid kinase activity,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0110110,positive regulation of animal organ morphogenesis,215,15,3,2,0.21,0.01313554003875459,0.0131,True,2,2
+Midlife Decrease,GO:0007405,neuroblast proliferation,215,15,9,3,0.63,0.018028861149938208,0.0180,True,3,3
+Midlife Decrease,GO:1902692,regulation of neuroblast proliferation,215,15,9,3,0.63,0.018028861149938208,0.0180,True,3,3
+Midlife Decrease,GO:0032101,regulation of response to external stimulus,215,15,56,8,3.91,0.018237672392016617,0.0182,True,8,8
+Midlife Decrease,GO:0006935,chemotaxis,215,15,25,5,1.74,0.019000838711861888,0.0190,True,5,5
+Midlife Decrease,GO:0042330,taxis,215,15,25,5,1.74,0.019000838711861888,0.0190,True,5,5
+Midlife Decrease,GO:0001773,myeloid dendritic cell activation,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0002088,lens development in camera-type eye,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0006026,aminoglycan catabolic process,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0006027,glycosaminoglycan catabolic process,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0014855,striated muscle cell proliferation,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0030214,hyaluronan catabolic process,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0032964,collagen biosynthetic process,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0032965,regulation of collagen biosynthetic process,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0043550,regulation of lipid kinase activity,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0055021,regulation of cardiac muscle tissue growth,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0055023,positive regulation of cardiac muscle tissue growth,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0060828,regulation of canonical Wnt signaling pathway,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0090263,positive regulation of canonical Wnt signaling pathway,215,15,4,2,0.28,0.025204113099077295,0.0252,True,2,2
+Midlife Decrease,GO:0032103,positive regulation of response to external stimulus,215,15,38,6,2.65,0.03036061095575526,0.0304,True,6,6
+Midlife Decrease,GO:0002708,positive regulation of lymphocyte mediated immunity,215,15,19,4,1.33,0.03196508679352759,0.0320,True,4,4
+Midlife Decrease,GO:0002714,positive regulation of B cell mediated immunity,215,15,11,3,0.77,0.03245930809586438,0.0325,True,3,3
+Midlife Decrease,GO:0002891,positive regulation of immunoglobulin mediated immune response,215,15,11,3,0.77,0.03245930809586438,0.0325,True,3,3
+Midlife Decrease,GO:0090068,positive regulation of cell cycle process,215,15,11,3,0.77,0.03245930809586438,0.0325,True,3,3
+Midlife Decrease,GO:0002684,positive regulation of immune system process,215,15,63,8,4.4,0.038117561012010116,0.0381,True,8,8
+Midlife Decrease,GO:0002706,regulation of lymphocyte mediated immunity,215,15,20,4,1.4,0.038242075136376195,0.0382,True,4,4
+Midlife Decrease,GO:0097530,granulocyte migration,215,15,20,4,1.4,0.038242075136376195,0.0382,True,4,4
+Midlife Decrease,GO:0002052,positive regulation of neuroblast proliferation,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0002834,regulation of response to tumor cell,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0002837,regulation of immune response to tumor cell,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0006936,muscle contraction,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0010596,negative regulation of endothelial cell migration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0010633,negative regulation of epithelial cell migration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0010761,fibroblast migration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0010762,regulation of fibroblast migration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0030111,regulation of Wnt signaling pathway,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0030177,positive regulation of Wnt signaling pathway,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0031100,animal organ regeneration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0035148,tube formation,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0035304,regulation of protein dephosphorylation,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0043117,positive regulation of vascular permeability,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0043537,negative regulation of blood vessel endothelial cell migration,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0045830,positive regulation of isotype switching,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0045911,positive regulation of DNA recombination,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0045931,positive regulation of mitotic cell cycle,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0046622,positive regulation of organ growth,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0055017,cardiac muscle tissue growth,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0060420,regulation of heart growth,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0060421,positive regulation of heart growth,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0072175,epithelial tube formation,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:1901989,positive regulation of cell cycle phase transition,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:1901992,positive regulation of mitotic cell cycle phase transition,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:1905332,positive regulation of morphogenesis of an epithelium,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:2000027,regulation of animal organ morphogenesis,215,15,5,2,0.35,0.040304128681661146,0.0403,True,2,2
+Midlife Decrease,GO:0031349,positive regulation of defense response,215,15,30,5,2.09,0.041093882750606756,0.0411,True,5,5
+Midlife Decrease,GO:0051052,regulation of DNA metabolic process,215,15,30,5,2.09,0.041093882750606756,0.0411,True,5,5
+Midlife Decrease,GO:0002712,regulation of B cell mediated immunity,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0002889,regulation of immunoglobulin mediated immune response,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0006909,phagocytosis,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0014706,striated muscle tissue development,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0018105,peptidyl-serine phosphorylation,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0018209,peptidyl-serine modification,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0048738,cardiac muscle tissue development,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0051301,cell division,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0071674,mononuclear cell migration,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0072073,kidney epithelium development,215,15,12,3,0.84,0.04143339172412495,0.0414,True,3,3
+Midlife Decrease,GO:0007010,cytoskeleton organization,215,15,21,4,1.47,0.045210194925722466,0.0452,True,4,4
+Midlife Decrease,GO:0050900,leukocyte migration,215,15,31,5,2.16,0.046916398255203606,0.0469,True,5,5
+Early Peak,GO:0051591,response to cAMP,215,8,3,2,0.11,0.003582809615790811,0.0036,True,2,2
+Early Peak,GO:0001953,negative regulation of cell-matrix adhesion,215,8,5,2,0.19,0.01149762982862774,0.0115,True,2,2
+Early Peak,GO:0010812,negative regulation of cell-substrate adhesion,215,8,6,2,0.22,0.01692151114644048,0.0169,True,2,2
+Early Peak,GO:0014074,response to purine-containing compound,215,8,6,2,0.22,0.01692151114644048,0.0169,True,2,2
+Early Peak,GO:0046683,response to organophosphorus,215,8,6,2,0.22,0.01692151114644048,0.0169,True,2,2
+Early Peak,GO:0034504,protein localization to nucleus,215,8,17,3,0.63,0.01808311435870867,0.0181,True,3,3
+Early Peak,GO:0072594,establishment of protein localization to organelle,215,8,17,3,0.63,0.01808311435870867,0.0181,True,3,3
+Early Peak,GO:0001952,regulation of cell-matrix adhesion,215,8,7,2,0.26,0.02324331731399639,0.0232,True,2,2
+Early Peak,GO:0033365,protein localization to organelle,215,8,20,3,0.74,0.028675494924772817,0.0287,True,3,3
+Early Peak,GO:0045184,establishment of protein localization,215,8,37,4,1.38,0.03135028629184278,0.0314,True,4,4
+Early Peak,GO:0051641,cellular localization,215,8,58,5,2.16,0.03469735223413359,0.0347,True,5,5
+Early Peak,GO:0001172,RNA-templated transcription,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0001961,positive regulation of cytokine-mediated signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0002752,cell surface pattern recognition receptor signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0006516,glycoprotein catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0009310,amine catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0009409,response to cold,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0010591,regulation of lamellipodium assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0010592,positive regulation of lamellipodium assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0015872,dopamine transport,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0019336,phenol-containing compound catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0019614,catechol-containing compound catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0030038,contractile actin filament bundle assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0030422,siRNA processing,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0032231,regulation of actin filament bundle assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0032232,negative regulation of actin filament bundle assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0033030,negative regulation of neutrophil apoptotic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0033120,positive regulation of RNA splicing,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0034142,toll-like receptor 4 signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0034143,regulation of toll-like receptor 4 signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0035313,"wound healing, spreading of epidermal cells",215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0038112,interleukin-8-mediated signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0042402,cellular biogenic amine catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0042420,dopamine catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0042424,catecholamine catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0042635,positive regulation of hair cycle,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0043149,stress fiber assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0043551,regulation of phosphatidylinositol 3-kinase activity,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0045663,positive regulation of myoblast differentiation,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051017,actin filament bundle assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051492,regulation of stress fiber assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051497,negative regulation of stress fiber assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051541,elastin metabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051583,dopamine uptake involved in synaptic transmission,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051934,catecholamine uptake involved in synaptic transmission,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0051965,positive regulation of synapse assembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060054,positive regulation of epithelial cell proliferation involved in wound healing,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060134,prepulse inhibition,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060309,elastin catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060338,regulation of type I interferon-mediated signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060339,negative regulation of type I interferon-mediated signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060340,positive regulation of type I interferon-mediated signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0060760,positive regulation of response to cytokine stimulus,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0061572,actin filament bundle organization,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0062207,regulation of pattern recognition receptor signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0070198,"protein localization to chromosome, telomeric region",215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0070199,establishment of protein localization to chromosome,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0070200,establishment of protein localization to telomere,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0090493,catecholamine uptake,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0090494,dopamine uptake,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0090674,endothelial cell-matrix adhesion via fibronectin,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0098758,response to interleukin-8,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0098759,cellular response to interleukin-8,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0120180,cell-substrate junction disassembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0120181,focal adhesion disassembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0120182,regulation of focal adhesion disassembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0120183,positive regulation of focal adhesion disassembly,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0140745,siRNA transcription,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0140895,cell surface toll-like receptor signaling pathway,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1900101,regulation of endoplasmic reticulum unfolded protein response,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1900103,positive regulation of endoplasmic reticulum unfolded protein response,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1901616,organic hydroxy compound catabolic process,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1903618,regulation of transdifferentiation,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1903620,positive regulation of transdifferentiation,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904749,regulation of protein localization to nucleolus,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904751,positive regulation of protein localization to nucleolus,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904752,regulation of vascular associated smooth muscle cell migration,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904754,positive regulation of vascular associated smooth muscle cell migration,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904904,regulation of endothelial cell-matrix adhesion via fibronectin,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:1904905,negative regulation of endothelial cell-matrix adhesion via fibronectin,215,8,1,1,0.04,0.037209302325581395,0.0372,True,1,1
+Early Peak,GO:0010657,muscle cell apoptotic process,215,8,9,2,0.33,0.03835465995982243,0.0384,True,2,2
+Early Peak,GO:0010660,regulation of muscle cell apoptotic process,215,8,9,2,0.33,0.03835465995982243,0.0384,True,2,2
+Early Peak,GO:0040014,regulation of multicellular organism growth,215,8,9,2,0.33,0.03835465995982243,0.0384,True,2,2
+Early Peak,GO:0071702,organic substance transport,215,8,62,5,2.31,0.04615091329390314,0.0462,True,5,5
+Early Peak,GO:1900182,positive regulation of protein localization to nucleus,215,8,10,2,0.37,0.04703644356209108,0.0470,True,2,2
+Early Peak,GO:0008104,protein localization,215,8,42,4,1.56,0.04874661396685044,0.0487,True,4,4
+Early Peak,GO:0006810,transport,215,8,87,6,3.24,0.049476622947071405,0.0495,True,6,6
+Decreasing Early,GO:0032989,cellular component morphogenesis,215,28,16,7,2.08,0.001529380553271715,0.0015,True,7,7
+Decreasing Early,GO:0032990,cell part morphogenesis,215,28,14,6,1.82,0.004130144611589151,0.0041,True,6,6
+Decreasing Early,GO:0048858,cell projection morphogenesis,215,28,14,6,1.82,0.004130144611589151,0.0041,True,6,6
+Decreasing Early,GO:0120039,plasma membrane bounded cell projection morphogenesis,215,28,14,6,1.82,0.004130144611589151,0.0041,True,6,6
+Decreasing Early,GO:0048812,neuron projection morphogenesis,215,28,11,5,1.43,0.00698837360173659,0.0070,True,5,5
+Decreasing Early,GO:0000902,cell morphogenesis,215,28,20,7,2.6,0.0070850521892195165,0.0071,True,7,7
+Decreasing Early,GO:0010763,positive regulation of fibroblast migration,215,28,4,3,0.52,0.007313191397980876,0.0073,True,3,3
+Decreasing Early,GO:0030258,lipid modification,215,28,4,3,0.52,0.007313191397980876,0.0073,True,3,3
+Decreasing Early,GO:0048813,dendrite morphogenesis,215,28,4,3,0.52,0.007313191397980876,0.0073,True,3,3
+Decreasing Early,GO:0030239,myofibril assembly,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0042541,hemoglobin biosynthetic process,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0045214,sarcomere organization,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0046470,phosphatidylcholine metabolic process,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0055002,striated muscle cell development,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0090051,negative regulation of cell migration involved in sprouting angiogenesis,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0098814,spontaneous synaptic transmission,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0099072,regulation of postsynaptic membrane neurotransmitter receptor levels,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:1902275,regulation of chromatin organization,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:1902683,regulation of receptor localization to synapse,215,28,2,2,0.26,0.016431210606389916,0.0164,True,2,2
+Decreasing Early,GO:0002042,cell migration involved in sprouting angiogenesis,215,28,5,3,0.65,0.016670496531714925,0.0167,True,3,3
+Decreasing Early,GO:0010761,fibroblast migration,215,28,5,3,0.65,0.016670496531714925,0.0167,True,3,3
+Decreasing Early,GO:0010762,regulation of fibroblast migration,215,28,5,3,0.65,0.016670496531714925,0.0167,True,3,3
+Decreasing Early,GO:0051604,protein maturation,215,28,10,4,1.3,0.028042106360691536,0.0280,True,4,4
+Decreasing Early,GO:0010811,positive regulation of cell-substrate adhesion,215,28,6,3,0.78,0.03040939692648318,0.0304,True,3,3
+Decreasing Early,GO:0010812,negative regulation of cell-substrate adhesion,215,28,6,3,0.78,0.03040939692648318,0.0304,True,3,3
+Decreasing Early,GO:0016358,dendrite development,215,28,6,3,0.78,0.03040939692648318,0.0304,True,3,3
+Decreasing Early,GO:0016485,protein processing,215,28,6,3,0.78,0.03040939692648318,0.0304,True,3,3
+Decreasing Early,GO:1990138,neuron projection extension,215,28,6,3,0.78,0.03040939692648318,0.0304,True,3,3
+Decreasing Early,GO:0031589,cell-substrate adhesion,215,28,15,5,1.95,0.03089932214174201,0.0309,True,5,5
+Decreasing Early,GO:0010810,regulation of cell-substrate adhesion,215,28,11,4,1.43,0.04007281079438007,0.0401,True,4,4
+Decreasing Early,GO:0010927,cellular component assembly involved in morphogenesis,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0019395,fatty acid oxidation,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0020027,hemoglobin metabolic process,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0034331,cell junction maintenance,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0034440,lipid oxidation,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0048714,positive regulation of oligodendrocyte differentiation,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0051588,regulation of neurotransmitter transport,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0051973,positive regulation of telomerase activity,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0060042,retina morphogenesis in camera-type eye,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0097120,receptor localization to synapse,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0099558,maintenance of synapse structure,215,28,3,2,0.39,0.04528225645986329,0.0453,True,2,2
+Decreasing Early,GO:0034250,positive regulation of amide metabolic process,215,28,7,3,0.91,0.0485526338114403,0.0486,True,3,3
+Late Peak,GO:0032905,transforming growth factor beta1 production,215,14,2,2,0.13,0.003955661812649424,0.004,True,2,2
+Late Peak,GO:0032908,regulation of transforming growth factor beta1 production,215,14,2,2,0.13,0.003955661812649424,0.004,True,2,2
+Late Peak,GO:0032914,positive regulation of transforming growth factor beta1 production,215,14,2,2,0.13,0.003955661812649424,0.004,True,2,2
+Late Peak,GO:0060148,positive regulation of post-transcriptional gene silencing,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:0070365,hepatocyte differentiation,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:0071548,response to dexamethasone,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:0071549,cellular response to dexamethasone stimulus,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:0071636,positive regulation of transforming growth factor beta production,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:1900370,positive regulation of post-transcriptional gene silencing by RNA,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:2000637,positive regulation of miRNA-mediated gene silencing,215,14,3,2,0.2,0.011421277064692,0.011,True,2,2
+Late Peak,GO:0021983,pituitary gland development,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0043949,regulation of cAMP-mediated signaling,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0043950,positive regulation of cAMP-mediated signaling,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0046165,alcohol biosynthetic process,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0060443,mammary gland morphogenesis,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0071384,cellular response to corticosteroid stimulus,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0071385,cellular response to glucocorticoid stimulus,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0071604,transforming growth factor beta production,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0071634,regulation of transforming growth factor beta production,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:1901655,cellular response to ketone,215,14,4,2,0.26,0.02198582694965791,0.022,True,2,2
+Late Peak,GO:0006066,alcohol metabolic process,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:0021536,diencephalon development,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:0033083,regulation of immature T cell proliferation,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:0033084,regulation of immature T cell proliferation in thymus,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:0048520,positive regulation of behavior,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:1901654,response to ketone,215,14,5,2,0.33,0.035270790154133196,0.035,True,2,2
+Late Peak,GO:0045893,positive regulation of DNA-templated transcription,215,14,55,7,3.58,0.03768076695775605,0.038,True,7,7
+Late Peak,GO:0051254,positive regulation of RNA metabolic process,215,14,55,7,3.58,0.03768076695775605,0.038,True,7,7
+Late Peak,GO:1902680,positive regulation of RNA biosynthetic process,215,14,55,7,3.58,0.03768076695775605,0.038,True,7,7
+Midlife Trough,GO:1904064,positive regulation of cation transmembrane transport,215,33,6,5,0.92,0.0003464921817657913,0.00035,True,5,5
+Midlife Trough,GO:0043270,positive regulation of monoatomic ion transport,215,33,12,7,1.84,0.0004953006240994347,0.00050,True,7,7
+Midlife Trough,GO:0034220,monoatomic ion transmembrane transport,215,33,17,8,2.61,0.0012093112184422185,0.00121,True,8,8
+Midlife Trough,GO:0019221,cytokine-mediated signaling pathway,215,33,31,11,4.76,0.0021552747842034548,0.00216,True,11,11
+Midlife Trough,GO:0034765,regulation of monoatomic ion transmembrane transport,215,33,11,6,1.69,0.0022215875289724662,0.00222,True,6,6
+Midlife Trough,GO:0046425,regulation of receptor signaling pathway via JAK-STAT,215,33,11,6,1.69,0.0022215875289724662,0.00222,True,6,6
+Midlife Trough,GO:0097553,calcium ion transmembrane import into cytosol,215,33,8,5,1.23,0.002554835856086625,0.00255,True,5,5
+Midlife Trough,GO:0035743,"CD4-positive, alpha-beta T cell cytokine production",215,33,3,3,0.46,0.0033403638523162448,0.00334,True,3,3
+Midlife Trough,GO:0051044,positive regulation of membrane protein ectodomain proteolysis,215,33,3,3,0.46,0.0033403638523162448,0.00334,True,3,3
+Midlife Trough,GO:0060559,positive regulation of calcidiol 1-monooxygenase activity,215,33,3,3,0.46,0.0033403638523162448,0.00334,True,3,3
+Midlife Trough,GO:0051235,maintenance of location,215,33,12,6,1.84,0.003947874433845499,0.00395,True,6,6
+Midlife Trough,GO:1904892,regulation of receptor signaling pathway via STAT,215,33,12,6,1.84,0.003947874433845499,0.00395,True,6,6
+Midlife Trough,GO:0098655,monoatomic cation transmembrane transport,215,33,16,7,2.46,0.004471283904875804,0.00447,True,7,7
+Midlife Trough,GO:0098660,inorganic ion transmembrane transport,215,33,16,7,2.46,0.004471283904875804,0.00447,True,7,7
+Midlife Trough,GO:0098662,inorganic cation transmembrane transport,215,33,16,7,2.46,0.004471283904875804,0.00447,True,7,7
+Midlife Trough,GO:0006811,monoatomic ion transport,215,33,25,9,3.84,0.005614431811387592,0.00561,True,9,9
+Midlife Trough,GO:0032637,interleukin-8 production,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0032677,regulation of interleukin-8 production,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0051208,sequestering of calcium ion,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0051209,release of sequestered calcium ion into cytosol,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0051282,regulation of sequestering of calcium ion,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0051283,negative regulation of sequestering of calcium ion,215,33,6,4,0.92,0.005617803197034587,0.00562,True,4,4
+Midlife Trough,GO:0034764,positive regulation of transmembrane transport,215,33,13,6,2,0.006513615421242996,0.00651,True,6,6
+Midlife Trough,GO:1903039,positive regulation of leukocyte cell-cell adhesion,215,33,26,9,3.99,0.007642810233500367,0.00764,True,9,9
+Midlife Trough,GO:0002694,regulation of leukocyte activation,215,33,46,13,7.06,0.008261310316314479,0.00826,True,13,13
+Midlife Trough,GO:0050863,regulation of T cell activation,215,33,31,10,4.76,0.008394100968761847,0.00839,True,10,10
+Midlife Trough,GO:0055085,transmembrane transport,215,33,31,10,4.76,0.008394100968761847,0.00839,True,10,10
+Midlife Trough,GO:0051249,regulation of lymphocyte activation,215,33,41,12,6.29,0.008609022361736825,0.00861,True,12,12
+Midlife Trough,GO:0002253,activation of immune response,215,33,22,8,3.38,0.00886110477806119,0.00886,True,8,8
+Midlife Trough,GO:0045582,positive regulation of T cell differentiation,215,33,10,5,1.53,0.009081896527558794,0.00908,True,5,5
+Midlife Trough,GO:0055074,calcium ion homeostasis,215,33,10,5,1.53,0.009081896527558794,0.00908,True,5,5
+Midlife Trough,GO:0070588,calcium ion transmembrane transport,215,33,10,5,1.53,0.009081896527558794,0.00908,True,5,5
+Midlife Trough,GO:1904062,regulation of monoatomic cation transmembrane transport,215,33,10,5,1.53,0.009081896527558794,0.00908,True,5,5
+Midlife Trough,GO:0042102,positive regulation of T cell proliferation,215,33,18,7,2.76,0.009820140310903771,0.00982,True,7,7
+Midlife Trough,GO:0050851,antigen receptor-mediated signaling pathway,215,33,14,6,2.15,0.010125657962288356,0.01013,True,6,6
+Midlife Trough,GO:0022409,positive regulation of cell-cell adhesion,215,33,27,9,4.14,0.010200641929815424,0.01020,True,9,9
+Midlife Trough,GO:0002443,leukocyte mediated immunity,215,33,32,10,4.91,0.010875452292165744,0.01088,True,10,10
+Midlife Trough,GO:1903037,regulation of leukocyte cell-cell adhesion,215,33,32,10,4.91,0.010875452292165744,0.01088,True,10,10
+Midlife Trough,GO:0006469,negative regulation of protein kinase activity,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:0010573,vascular endothelial growth factor production,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:0032722,positive regulation of chemokine production,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:0045429,positive regulation of nitric oxide biosynthetic process,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:0050766,positive regulation of phagocytosis,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:1904407,positive regulation of nitric oxide metabolic process,215,33,7,4,1.07,0.011670983310261913,0.01167,True,4,4
+Midlife Trough,GO:0002726,positive regulation of T cell cytokine production,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0006509,membrane protein ectodomain proteolysis,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0032411,positive regulation of transporter activity,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0032414,positive regulation of ion transmembrane transporter activity,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0032757,positive regulation of interleukin-8 production,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0032770,positive regulation of monooxygenase activity,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0035821,modulation of process of another organism,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0051043,regulation of membrane protein ectodomain proteolysis,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0060558,regulation of calcidiol 1-monooxygenase activity,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:1904427,positive regulation of calcium ion transmembrane transport,215,33,4,3,0.61,0.01194337641535714,0.01194,True,3,3
+Midlife Trough,GO:0034762,regulation of transmembrane transport,215,33,23,8,3.53,0.012076633665688803,0.01208,True,8,8
+Midlife Trough,GO:0050870,positive regulation of T cell activation,215,33,23,8,3.53,0.012076633665688803,0.01208,True,8,8
+Midlife Trough,GO:0043549,regulation of kinase activity,215,33,28,9,4.3,0.013371436653018974,0.01337,True,9,9
+Midlife Trough,GO:0043269,regulation of monoatomic ion transport,215,33,19,7,2.92,0.01381148280987342,0.01381,True,7,7
+Midlife Trough,GO:0051607,defense response to virus,215,33,19,7,2.92,0.01381148280987342,0.01381,True,7,7
+Midlife Trough,GO:0140546,defense response to symbiont,215,33,19,7,2.92,0.01381148280987342,0.01381,True,7,7
+Midlife Trough,GO:0002709,regulation of T cell mediated immunity,215,33,11,5,1.69,0.014798820693047407,0.01480,True,5,5
+Midlife Trough,GO:0045621,positive regulation of lymphocyte differentiation,215,33,11,5,1.69,0.014798820693047407,0.01480,True,5,5
+Midlife Trough,GO:0046635,positive regulation of alpha-beta T cell activation,215,33,11,5,1.69,0.014798820693047407,0.01480,True,5,5
+Midlife Trough,GO:0046634,regulation of alpha-beta T cell activation,215,33,15,6,2.3,0.014989635646084092,0.01499,True,6,6
+Midlife Trough,GO:0050865,regulation of cell activation,215,33,49,13,7.52,0.015253106866799523,0.01525,True,13,13
+Midlife Trough,GO:0006812,monoatomic cation transport,215,33,24,8,3.68,0.016097091496866427,0.01610,True,8,8
+Midlife Trough,GO:0030001,metal ion transport,215,33,24,8,3.68,0.016097091496866427,0.01610,True,8,8
+Midlife Trough,GO:0033674,positive regulation of kinase activity,215,33,24,8,3.68,0.016097091496866427,0.01610,True,8,8
+Midlife Trough,GO:0007159,leukocyte cell-cell adhesion,215,33,39,11,5.99,0.017166125067874346,0.01717,True,11,11
+Midlife Trough,GO:0002706,regulation of lymphocyte mediated immunity,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0002757,immune response-activating signaling pathway,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0002764,immune response-regulating signaling pathway,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0002822,regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0030595,leukocyte chemotaxis,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0032496,response to lipopolysaccharide,215,33,20,7,3.07,0.018871151676306704,0.01887,True,7,7
+Midlife Trough,GO:0002720,positive regulation of cytokine production involved in immune response,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0031644,regulation of nervous system process,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0033673,negative regulation of kinase activity,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0046427,positive regulation of receptor signaling pathway via JAK-STAT,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0050764,regulation of phagocytosis,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0051651,maintenance of location in cell,215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:2000516,"positive regulation of CD4-positive, alpha-beta T cell activation",215,33,8,4,1.23,0.020787130764437195,0.02079,True,4,4
+Midlife Trough,GO:0002703,regulation of leukocyte mediated immunity,215,33,25,8,3.84,0.02103010781944471,0.02103,True,8,8
+Midlife Trough,GO:0034341,response to type II interferon,215,33,16,6,2.46,0.021300646690809076,0.02130,True,6,6
+Midlife Trough,GO:0098771,inorganic ion homeostasis,215,33,16,6,2.46,0.021300646690809076,0.02130,True,6,6
+Midlife Trough,GO:0001776,leukocyte homeostasis,215,33,12,5,1.84,0.022549496592477347,0.02255,True,5,5
+Midlife Trough,GO:2000514,"regulation of CD4-positive, alpha-beta T cell activation",215,33,12,5,1.84,0.022549496592477347,0.02255,True,5,5
+Midlife Trough,GO:0002251,organ or tissue specific immune response,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0002827,positive regulation of T-helper 1 type immune response,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0002828,regulation of type 2 immune response,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0002830,positive regulation of type 2 immune response,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0002923,regulation of humoral immune response mediated by circulating immunoglobulin,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0002925,positive regulation of humoral immune response mediated by circulating immunoglobulin,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0030730,sequestering of triglyceride,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0031642,negative regulation of myelination,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0035744,T-helper 1 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0035745,T-helper 2 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0042092,type 2 immune response,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0043268,positive regulation of potassium ion transport,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0046136,positive regulation of vitamin metabolic process,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0050995,negative regulation of lipid catabolic process,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0051281,positive regulation of release of sequestered calcium ion into cytosol,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0051797,regulation of hair follicle development,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0051798,positive regulation of hair follicle development,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0060445,branching involved in salivary gland morphogenesis,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0060557,positive regulation of vitamin D biosynthetic process,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0060664,epithelial cell proliferation involved in salivary gland morphogenesis,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0061097,regulation of protein tyrosine kinase activity,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0070498,interleukin-1-mediated signaling pathway,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0098900,regulation of action potential,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:1901889,negative regulation of cell junction assembly,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:2000551,regulation of T-helper 2 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:2000553,positive regulation of T-helper 2 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:2000554,regulation of T-helper 1 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:2000556,positive regulation of T-helper 1 cell cytokine production,215,33,2,2,0.31,0.022951532275592268,0.02295,True,2,2
+Midlife Trough,GO:0051050,positive regulation of transport,215,33,46,12,7.06,0.02401621245239679,0.02402,True,12,12
+Midlife Trough,GO:0043207,response to external biotic stimulus,215,33,63,15,9.67,0.02476831511140647,0.02477,True,15,15
+Midlife Trough,GO:0051707,response to other organism,215,33,63,15,9.67,0.02476831511140647,0.02477,True,15,15
+Midlife Trough,GO:0002237,response to molecule of bacterial origin,215,33,21,7,3.22,0.02513550360617648,0.02514,True,7,7
+Midlife Trough,GO:0002275,myeloid cell activation involved in immune response,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0002369,T cell cytokine production,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0002724,regulation of T cell cytokine production,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0010818,T cell chemotaxis,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0010921,regulation of phosphatase activity,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0032743,positive regulation of interleukin-2 production,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0033619,membrane protein proteolysis,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0043457,regulation of cellular respiration,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0045732,positive regulation of protein catabolic process,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0046330,positive regulation of JNK cascade,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0051353,positive regulation of oxidoreductase activity,215,33,5,3,0.77,0.02670304725810976,0.02670,True,3,3
+Midlife Trough,GO:0002449,lymphocyte mediated immunity,215,33,26,8,3.99,0.026980017857642185,0.02698,True,8,8
+Midlife Trough,GO:0009607,response to biotic stimulus,215,33,64,15,9.82,0.028964332930891953,0.02896,True,15,15
+Midlife Trough,GO:0045321,leukocyte activation,215,33,64,15,9.82,0.028964332930891953,0.02896,True,15,15
+Midlife Trough,GO:0002377,immunoglobulin production,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0002429,immune response-activating cell surface receptor signaling pathway,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0002824,positive regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0010959,regulation of metal ion transport,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0071219,cellular response to molecule of bacterial origin,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0071222,cellular response to lipopolysaccharide,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:1902107,positive regulation of leukocyte differentiation,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:1903708,positive regulation of hemopoiesis,215,33,17,6,2.61,0.029234818639225328,0.02923,True,6,6
+Midlife Trough,GO:0007166,cell surface receptor signaling pathway,215,33,95,20,14.58,0.030769575273377262,0.03077,True,20,20
+Midlife Trough,GO:0034097,response to cytokine,215,33,53,13,8.13,0.031077332328301937,0.03108,True,13,13
+Midlife Trough,GO:0002367,cytokine production involved in immune response,215,33,13,5,2,0.03257192232449881,0.03257,True,5,5
+Midlife Trough,GO:0002456,T cell mediated immunity,215,33,13,5,2,0.03257192232449881,0.03257,True,5,5
+Midlife Trough,GO:0002637,regulation of immunoglobulin production,215,33,13,5,2,0.03257192232449881,0.03257,True,5,5
+Midlife Trough,GO:0002718,regulation of cytokine production involved in immune response,215,33,13,5,2,0.03257192232449881,0.03257,True,5,5
+Midlife Trough,GO:0002440,production of molecular mediator of immune response,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0002705,positive regulation of leukocyte mediated immunity,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0002819,regulation of adaptive immune response,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0009615,response to virus,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0032946,positive regulation of mononuclear cell proliferation,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0050671,positive regulation of lymphocyte proliferation,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0070665,positive regulation of leukocyte proliferation,215,33,22,7,3.38,0.03273022305929694,0.03273,True,7,7
+Midlife Trough,GO:0009617,response to bacterium,215,33,37,10,5.68,0.03275132647020067,0.03275,True,10,10
+Midlife Trough,GO:0022407,regulation of cell-cell adhesion,215,33,37,10,5.68,0.03275132647020067,0.03275,True,10,10
+Midlife Trough,GO:0002711,positive regulation of T cell mediated immunity,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0006874,intracellular calcium ion homeostasis,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0014009,glial cell proliferation,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0032611,interleukin-1 beta production,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0032642,regulation of chemokine production,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0032755,positive regulation of interleukin-6 production,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0051348,negative regulation of transferase activity,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0060251,regulation of glial cell proliferation,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:1904894,positive regulation of receptor signaling pathway via STAT,215,33,9,4,1.38,0.033329540401872554,0.03333,True,4,4
+Midlife Trough,GO:0002696,positive regulation of leukocyte activation,215,33,32,9,4.91,0.033890884857071514,0.03389,True,9,9
+Midlife Trough,GO:0002460,adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,215,33,27,8,4.14,0.03404501824830608,0.03405,True,8,8
+Midlife Trough,GO:0046649,lymphocyte activation,215,33,54,13,8.29,0.03650934879838331,0.03651,True,13,13
+Midlife Trough,GO:0098542,defense response to other organism,215,33,54,13,8.29,0.03650934879838331,0.03651,True,13,13
+Midlife Trough,GO:0006955,immune response,215,33,84,18,12.89,0.03813650489617025,0.03814,True,18,18
+Midlife Trough,GO:0002700,regulation of production of molecular mediator of immune response,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0002768,immune response-regulating cell surface receptor signaling pathway,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0006959,humoral immune response,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0007259,receptor signaling pathway via JAK-STAT,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0050801,monoatomic ion homeostasis,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0055080,monoatomic cation homeostasis,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0071216,cellular response to biotic stimulus,215,33,18,6,2.76,0.03894215780338607,0.03894,True,6,6
+Midlife Trough,GO:0044419,biological process involved in interspecies interaction between organisms,215,33,66,15,10.13,0.03900075858500855,0.03900,True,15,15
+Midlife Trough,GO:0023056,positive regulation of signaling,215,33,72,16,11.05,0.0392669421023286,0.03927,True,16,16
+Midlife Trough,GO:0043068,positive regulation of programmed cell death,215,33,38,10,5.83,0.03950924084602565,0.03951,True,10,10
+Midlife Trough,GO:1903131,mononuclear cell differentiation,215,33,38,10,5.83,0.03950924084602565,0.03951,True,10,10
+Midlife Trough,GO:0045785,positive regulation of cell adhesion,215,33,33,9,5.07,0.04138976554932568,0.04139,True,9,9
+Midlife Trough,GO:0051338,regulation of transferase activity,215,33,33,9,5.07,0.04138976554932568,0.04139,True,9,9
+Midlife Trough,GO:0042129,regulation of T cell proliferation,215,33,23,7,3.53,0.04176616841900051,0.04177,True,7,7
+Midlife Trough,GO:0045859,regulation of protein kinase activity,215,33,23,7,3.53,0.04176616841900051,0.04177,True,7,7
+Midlife Trough,GO:0051251,positive regulation of lymphocyte activation,215,33,28,8,4.3,0.042314450886420926,0.04231,True,8,8
+Midlife Trough,GO:0051347,positive regulation of transferase activity,215,33,28,8,4.3,0.042314450886420926,0.04231,True,8,8
+Midlife Trough,GO:0002521,leukocyte differentiation,215,33,44,11,6.75,0.04390184650558107,0.04390,True,11,11
+Midlife Trough,GO:0007155,cell adhesion,215,33,61,14,9.36,0.044145463897008755,0.04415,True,14,14
+Midlife Trough,GO:0010647,positive regulation of cell communication,215,33,73,16,11.2,0.04502797102285258,0.04503,True,16,16
+Midlife Trough,GO:0030593,neutrophil chemotaxis,215,33,14,5,2.15,0.04504206919239349,0.04504,True,5,5
+Midlife Trough,GO:0035710,"CD4-positive, alpha-beta T cell activation",215,33,14,5,2.15,0.04504206919239349,0.04504,True,5,5
+Midlife Trough,GO:0023052,signaling,215,33,139,26,21.33,0.046485948516887726,0.04649,True,26,26
+Midlife Trough,GO:0032943,mononuclear cell proliferation,215,33,39,10,5.99,0.04721376352814679,0.04721,True,10,10
+Midlife Trough,GO:0046651,lymphocyte proliferation,215,33,39,10,5.99,0.04721376352814679,0.04721,True,10,10
+Midlife Trough,GO:0070661,leukocyte proliferation,215,33,39,10,5.99,0.04721376352814679,0.04721,True,10,10
+Midlife Trough,GO:0002920,regulation of humoral immune response,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0002922,positive regulation of humoral immune response,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0006953,acute-phase response,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0007613,memory,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0010574,regulation of vascular endothelial growth factor production,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0010575,positive regulation of vascular endothelial growth factor production,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0014002,astrocyte development,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0032729,positive regulation of type II interferon production,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0032731,positive regulation of interleukin-1 beta production,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0035303,regulation of dephosphorylation,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0043123,positive regulation of canonical NF-kappaB signal transduction,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0046328,regulation of JNK cascade,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0048247,lymphocyte chemotaxis,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0050853,B cell receptor signaling pathway,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0060252,positive regulation of glial cell proliferation,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0072574,hepatocyte proliferation,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0072575,epithelial cell proliferation involved in liver morphogenesis,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0072576,liver morphogenesis,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0072678,T cell migration,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:1903169,regulation of calcium ion transmembrane transport,215,33,6,3,0.92,0.04778829131918495,0.04779,True,3,3
+Midlife Trough,GO:0002312,B cell activation involved in immune response,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0006809,nitric oxide biosynthetic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0031331,positive regulation of cellular catabolic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0032602,chemokine production,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0032612,interleukin-1 production,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0045428,regulation of nitric oxide biosynthetic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0046209,nitric oxide metabolic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0050852,T cell receptor signaling pathway,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0080164,regulation of nitric oxide metabolic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:2001057,reactive nitrogen species metabolic process,215,33,10,4,1.53,0.049494636318081715,0.04949,True,4,4
+Midlife Trough,GO:0030098,lymphocyte differentiation,215,33,34,9,5.22,0.04998298839095491,0.04998,True,9,9
+Midlife Trough,GO:0050867,positive regulation of cell activation,215,33,34,9,5.22,0.04998298839095491,0.04998,True,9,9

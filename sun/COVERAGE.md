@@ -47,37 +47,62 @@ For CD9 and CPT1A, the Mann–Whitney calculation recovers both printed values. 
 
 ## Main figures
 
-| Figure | Evidence available here | Still open |
+See [verification methods and limits](VERIFICATION.md) for tolerances, sources, computational choices and rerun instructions. Numerical tests, figure reconstructions and comparisons with archived notebook output answer different questions. A plot rebuilt using released annotations does not independently establish those annotations.
+
+| Figure | What the data support | What remains unresolved |
 | --- | --- | --- |
-| 1 | [Coronal counts](results/mice.csv), [fractions](results/fractions.csv), [composition](results/composition.csv) and Table S7 associations | Image processing, annotations, spatial maps, age trajectories and pathway analyses |
-| 2 | [Figure 2b](results/figure2b.csv), [SingleCell comparison](results/clocks.csv) and 14 sagittal comparisons in [Table S12](results/contrasts.csv) | Exact Figure 2c plotting values, six-section pilot in 2d and remaining external validation |
-| 3 | All 18 main exercise and OSKM comparisons, 18 restricted comparisons and [regional heat maps](results/intervention_regions.csv) | Embeddings, spatial insets, regional LPS estimates and disease cohorts |
-| 4 | [Coronal proximity](results/proximity.csv), [mean effects](results/proximity_summary.csv) and [20 spatial shuffles](results/proximity_permutations.csv) | Full numerical reference for shuffles, graph neural network training and perturbations in 4d–f |
-| 5 | Six tests for 5e, k and l and 28 cell counts in Table S16 | Molecular signatures, imputation, pathway tests, imaging and individual cell pairs in 5m |
+| 1 | [Spatial maps](extended/results/maps.png), [section labels](extended/results/sections_celltypes.png), fractions, composition and gene trends from the supplied matrices. | Original imaging, segmentation, cell calls and manual region boundaries. Of 23,760 trajectory classes, 107 differ. |
+| 2 | All 108 printed values in [2b](results/figure2b.csv), [SingleCell comparison](results/clocks.csv), and 14 sagittal comparisons in 2e. | Exact 2c plotting values and the six-section pilot in 2d. The pilot estimates agree with archived output only. |
+| 3 | [Intervention embeddings](extended/results/conditions.png), 18 main and 18 filtered contrasts, [regional estimates](results/intervention_regions.csv), [Allen LPS](extended/results/allen_regions.csv), [Zeng](extended/results/zeng_regions.csv) and [Kukanja](extended/results/kukanja_regions.csv) calculations. | Injury labels and regional assignments, exact plotted values in external heat maps and selected spatial insets. |
+| 4 | [Coronal effects](results/proximity.csv) and [20 spatial shuffles](results/proximity_permutations.csv). Two [GIN refits](VERIFICATION.md#figure-4ef) recover opposite NSC and T-cell directions. | Original shuffles, graph files, trained weights and exact perturbation counts and distributions. |
+| 5 | [Measured genes](extended/results/figure5_genes.csv), [locations](extended/results/sections_locations.png), [niche markers](extended/results/sections_niche.png), [Stat1](extended/results/sections_Stat1.png), [Gamt](extended/results/sections_Gamt.png), six tests from summary data and 28 proximity counts. | Imputed expression, calibration and signatures, pathway tests on imputed genes, microscopy and QuPath measurements, and the individual cell pairs in 5m. |
 
 ## Extended Data
 
-| Figures | Status |
+| Figure | Evidence and limits |
 | --- | --- |
-| 1–3 | Coronal composition uses supplied labels. Raw quality control, external comparisons, marker maps and anatomical annotation remain open. |
-| 4 | Gene associations are available. Cluster profiles, trajectory assignments and gene ontology results remain open. |
-| 5 | [Neighbourhood sweep and regional checks](REGIONS.md) cover 5a and 5h–j. Mouse overlap and missing regional predictions limit interpretation. Batch, cross-type and enrichment comparisons remain open. |
-| 6–8 | Selected sagittal and intervention estimates and [Allen point estimates for 6a, 6b and 8a](ALLEN.md) are available. Regional external validation, cell composition tests and disease or injury analyses remain open. |
-| 9–11 | Main coronal matching is available. Additional distance, activation, age and intervention comparisons remain open. |
-| 12 | Selected source workbook tests are available. Imputation quality, pathway and imaging checks remain open. |
+| 1 | [Final measurements](extended/results/filtered_qc.csv), [filter counts](extended/results/filter_steps.csv) and [expression quantiles](extended/results/expression_quantiles.png). Upstream raw quality control and full external comparison remain open. |
+| 2 | [Marker heat maps](extended/results/markers.png) and supplied cell labels. No de novo cluster validation. |
+| 3 | [Cortical markers](extended/results/cortex_markers.csv) and regional composition. Manual boundary tracing is unverified. |
+| 4 | [3, 9 and 15 clusters](extended/results/cluster_profiles.csv) and [membership](extended/results/membership.png). [Panel c](extended/results/go_ed4c.png) agrees on 243 occupied or blank tiles conditional on the published pathway tables. |
+| 5 | [Neighbourhood sweep and regional predictions](REGIONS.md), [batch transfer](extended/results/batch_transfer.csv), [within batch](extended/results/cv_batch.csv), [cross-type predictions](extended/results/cross_type.csv) and [GO tiles](extended/results/go_image_checks.csv). Panels e and f agree on 1,064 tile states. The 28-mouse dissociated-cell predictions in d are missing. |
+| 6 | [Allen](ALLEN.md), [22 cerebellum and olfactory bulb estimates](extended/results/sagittal_checks.csv) and [Ximerakis](extended/results/ximerakis.csv). The 22 use notebook values as reference. Full prediction densities and every interval remain unchecked. |
+| 7 | [Released UMAP coordinates by arm](extended/results/conditions.png). All 66 [two-sided mouse-level Mann–Whitney comparisons](extended/results/intervention_composition.csv) agree with the displayed nominal p-value or NS label. No new embedding was fitted. |
+| 8 | [Allen expression](extended/results/allen_expression.csv) matches all 16 group sizes and the eight p-value annotations in b. Seven p-values are below 10⁻²⁰, including numerical underflow. The OPC comparison in VEN gives 0.00868. [Zeng](extended/results/zeng.csv) matches all four primary contrasts. Other external maps have incomplete numerical references. |
+| 9 | [Levene tests](extended/results/equal_variance.csv), [regions](extended/results/regional_proximity.csv), [age groups](extended/results/age_proximity.csv), [distance gradients](extended/results/distance_gradients.csv). Two injury comparisons prevent a complete rerun of 9f. |
+| 10 | [Activation tests](extended/results/activation.csv) give 0.95 and 0.39 as printed. Microglia have 16 near and 15 far, reversed relative to the caption. Oligodendrocytes have 64 in each set. [Histogram bins](extended/results/activation_histograms.csv) and effect sizes were computed. Exact densities and heat-map values are unavailable. |
+| 11 | [Exercise](extended/results/exercise_effects.csv) and [reprogramming](extended/results/reprogramming_effects.csv) means calculated. Independent cutoff discrepancies remain. |
+| 12 | [Old Allen mice](extended/results/allen_old_proximity.csv) give mean T-cell effects of +0.499 in controls and −0.018 with LPS. The reference is graphical. Measured Ifng is available. The full imputation, pathway and histology checks remain open. |
 
-## Supplementary figures and tables
+## Supplementary figures
 
-| Item | Status |
+| Figure | Evidence and limits |
 | --- | --- |
-| Figures 1–3 | Pathways, trajectory clusters and dissociated-cell comparisons remain open. |
-| Figures 4–5 | Clock coefficients and selected distributions are summarized numerically. Complete heat maps, pilot and distribution plots remain open. |
-| Figures 6–8 | The ranking in 7b agrees. Panel 7a and remaining robustness checks in 6 and 8 remain open. |
-| Tables S1–S5 | Panel identity and final coronal sample counts checked. Earlier filtering, imaging and marker classification remain open. |
-| Tables S6–S7 | 90 coronal composition rows and 3,960 gene associations agree. Other composition rows and trajectory labels remain open. |
-| Tables S8–S9, S11, S13 | Gene ontology analyses remain outside this release. |
-| Table S10 | All [4,200 published coefficients](results/agreement.csv) agree within 10⁻¹⁰. |
-| Table S12 | [Sun cohort checks](results/followup_checks.csv) and [Allen checks](results/allen_checks.csv) together cover 76 of 130 main estimates, 44 of 56 mean-imputation estimates and 52 of 56 filtered estimates. The remaining 54, 12 and 4 estimates are open. See [the Allen analysis](ALLEN.md) for the repeated donor label and sensitivity to grouping. |
-| Tables S14–S16 | All 252 coronal pair counts and tests, 214 numerical effects, 38 omitted effects, two coronal means and 28 near counts agree. Remaining cohorts and downstream expression analyses remain open. |
+| 1 | [Increasing](extended/results/go_s1a.png) and [decreasing](extended/results/go_s1b.png) pathways recover all 91 printed row labels in order from the published tables. [Subregion comparison](extended/results/regional_expression.png) includes alternate normalizations. |
+| 2 | [Gene assignments](extended/results/trajectories.csv) and [nine profiles](extended/results/profiles_9.png). Selected heat maps remain approximate because assignments differ. |
+| 3 | The 28-mouse prediction files used by notebook 3A are missing. The separate Ximerakis comparison cannot substitute for them. |
+| 4 | The [coefficient map](extended/results/coefficient_heatmap.png) uses all 4,200 checked values. Layout is redrawn. |
+| 5 | Coronal and sagittal predictions calculated. Pilot data and the full distribution plots are missing. |
+| 6 | [Four marker proportions among 1,042 T cells](extended/results/t_cell_markers.csv) and [alternative matching, batch and unsmoothed analyses](extended/results/proximity_variations.csv). Full pseudobulk sensitivity is outstanding. |
+| 7 | [Measured-gene comparisons](extended/results/spillover.csv), [refitted clocks](extended/results/cv_filtered.csv) and [filtered contrasts](results/filtered_contrasts.csv). All 18 ranked positions in 7b agree. Original spillover measurement remains unavailable. |
+| 8 | [Ring-restricted and distance comparisons](extended/results/distance_gradients.csv) calculated. Full numerical agreement under all matching variants is unverified. |
 
-An exact table match measures computational reproducibility conditional on the supplied data. Generalization to another laboratory requires a separate cohort with comparable gene coverage, cell labels and animal identifiers. The Allen comparisons are sensitive to spatial grouping and do not test neural stem cells or neuroblasts.
+## Supplementary tables
+
+| Table | What was established |
+| --- | --- |
+| S1 | All four datasets contain the 300 panel genes. Gene selection rationale and probe design were taken as given. |
+| S2 | All 12 [pooled final-cell means](extended/results/filtered_qc.csv) differ from the table. Processing stage and aggregation require clarification. The other eight measures need image or transcript masks. |
+| S3 | The 50 published filtering sequences are non-increasing. All 50 final counts match. Intermediate exclusions cannot be independently recovered from retained cells. |
+| S4 | All 50 final sample sizes, ages, cohorts and slide IDs match across 4,230,943 cells. |
+| S5 | Compared the annotation lists with the release. The sagittal data also contain Unknown. Marker thresholds and manual calls are unverified. |
+| S6 | All 90 [coronal](extended/results/aging_coronal_composition.csv) and 17 [sagittal](extended/results/aging_sagittal_composition.csv) rows agree within 10⁻¹⁰. |
+| S7 | All 3,960 [gene associations](extended/results/gene_age.csv) agree within 10⁻¹⁰. Of 23,760 trajectory classes, 23,653 agree. |
+| S8, S9, S11, S13 | [Recalculation](extended/results/go_reconstruction.csv) recovers 3,256, 1,043, 2,974 and 499 records respectively. [Text filtering](VERIFICATION.md#gene-trajectories-and-pathways) accounts for 35 more hits under numeric filtering. |
+| S10 | All [4,200 published coefficients](results/agreement.csv) agree within 10⁻¹⁰. |
+| S12 | [200 of 242 point estimates](extended/results/s12.csv) match at three significant figures, including repeated rows. The other 42 are pilot estimates. Saved notebook agreement does not count as a data rerun. |
+| S14 | All 252 comparisons agree for counts and tests, with 214 populated effects and 38 blanks. |
+| S15 | [13 of 15 estimates](extended/results/s15.csv) agree within 0.0001. Two Androvic entries lack the required cell and injury labels. |
+| S16 | All 28 near-cell counts match. This does not verify imputation or downstream pathway claims. |
+
+Agreement with the published analysis is conditional on the measurements and preprocessing supplied by the authors. In particular, these checks cannot establish restored cellular function or independent replication of OSKM effects.

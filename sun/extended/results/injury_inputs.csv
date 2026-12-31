@@ -1,0 +1,4 @@
+sample,cells,same_ids,columns,shared_genes,metadata
+GSM6125919,97459,True,385,64,fov|volume|center_x|center_y|min_x|max_x|min_y|max_y
+GSM6125920,123651,True,385,64,fov|volume|center_x|center_y|min_x|max_x|min_y|max_y
+GSM6125921,126858,True,385,64,fov|volume|center_x|center_y|min_x|max_x|min_y|max_y

@@ -1,0 +1,19 @@
+cell_type,minimum,eligible
+Neuron-Excitatory,8,False
+Neuron-Inhibitory,81,True
+Neuron-MSN,0,False
+Astrocyte,275,True
+Microglia,84,True
+Oligodendrocyte,86,True
+OPC,52,True
+Endothelial,128,True
+Pericyte,29,True
+VSMC,12,False
+VLMC,9,False
+Ependymal,0,False
+Neuroblast,0,False
+NSC,0,False
+Macrophage,7,False
+Neutrophil,0,False
+T cell,0,False
+B cell,0,False

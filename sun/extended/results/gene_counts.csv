@@ -1,0 +1,19 @@
+cell_type,increasing,decreasing
+Astrocyte,22,5
+B cell,9,16
+Endothelial,19,8
+Ependymal,24,26
+Macrophage,10,20
+Microglia,38,22
+NSC,13,17
+Neuroblast,17,18
+Neuron-Excitatory,10,3
+Neuron-Inhibitory,12,5
+Neuron-MSN,17,4
+Neutrophil,10,7
+OPC,17,19
+Oligodendrocyte,29,24
+Pericyte,20,11
+T cell,23,19
+VLMC,2,4
+VSMC,6,12

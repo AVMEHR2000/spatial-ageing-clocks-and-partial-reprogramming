@@ -1,0 +1,1101 @@
+scope,prediction,centering,matching,effector,target,near,far,effect
+all,shared,shared,shared,Astrocyte,Astrocyte,12069,12013,0.2964251335526027
+all,shared,shared,shared,Astrocyte,Endothelial,12359,12308,0.09198749913934093
+all,shared,shared,shared,Astrocyte,Macrophage,285,248,0.0544989114542577
+all,shared,shared,shared,Astrocyte,Microglia,5860,5809,0.05790711423263192
+all,shared,shared,shared,Astrocyte,Neuron-Excitatory,44062,44038,-0.017060382146835158
+all,shared,shared,shared,Astrocyte,Neuron-MSN,21183,21101,0.15367189789849311
+all,shared,shared,shared,Astrocyte,Oligodendrocyte,27396,27318,0.03518165488912305
+all,shared,shared,shared,Astrocyte,OPC,3695,3653,0.04280610901978322
+all,shared,shared,shared,Astrocyte,Pericyte,3543,3511,-0.06787185801725144
+all,shared,shared,shared,Astrocyte,T cell,82,42,
+all,shared,shared,shared,Endothelial,Astrocyte,16966,16966,-0.09715354710190284
+all,shared,shared,shared,Endothelial,Endothelial,10385,10383,-0.08972881364480578
+all,shared,shared,shared,Endothelial,Macrophage,393,347,-0.09678871632525622
+all,shared,shared,shared,Endothelial,Microglia,6781,6780,-0.052627785495524014
+all,shared,shared,shared,Endothelial,Neuron-Excitatory,45436,45433,-0.06837473345863194
+all,shared,shared,shared,Endothelial,Neuron-MSN,20752,20727,0.01522894149807784
+all,shared,shared,shared,Endothelial,Oligodendrocyte,18748,18746,-0.1333833756087474
+all,shared,shared,shared,Endothelial,OPC,3624,3622,-0.028270063605401064
+all,shared,shared,shared,Endothelial,Pericyte,5257,5255,0.08151492705958355
+all,shared,shared,shared,Endothelial,T cell,108,49,
+all,shared,shared,shared,Macrophage,Astrocyte,985,985,0.4789856452069398
+all,shared,shared,shared,Macrophage,Endothelial,761,761,-0.05756354521040272
+all,shared,shared,shared,Macrophage,Macrophage,100,100,-0.03444252372826073
+all,shared,shared,shared,Macrophage,Microglia,189,189,0.3485936180389432
+all,shared,shared,shared,Macrophage,Neuron-Excitatory,1105,1105,-0.001106650782565954
+all,shared,shared,shared,Macrophage,Neuron-MSN,294,293,0.29539356152417334
+all,shared,shared,shared,Macrophage,Oligodendrocyte,467,467,-0.12106153570691235
+all,shared,shared,shared,Macrophage,OPC,97,97,0.05020756847184758
+all,shared,shared,shared,Macrophage,Pericyte,458,458,-0.6172675577804712
+all,shared,shared,shared,Macrophage,T cell,42,37,
+all,shared,shared,shared,Microglia,Astrocyte,9395,9395,-0.0663162331322689
+all,shared,shared,shared,Microglia,Endothelial,8114,8113,-0.03490418162353397
+all,shared,shared,shared,Microglia,Macrophage,183,179,-0.01703950594105265
+all,shared,shared,shared,Microglia,Microglia,1211,1211,0.09221694751129388
+all,shared,shared,shared,Microglia,Neuron-Excitatory,23461,23461,-0.000826966387685205
+all,shared,shared,shared,Microglia,Neuron-MSN,10924,10916,-0.036443169589005474
+all,shared,shared,shared,Microglia,Oligodendrocyte,13170,13169,0.04938014910930249
+all,shared,shared,shared,Microglia,OPC,2131,2130,-0.08341583483824902
+all,shared,shared,shared,Microglia,Pericyte,2383,2380,0.04897586201922501
+all,shared,shared,shared,Microglia,T cell,51,34,
+all,shared,shared,shared,Neuron-Excitatory,Astrocyte,4520,4520,-0.14203945351078565
+all,shared,shared,shared,Neuron-Excitatory,Endothelial,1549,1547,-0.1901854515132054
+all,shared,shared,shared,Neuron-Excitatory,Macrophage,258,159,0.17777247910845073
+all,shared,shared,shared,Neuron-Excitatory,Microglia,1079,1077,-0.28515073750611364
+all,shared,shared,shared,Neuron-Excitatory,Neuron-Excitatory,1544,1529,0.13362016482147046
+all,shared,shared,shared,Neuron-Excitatory,Neuron-MSN,642,564,0.06974652524484762
+all,shared,shared,shared,Neuron-Excitatory,Oligodendrocyte,6664,6654,-0.6804035286723654
+all,shared,shared,shared,Neuron-Excitatory,OPC,911,910,-0.03189496142789254
+all,shared,shared,shared,Neuron-Excitatory,Pericyte,661,654,-0.044978635671911224
+all,shared,shared,shared,Neuron-Excitatory,T cell,77,36,
+all,shared,shared,shared,Neuron-MSN,Astrocyte,1671,1671,0.17832856773426614
+all,shared,shared,shared,Neuron-MSN,Endothelial,1059,1059,-0.18496132786126174
+all,shared,shared,shared,Neuron-MSN,Macrophage,85,63,0.09879687179491374
+all,shared,shared,shared,Neuron-MSN,Microglia,494,493,-0.30357663957053577
+all,shared,shared,shared,Neuron-MSN,Neuron-Excitatory,3506,3485,-0.02430820017804495
+all,shared,shared,shared,Neuron-MSN,Neuron-MSN,370,285,-0.30106185062611246
+all,shared,shared,shared,Neuron-MSN,Oligodendrocyte,2853,2852,0.1025958784589681
+all,shared,shared,shared,Neuron-MSN,OPC,287,284,-0.1362694568889791
+all,shared,shared,shared,Neuron-MSN,Pericyte,318,314,0.20089288547278009
+all,shared,shared,shared,Neuron-MSN,T cell,29,8,
+all,shared,shared,shared,Oligodendrocyte,Astrocyte,13695,13693,-0.05625897135961291
+all,shared,shared,shared,Oligodendrocyte,Endothelial,11824,11823,-0.006557549090200041
+all,shared,shared,shared,Oligodendrocyte,Macrophage,273,246,0.020661383552916586
+all,shared,shared,shared,Oligodendrocyte,Microglia,5947,5945,0.0007930366813383627
+all,shared,shared,shared,Oligodendrocyte,Neuron-Excitatory,39606,39573,-0.007089230890593926
+all,shared,shared,shared,Oligodendrocyte,Neuron-MSN,23598,23576,-0.13805746958868123
+all,shared,shared,shared,Oligodendrocyte,Oligodendrocyte,20538,20537,0.01916820412882489
+all,shared,shared,shared,Oligodendrocyte,OPC,2976,2966,-0.17047566129296335
+all,shared,shared,shared,Oligodendrocyte,Pericyte,3236,3229,0.18018455614635687
+all,shared,shared,shared,Oligodendrocyte,T cell,74,37,
+all,shared,shared,shared,OPC,Astrocyte,6128,6128,0.031023810076980532
+all,shared,shared,shared,OPC,Endothelial,4132,4132,0.0008222698263119295
+all,shared,shared,shared,OPC,Macrophage,100,95,0.20953035918068336
+all,shared,shared,shared,OPC,Microglia,2127,2126,-0.02684034021783286
+all,shared,shared,shared,OPC,Neuron-Excitatory,13755,13752,0.06352254394238394
+all,shared,shared,shared,OPC,Neuron-MSN,4766,4760,0.1065719811794484
+all,shared,shared,shared,OPC,Oligodendrocyte,7901,7901,-0.10515879085403712
+all,shared,shared,shared,OPC,OPC,1309,1309,-0.09119603854607869
+all,shared,shared,shared,OPC,Pericyte,1093,1090,-0.001043018819989716
+all,shared,shared,shared,OPC,T cell,15,9,
+all,shared,shared,shared,Pericyte,Astrocyte,6224,6224,0.09484508192568014
+all,shared,shared,shared,Pericyte,Endothelial,7762,7762,-0.1224900383729894
+all,shared,shared,shared,Pericyte,Macrophage,294,286,-0.19318187113698793
+all,shared,shared,shared,Pericyte,Microglia,2294,2294,0.04853344300984409
+all,shared,shared,shared,Pericyte,Neuron-Excitatory,13068,13063,-0.06103385262782543
+all,shared,shared,shared,Pericyte,Neuron-MSN,6461,6454,0.08977021138694798
+all,shared,shared,shared,Pericyte,Oligodendrocyte,5710,5709,-0.05625735366804858
+all,shared,shared,shared,Pericyte,OPC,1060,1059,-0.0037046065045149954
+all,shared,shared,shared,Pericyte,Pericyte,1325,1325,-0.6990764889161875
+all,shared,shared,shared,Pericyte,T cell,59,42,
+all,shared,shared,shared,T cell,Astrocyte,185,185,0.4620556107698248
+all,shared,shared,shared,T cell,Endothelial,250,250,0.24020786390932988
+all,shared,shared,shared,T cell,Macrophage,45,44,
+all,shared,shared,shared,T cell,Microglia,57,57,0.5816154924116236
+all,shared,shared,shared,T cell,Neuron-Excitatory,145,145,0.2178876151831251
+all,shared,shared,shared,T cell,Neuron-MSN,75,74,-0.07363602563753949
+all,shared,shared,shared,T cell,Oligodendrocyte,169,169,0.9978124875619189
+all,shared,shared,shared,T cell,OPC,16,16,
+all,shared,shared,shared,T cell,Pericyte,119,119,-0.812237761277107
+all,shared,shared,shared,T cell,T cell,30,26,
+all,shared,shared,separate,Astrocyte,Astrocyte,10799,10741,0.31843965717750883
+all,shared,shared,separate,Astrocyte,Endothelial,11592,11541,0.10900551395635237
+all,shared,shared,separate,Astrocyte,Macrophage,284,242,0.04403810902435359
+all,shared,shared,separate,Astrocyte,Microglia,5589,5538,0.04988902824579223
+all,shared,shared,separate,Astrocyte,Neuron-Excitatory,40016,39992,-0.030444445268299425
+all,shared,shared,separate,Astrocyte,Neuron-MSN,19652,19577,0.16879507320745266
+all,shared,shared,separate,Astrocyte,Oligodendrocyte,25213,25135,0.04217179336326983
+all,shared,shared,separate,Astrocyte,OPC,3510,3467,0.06487969942432097
+all,shared,shared,separate,Astrocyte,Pericyte,3372,3340,-0.04327908848621792
+all,shared,shared,separate,Astrocyte,T cell,77,40,
+all,shared,shared,separate,Endothelial,Astrocyte,16452,16452,-0.0893739313638804
+all,shared,shared,separate,Endothelial,Endothelial,9576,9574,-0.0664335912323533
+all,shared,shared,separate,Endothelial,Macrophage,380,334,-0.10209089189922342
+all,shared,shared,separate,Endothelial,Microglia,6662,6661,-0.054843354192836515
+all,shared,shared,separate,Endothelial,Neuron-Excitatory,42053,42052,-0.07144563746270526
+all,shared,shared,separate,Endothelial,Neuron-MSN,19203,19178,0.007709937186570652
+all,shared,shared,separate,Endothelial,Oligodendrocyte,17043,17041,-0.13799925355937193
+all,shared,shared,separate,Endothelial,OPC,3472,3469,-0.02248806891258264
+all,shared,shared,separate,Endothelial,Pericyte,5279,5277,0.08285691854186678
+all,shared,shared,separate,Endothelial,T cell,105,46,
+all,shared,shared,separate,Macrophage,Astrocyte,940,940,0.5216228184171391
+all,shared,shared,separate,Macrophage,Endothelial,733,733,-0.012795418192885873
+all,shared,shared,separate,Macrophage,Macrophage,97,97,0.019570204030980642
+all,shared,shared,separate,Macrophage,Microglia,172,172,0.3712941717507614
+all,shared,shared,separate,Macrophage,Neuron-Excitatory,959,959,0.008027104779402135
+all,shared,shared,separate,Macrophage,Neuron-MSN,271,270,0.3156877399618336
+all,shared,shared,separate,Macrophage,Oligodendrocyte,435,435,-0.13024419614192334
+all,shared,shared,separate,Macrophage,OPC,89,89,0.1572488056235864
+all,shared,shared,separate,Macrophage,Pericyte,450,450,-0.6006979896155297
+all,shared,shared,separate,Macrophage,T cell,42,37,
+all,shared,shared,separate,Microglia,Astrocyte,8752,8752,-0.04959056945240612
+all,shared,shared,separate,Microglia,Endothelial,7657,7656,-0.009100740184777656
+all,shared,shared,separate,Microglia,Macrophage,168,164,0.013355983003320243
+all,shared,shared,separate,Microglia,Microglia,972,972,0.0898298440450035
+all,shared,shared,separate,Microglia,Neuron-Excitatory,21609,21609,-0.006568478419036812
+all,shared,shared,separate,Microglia,Neuron-MSN,10090,10082,-0.06757167358969213
+all,shared,shared,separate,Microglia,Oligodendrocyte,12221,12220,0.06009599261261042
+all,shared,shared,separate,Microglia,OPC,2002,2001,-0.07118308601090101
+all,shared,shared,separate,Microglia,Pericyte,2225,2224,0.06615024538235546
+all,shared,shared,separate,Microglia,T cell,51,35,
+all,shared,shared,separate,Neuron-Excitatory,Astrocyte,4338,4337,-0.21354339813933204
+all,shared,shared,separate,Neuron-Excitatory,Endothelial,1429,1427,-0.11420423523694145
+all,shared,shared,separate,Neuron-Excitatory,Macrophage,260,157,0.1772634042136676
+all,shared,shared,separate,Neuron-Excitatory,Microglia,1013,1011,-0.2819655925933669
+all,shared,shared,separate,Neuron-Excitatory,Neuron-Excitatory,1664,1651,0.13866838741157736
+all,shared,shared,separate,Neuron-Excitatory,Neuron-MSN,572,494,0.059260555431898114
+all,shared,shared,separate,Neuron-Excitatory,Oligodendrocyte,4411,4409,-1.0610179680106075
+all,shared,shared,separate,Neuron-Excitatory,OPC,853,852,-0.0876447047625916
+all,shared,shared,separate,Neuron-Excitatory,Pericyte,625,623,-0.016732095749505106
+all,shared,shared,separate,Neuron-Excitatory,T cell,73,33,
+all,shared,shared,separate,Neuron-MSN,Astrocyte,1071,1070,0.4385987443312517
+all,shared,shared,separate,Neuron-MSN,Endothelial,379,379,-0.03979656565238306
+all,shared,shared,separate,Neuron-MSN,Macrophage,77,59,0.01940405212861364
+all,shared,shared,separate,Neuron-MSN,Microglia,233,232,-0.09469016953745911
+all,shared,shared,separate,Neuron-MSN,Neuron-Excitatory,696,675,-0.0792873553908805
+all,shared,shared,separate,Neuron-MSN,Neuron-MSN,365,280,-0.2674566806922889
+all,shared,shared,separate,Neuron-MSN,Oligodendrocyte,1291,1290,0.27166601959234976
+all,shared,shared,separate,Neuron-MSN,OPC,149,146,-0.21583837052094268
+all,shared,shared,separate,Neuron-MSN,Pericyte,153,149,-0.13934392146437483
+all,shared,shared,separate,Neuron-MSN,T cell,30,9,
+all,shared,shared,separate,Oligodendrocyte,Astrocyte,13382,13379,-0.0408491823926562
+all,shared,shared,separate,Oligodendrocyte,Endothelial,11497,11496,0.01177106921570083
+all,shared,shared,separate,Oligodendrocyte,Macrophage,263,235,0.041502337323794415
+all,shared,shared,separate,Oligodendrocyte,Microglia,5832,5830,0.0002554730489623229
+all,shared,shared,separate,Oligodendrocyte,Neuron-Excitatory,40286,40253,-0.006913444939415449
+all,shared,shared,separate,Oligodendrocyte,Neuron-MSN,21144,21124,-0.1418223681049708
+all,shared,shared,separate,Oligodendrocyte,Oligodendrocyte,20738,20737,0.025806540169008633
+all,shared,shared,separate,Oligodendrocyte,OPC,2918,2908,-0.15296428915031832
+all,shared,shared,separate,Oligodendrocyte,Pericyte,3150,3148,0.19474135318202163
+all,shared,shared,separate,Oligodendrocyte,T cell,74,36,
+all,shared,shared,separate,OPC,Astrocyte,5694,5694,0.030470547531920893
+all,shared,shared,separate,OPC,Endothelial,3825,3825,0.03418177440550196
+all,shared,shared,separate,OPC,Macrophage,88,83,0.11892398826822402
+all,shared,shared,separate,OPC,Microglia,1998,1997,-0.01771853699727633
+all,shared,shared,separate,OPC,Neuron-Excitatory,12456,12453,0.04544944215600088
+all,shared,shared,separate,OPC,Neuron-MSN,4368,4362,0.09995392289019236
+all,shared,shared,separate,OPC,Oligodendrocyte,7272,7272,-0.11211422064426427
+all,shared,shared,separate,OPC,OPC,1208,1208,-0.06329523827951242
+all,shared,shared,separate,OPC,Pericyte,997,994,0.027723262783622093
+all,shared,shared,separate,OPC,T cell,15,8,
+all,shared,shared,separate,Pericyte,Astrocyte,5800,5800,0.1261316238549202
+all,shared,shared,separate,Pericyte,Endothelial,7421,7421,-0.10471313871369341
+all,shared,shared,separate,Pericyte,Macrophage,285,277,-0.14293085841946027
+all,shared,shared,separate,Pericyte,Microglia,2134,2134,0.05210090036659387
+all,shared,shared,separate,Pericyte,Neuron-Excitatory,11646,11641,-0.09048593714057339
+all,shared,shared,separate,Pericyte,Neuron-MSN,5995,5988,0.09813793251942128
+all,shared,shared,separate,Pericyte,Oligodendrocyte,5117,5116,-0.04660479578917376
+all,shared,shared,separate,Pericyte,OPC,980,979,0.04614260999528958
+all,shared,shared,separate,Pericyte,Pericyte,1311,1311,-0.7247546451422635
+all,shared,shared,separate,Pericyte,T cell,59,41,
+all,shared,shared,separate,T cell,Astrocyte,178,178,0.5263442476608131
+all,shared,shared,separate,T cell,Endothelial,247,247,0.2404309345192584
+all,shared,shared,separate,T cell,Macrophage,45,44,
+all,shared,shared,separate,T cell,Microglia,54,54,0.5643229116985308
+all,shared,shared,separate,T cell,Neuron-Excitatory,133,133,0.27524126926602466
+all,shared,shared,separate,T cell,Neuron-MSN,74,73,-0.07851309602824462
+all,shared,shared,separate,T cell,Oligodendrocyte,165,165,1.0215659586673713
+all,shared,shared,separate,T cell,OPC,15,15,
+all,shared,shared,separate,T cell,Pericyte,118,118,-0.797040215323625
+all,shared,shared,separate,T cell,T cell,30,26,
+all,shared,separate,shared,Astrocyte,Astrocyte,12069,12013,0.3128999445071274
+all,shared,separate,shared,Astrocyte,Endothelial,12359,12308,0.10036639430923289
+all,shared,separate,shared,Astrocyte,Macrophage,285,248,0.05766274076893221
+all,shared,separate,shared,Astrocyte,Microglia,5860,5809,0.05877016663311561
+all,shared,separate,shared,Astrocyte,Neuron-Excitatory,44062,44038,-0.020913408682815767
+all,shared,separate,shared,Astrocyte,Neuron-MSN,21183,21101,0.15242333848777473
+all,shared,separate,shared,Astrocyte,Oligodendrocyte,27396,27318,0.040471558680931635
+all,shared,separate,shared,Astrocyte,OPC,3695,3653,0.06280017555667032
+all,shared,separate,shared,Astrocyte,Pericyte,3543,3511,-0.06168413575803712
+all,shared,separate,shared,Astrocyte,T cell,82,42,
+all,shared,separate,shared,Endothelial,Astrocyte,16966,16966,-0.09373872780433637
+all,shared,separate,shared,Endothelial,Endothelial,10385,10383,-0.08161365500179135
+all,shared,separate,shared,Endothelial,Macrophage,393,347,-0.09761982970045034
+all,shared,separate,shared,Endothelial,Microglia,6781,6780,-0.05195556828443721
+all,shared,separate,shared,Endothelial,Neuron-Excitatory,45436,45433,-0.06941135580812839
+all,shared,separate,shared,Endothelial,Neuron-MSN,20752,20727,0.007185119367341938
+all,shared,separate,shared,Endothelial,Oligodendrocyte,18748,18746,-0.13211849503877912
+all,shared,separate,shared,Endothelial,OPC,3624,3622,-0.023256293318019147
+all,shared,separate,shared,Endothelial,Pericyte,5257,5255,0.0820004969726882
+all,shared,separate,shared,Endothelial,T cell,108,49,
+all,shared,separate,shared,Macrophage,Astrocyte,985,985,0.49868033395163686
+all,shared,separate,shared,Macrophage,Endothelial,761,761,-0.04043479916211418
+all,shared,separate,shared,Macrophage,Macrophage,100,100,-0.03443973249064535
+all,shared,separate,shared,Macrophage,Microglia,189,189,0.35407511322543017
+all,shared,separate,shared,Macrophage,Neuron-Excitatory,1105,1105,-0.01738853096592899
+all,shared,separate,shared,Macrophage,Neuron-MSN,294,293,0.2936420287477066
+all,shared,separate,shared,Macrophage,Oligodendrocyte,467,467,-0.1099902725069392
+all,shared,separate,shared,Macrophage,OPC,97,97,0.06243117629198825
+all,shared,separate,shared,Macrophage,Pericyte,458,458,-0.6096418391508855
+all,shared,separate,shared,Macrophage,T cell,42,37,
+all,shared,separate,shared,Microglia,Astrocyte,9395,9395,-0.05829925449882006
+all,shared,separate,shared,Microglia,Endothelial,8114,8113,-0.02816170857431512
+all,shared,separate,shared,Microglia,Macrophage,183,179,-0.006963960396967959
+all,shared,separate,shared,Microglia,Microglia,1211,1211,0.09753519121327703
+all,shared,separate,shared,Microglia,Neuron-Excitatory,23461,23461,-0.003227522823770139
+all,shared,separate,shared,Microglia,Neuron-MSN,10924,10916,-0.045942043257455975
+all,shared,separate,shared,Microglia,Oligodendrocyte,13170,13169,0.05321503607179884
+all,shared,separate,shared,Microglia,OPC,2131,2130,-0.07826140133011142
+all,shared,separate,shared,Microglia,Pericyte,2383,2380,0.05456012013282007
+all,shared,separate,shared,Microglia,T cell,51,34,
+all,shared,separate,shared,Neuron-Excitatory,Astrocyte,4520,4520,-0.16522527676992416
+all,shared,separate,shared,Neuron-Excitatory,Endothelial,1549,1547,-0.19890103198782516
+all,shared,separate,shared,Neuron-Excitatory,Macrophage,258,159,0.1783286871987066
+all,shared,separate,shared,Neuron-Excitatory,Microglia,1079,1077,-0.28783110632345005
+all,shared,separate,shared,Neuron-Excitatory,Neuron-Excitatory,1544,1529,0.13390582311029042
+all,shared,separate,shared,Neuron-Excitatory,Neuron-MSN,642,564,0.06945383288559695
+all,shared,separate,shared,Neuron-Excitatory,Oligodendrocyte,6664,6654,-0.7349328501878538
+all,shared,separate,shared,Neuron-Excitatory,OPC,911,910,-0.04173750569426252
+all,shared,separate,shared,Neuron-Excitatory,Pericyte,661,654,-0.054967161074105764
+all,shared,separate,shared,Neuron-Excitatory,T cell,77,36,
+all,shared,separate,shared,Neuron-MSN,Astrocyte,1671,1671,0.22854605392584276
+all,shared,separate,shared,Neuron-MSN,Endothelial,1059,1059,-0.1522948431708486
+all,shared,separate,shared,Neuron-MSN,Macrophage,85,63,0.1013898104121711
+all,shared,separate,shared,Neuron-MSN,Microglia,494,493,-0.29402465288718593
+all,shared,separate,shared,Neuron-MSN,Neuron-Excitatory,3506,3485,-0.030065767405993392
+all,shared,separate,shared,Neuron-MSN,Neuron-MSN,370,285,-0.30174652047877126
+all,shared,separate,shared,Neuron-MSN,Oligodendrocyte,2853,2852,0.15956168830419057
+all,shared,separate,shared,Neuron-MSN,OPC,287,284,-0.1295779581159657
+all,shared,separate,shared,Neuron-MSN,Pericyte,318,314,0.19318740578604268
+all,shared,separate,shared,Neuron-MSN,T cell,29,8,
+all,shared,separate,shared,Oligodendrocyte,Astrocyte,13695,13693,-0.05011402208124688
+all,shared,separate,shared,Oligodendrocyte,Endothelial,11824,11823,0.002360241510432887
+all,shared,separate,shared,Oligodendrocyte,Macrophage,273,246,0.020706582797689076
+all,shared,separate,shared,Oligodendrocyte,Microglia,5947,5945,0.0026703834702083025
+all,shared,separate,shared,Oligodendrocyte,Neuron-Excitatory,39606,39573,-0.010462003564990661
+all,shared,separate,shared,Oligodendrocyte,Neuron-MSN,23598,23576,-0.15363721534194671
+all,shared,separate,shared,Oligodendrocyte,Oligodendrocyte,20538,20537,0.022263980224676506
+all,shared,separate,shared,Oligodendrocyte,OPC,2976,2966,-0.16341351155643083
+all,shared,separate,shared,Oligodendrocyte,Pericyte,3236,3229,0.18417783709953295
+all,shared,separate,shared,Oligodendrocyte,T cell,74,37,
+all,shared,separate,shared,OPC,Astrocyte,6128,6128,0.04016284091577998
+all,shared,separate,shared,OPC,Endothelial,4132,4132,0.0163379355694854
+all,shared,separate,shared,OPC,Macrophage,100,95,0.1983209498938548
+all,shared,separate,shared,OPC,Microglia,2127,2126,-0.022395069092657413
+all,shared,separate,shared,OPC,Neuron-Excitatory,13755,13752,0.0581441219676019
+all,shared,separate,shared,OPC,Neuron-MSN,4766,4760,0.08212039764065389
+all,shared,separate,shared,OPC,Oligodendrocyte,7901,7901,-0.10044315003423646
+all,shared,separate,shared,OPC,OPC,1309,1309,-0.07051024585363581
+all,shared,separate,shared,OPC,Pericyte,1093,1090,0.01362911508427994
+all,shared,separate,shared,OPC,T cell,15,9,
+all,shared,separate,shared,Pericyte,Astrocyte,6224,6224,0.10993621691880495
+all,shared,separate,shared,Pericyte,Endothelial,7762,7762,-0.11692757994149162
+all,shared,separate,shared,Pericyte,Macrophage,294,286,-0.19078456186464332
+all,shared,separate,shared,Pericyte,Microglia,2294,2294,0.05251127443569637
+all,shared,separate,shared,Pericyte,Neuron-Excitatory,13068,13063,-0.06531301748233857
+all,shared,separate,shared,Pericyte,Neuron-MSN,6461,6454,0.07936063588995274
+all,shared,separate,shared,Pericyte,Oligodendrocyte,5710,5709,-0.05146058834601382
+all,shared,separate,shared,Pericyte,OPC,1060,1059,0.020393893493663023
+all,shared,separate,shared,Pericyte,Pericyte,1325,1325,-0.6870408131095651
+all,shared,separate,shared,Pericyte,T cell,59,42,
+all,shared,separate,shared,T cell,Astrocyte,185,185,0.47572304545675825
+all,shared,separate,shared,T cell,Endothelial,250,250,0.24166765504874757
+all,shared,separate,shared,T cell,Macrophage,45,44,
+all,shared,separate,shared,T cell,Microglia,57,57,0.5801991076960354
+all,shared,separate,shared,T cell,Neuron-Excitatory,145,145,0.21565649657116442
+all,shared,separate,shared,T cell,Neuron-MSN,75,74,-0.08965120841543114
+all,shared,separate,shared,T cell,Oligodendrocyte,169,169,1.0039606195021065
+all,shared,separate,shared,T cell,OPC,16,16,
+all,shared,separate,shared,T cell,Pericyte,119,119,-0.8076940863114811
+all,shared,separate,shared,T cell,T cell,30,26,
+all,shared,separate,separate,Astrocyte,Astrocyte,10799,10741,0.32062637923162124
+all,shared,separate,separate,Astrocyte,Endothelial,11592,11541,0.10913253095556863
+all,shared,separate,separate,Astrocyte,Macrophage,284,242,0.045570537552826994
+all,shared,separate,separate,Astrocyte,Microglia,5589,5538,0.04982937410914792
+all,shared,separate,separate,Astrocyte,Neuron-Excitatory,40016,39992,-0.030452385309491285
+all,shared,separate,separate,Astrocyte,Neuron-MSN,19652,19577,0.16937315281392076
+all,shared,separate,separate,Astrocyte,Oligodendrocyte,25213,25135,0.04214845408435855
+all,shared,separate,separate,Astrocyte,OPC,3510,3467,0.06596228959637195
+all,shared,separate,separate,Astrocyte,Pericyte,3372,3340,-0.043522704907053254
+all,shared,separate,separate,Astrocyte,T cell,77,40,
+all,shared,separate,separate,Endothelial,Astrocyte,16452,16452,-0.08974007967247268
+all,shared,separate,separate,Endothelial,Endothelial,9576,9574,-0.0666438402549903
+all,shared,separate,separate,Endothelial,Macrophage,380,334,-0.10182340916235876
+all,shared,separate,separate,Endothelial,Microglia,6662,6661,-0.05487167472408445
+all,shared,separate,separate,Endothelial,Neuron-Excitatory,42053,42052,-0.07148589529037178
+all,shared,separate,separate,Endothelial,Neuron-MSN,19203,19178,0.007723607789673045
+all,shared,separate,separate,Endothelial,Oligodendrocyte,17043,17041,-0.13814794664152705
+all,shared,separate,separate,Endothelial,OPC,3472,3469,-0.02275412552192777
+all,shared,separate,separate,Endothelial,Pericyte,5279,5277,0.0833944215452572
+all,shared,separate,separate,Endothelial,T cell,105,46,
+all,shared,separate,separate,Macrophage,Astrocyte,940,940,0.5293217399449737
+all,shared,separate,separate,Macrophage,Endothelial,733,733,-0.0128427471251511
+all,shared,separate,separate,Macrophage,Macrophage,97,97,0.019570204030980642
+all,shared,separate,separate,Macrophage,Microglia,172,172,0.3713145093224194
+all,shared,separate,separate,Macrophage,Neuron-Excitatory,959,959,0.008029592248076162
+all,shared,separate,separate,Macrophage,Neuron-MSN,271,270,0.3148079590496662
+all,shared,separate,separate,Macrophage,Oligodendrocyte,435,435,-0.13019413355588938
+all,shared,separate,separate,Macrophage,OPC,89,89,0.16061942230316328
+all,shared,separate,separate,Macrophage,Pericyte,450,450,-0.6010602842347782
+all,shared,separate,separate,Macrophage,T cell,42,37,
+all,shared,separate,separate,Microglia,Astrocyte,8752,8752,-0.049844196889156304
+all,shared,separate,separate,Microglia,Endothelial,7657,7656,-0.009140634752789088
+all,shared,separate,separate,Microglia,Macrophage,168,164,0.013220693620847058
+all,shared,separate,separate,Microglia,Microglia,972,972,0.08981810699250645
+all,shared,separate,separate,Microglia,Neuron-Excitatory,21609,21609,-0.006570714413082853
+all,shared,separate,separate,Microglia,Neuron-MSN,10090,10082,-0.06761681188008965
+all,shared,separate,separate,Microglia,Oligodendrocyte,12221,12220,0.06016907702245498
+all,shared,separate,separate,Microglia,OPC,2002,2001,-0.0724954907865806
+all,shared,separate,separate,Microglia,Pericyte,2225,2224,0.066307788599671
+all,shared,separate,separate,Microglia,T cell,51,35,
+all,shared,separate,separate,Neuron-Excitatory,Astrocyte,4338,4337,-0.21374065688013175
+all,shared,separate,separate,Neuron-Excitatory,Endothelial,1429,1427,-0.11351539842400574
+all,shared,separate,separate,Neuron-Excitatory,Macrophage,260,157,0.17448942967507952
+all,shared,separate,separate,Neuron-Excitatory,Microglia,1013,1011,-0.2819274369662236
+all,shared,separate,separate,Neuron-Excitatory,Neuron-Excitatory,1664,1651,0.1385265260281129
+all,shared,separate,separate,Neuron-Excitatory,Neuron-MSN,572,494,0.05897865585466874
+all,shared,separate,separate,Neuron-Excitatory,Oligodendrocyte,4411,4409,-1.0637614146442391
+all,shared,separate,separate,Neuron-Excitatory,OPC,853,852,-0.08876082140596868
+all,shared,separate,separate,Neuron-Excitatory,Pericyte,625,623,-0.016660577044448246
+all,shared,separate,separate,Neuron-Excitatory,T cell,73,33,
+all,shared,separate,separate,Neuron-MSN,Astrocyte,1071,1070,0.4415544677040668
+all,shared,separate,separate,Neuron-MSN,Endothelial,379,379,-0.03988307561769321
+all,shared,separate,separate,Neuron-MSN,Macrophage,77,59,0.014094690341381897
+all,shared,separate,separate,Neuron-MSN,Microglia,233,232,-0.09463894357827483
+all,shared,separate,separate,Neuron-MSN,Neuron-Excitatory,696,675,-0.07923177307957449
+all,shared,separate,separate,Neuron-MSN,Neuron-MSN,365,280,-0.26546401648781326
+all,shared,separate,separate,Neuron-MSN,Oligodendrocyte,1291,1290,0.2727159888328537
+all,shared,separate,separate,Neuron-MSN,OPC,149,146,-0.2194442128760424
+all,shared,separate,separate,Neuron-MSN,Pericyte,153,149,-0.13983615501871696
+all,shared,separate,separate,Neuron-MSN,T cell,30,9,
+all,shared,separate,separate,Oligodendrocyte,Astrocyte,13382,13379,-0.04107141627456496
+all,shared,separate,separate,Oligodendrocyte,Endothelial,11497,11496,0.011815721324109811
+all,shared,separate,separate,Oligodendrocyte,Macrophage,263,235,0.041466886316710284
+all,shared,separate,separate,Oligodendrocyte,Microglia,5832,5830,0.00025555327019804135
+all,shared,separate,separate,Oligodendrocyte,Neuron-Excitatory,40286,40253,-0.0069129460212777015
+all,shared,separate,separate,Oligodendrocyte,Neuron-MSN,21144,21124,-0.14218889578199626
+all,shared,separate,separate,Oligodendrocyte,Oligodendrocyte,20738,20737,0.025821198096059973
+all,shared,separate,separate,Oligodendrocyte,OPC,2918,2908,-0.15524521706055353
+all,shared,separate,separate,Oligodendrocyte,Pericyte,3150,3148,0.19478179171029772
+all,shared,separate,separate,Oligodendrocyte,T cell,74,36,
+all,shared,separate,separate,OPC,Astrocyte,5694,5694,0.03064854190403807
+all,shared,separate,separate,OPC,Endothelial,3825,3825,0.03431650285653318
+all,shared,separate,separate,OPC,Macrophage,88,83,0.11851338728238162
+all,shared,separate,separate,OPC,Microglia,1998,1997,-0.017736044455424167
+all,shared,separate,separate,OPC,Neuron-Excitatory,12456,12453,0.045484033960553845
+all,shared,separate,separate,OPC,Neuron-MSN,4368,4362,0.10013127833529611
+all,shared,separate,separate,OPC,Oligodendrocyte,7272,7272,-0.11227016804586365
+all,shared,separate,separate,OPC,OPC,1208,1208,-0.06386452590577991
+all,shared,separate,separate,OPC,Pericyte,997,994,0.027777400261240717
+all,shared,separate,separate,OPC,T cell,15,8,
+all,shared,separate,separate,Pericyte,Astrocyte,5800,5800,0.12683779425396458
+all,shared,separate,separate,Pericyte,Endothelial,7421,7421,-0.105106479453464
+all,shared,separate,separate,Pericyte,Macrophage,285,277,-0.14288756330611493
+all,shared,separate,separate,Pericyte,Microglia,2134,2134,0.05210823740104984
+all,shared,separate,separate,Pericyte,Neuron-Excitatory,11646,11641,-0.09055175020139533
+all,shared,separate,separate,Pericyte,Neuron-MSN,5995,5988,0.09836725527218135
+all,shared,separate,separate,Pericyte,Oligodendrocyte,5117,5116,-0.046667088420520815
+all,shared,separate,separate,Pericyte,OPC,980,979,0.0467746718831311
+all,shared,separate,separate,Pericyte,Pericyte,1311,1311,-0.7205550435763382
+all,shared,separate,separate,Pericyte,T cell,59,41,
+all,shared,separate,separate,T cell,Astrocyte,178,178,0.5277139962504421
+all,shared,separate,separate,T cell,Endothelial,247,247,0.24042375302437294
+all,shared,separate,separate,T cell,Macrophage,45,44,
+all,shared,separate,separate,T cell,Microglia,54,54,0.5641949638767829
+all,shared,separate,separate,T cell,Neuron-Excitatory,133,133,0.27533743611075334
+all,shared,separate,separate,T cell,Neuron-MSN,74,73,-0.07847292948374489
+all,shared,separate,separate,T cell,Oligodendrocyte,165,165,1.0218297552845543
+all,shared,separate,separate,T cell,OPC,15,15,
+all,shared,separate,separate,T cell,Pericyte,118,118,-0.799757223263025
+all,shared,separate,separate,T cell,T cell,30,26,
+all,separate,shared,shared,Astrocyte,Astrocyte,12069,12013,0.24315747415504663
+all,separate,shared,shared,Astrocyte,Endothelial,12359,12308,0.07577040165945004
+all,separate,shared,shared,Astrocyte,Macrophage,285,248,0.022031935939789908
+all,separate,shared,shared,Astrocyte,Microglia,5860,5809,0.05022533356861521
+all,separate,shared,shared,Astrocyte,Neuron-Excitatory,44062,44038,-0.019690443714217087
+all,separate,shared,shared,Astrocyte,Neuron-MSN,21183,21101,0.15360248519564956
+all,separate,shared,shared,Astrocyte,Oligodendrocyte,27396,27318,0.03447797461344282
+all,separate,shared,shared,Astrocyte,OPC,3695,3653,0.012325145202140762
+all,separate,shared,shared,Astrocyte,Pericyte,3543,3511,-0.06546647485411047
+all,separate,shared,shared,Astrocyte,T cell,82,42,
+all,separate,shared,shared,Endothelial,Astrocyte,16966,16966,-0.08708088615489892
+all,separate,shared,shared,Endothelial,Endothelial,10385,10383,-0.0836789907778339
+all,separate,shared,shared,Endothelial,Macrophage,393,347,-0.06351054596965963
+all,separate,shared,shared,Endothelial,Microglia,6781,6780,-0.04805060047544511
+all,separate,shared,shared,Endothelial,Neuron-Excitatory,45436,45433,-0.06248968067093897
+all,separate,shared,shared,Endothelial,Neuron-MSN,20752,20727,0.01812204635770273
+all,separate,shared,shared,Endothelial,Oligodendrocyte,18748,18746,-0.1269126152027142
+all,separate,shared,shared,Endothelial,OPC,3624,3622,-0.03545794040121466
+all,separate,shared,shared,Endothelial,Pericyte,5257,5255,0.08021845581551673
+all,separate,shared,shared,Endothelial,T cell,108,49,
+all,separate,shared,shared,Macrophage,Astrocyte,985,985,0.4495620425760618
+all,separate,shared,shared,Macrophage,Endothelial,761,761,-0.0697634790187124
+all,separate,shared,shared,Macrophage,Macrophage,100,100,0.04046262827017555
+all,separate,shared,shared,Macrophage,Microglia,189,189,0.31303475072025877
+all,separate,shared,shared,Macrophage,Neuron-Excitatory,1105,1105,-0.0012230485608346814
+all,separate,shared,shared,Macrophage,Neuron-MSN,294,293,0.3245631273893685
+all,separate,shared,shared,Macrophage,Oligodendrocyte,467,467,-0.1134560572941767
+all,separate,shared,shared,Macrophage,OPC,97,97,0.10446169134912449
+all,separate,shared,shared,Macrophage,Pericyte,458,458,-0.6336465929374467
+all,separate,shared,shared,Macrophage,T cell,42,37,
+all,separate,shared,shared,Microglia,Astrocyte,9395,9395,-0.06201731164919345
+all,separate,shared,shared,Microglia,Endothelial,8114,8113,-0.03490392542695872
+all,separate,shared,shared,Microglia,Macrophage,183,179,-0.14754847736164958
+all,separate,shared,shared,Microglia,Microglia,1211,1211,0.08256199313078129
+all,separate,shared,shared,Microglia,Neuron-Excitatory,23461,23461,0.00016669652498344564
+all,separate,shared,shared,Microglia,Neuron-MSN,10924,10916,-0.03280274404848232
+all,separate,shared,shared,Microglia,Oligodendrocyte,13170,13169,0.05290712114204849
+all,separate,shared,shared,Microglia,OPC,2131,2130,-0.07065445864548645
+all,separate,shared,shared,Microglia,Pericyte,2383,2380,0.04482820602178673
+all,separate,shared,shared,Microglia,T cell,51,34,
+all,separate,shared,shared,Neuron-Excitatory,Astrocyte,4520,4520,-0.05102653900289811
+all,separate,shared,shared,Neuron-Excitatory,Endothelial,1549,1547,-0.11585435194682359
+all,separate,shared,shared,Neuron-Excitatory,Macrophage,258,159,0.18596264347139804
+all,separate,shared,shared,Neuron-Excitatory,Microglia,1079,1077,-0.22835057128943356
+all,separate,shared,shared,Neuron-Excitatory,Neuron-Excitatory,1544,1529,0.13589351282254794
+all,separate,shared,shared,Neuron-Excitatory,Neuron-MSN,642,564,0.08182593337146825
+all,separate,shared,shared,Neuron-Excitatory,Oligodendrocyte,6664,6654,-0.555591940233748
+all,separate,shared,shared,Neuron-Excitatory,OPC,911,910,0.027891108222107885
+all,separate,shared,shared,Neuron-Excitatory,Pericyte,661,654,-0.037315768531121146
+all,separate,shared,shared,Neuron-Excitatory,T cell,77,36,
+all,separate,shared,shared,Neuron-MSN,Astrocyte,1671,1671,-0.060436474608647706
+all,separate,shared,shared,Neuron-MSN,Endothelial,1059,1059,-0.20191776206512738
+all,separate,shared,shared,Neuron-MSN,Macrophage,85,63,0.151564957814914
+all,separate,shared,shared,Neuron-MSN,Microglia,494,493,-0.2885411941121488
+all,separate,shared,shared,Neuron-MSN,Neuron-Excitatory,3506,3485,-0.03845991400317637
+all,separate,shared,shared,Neuron-MSN,Neuron-MSN,370,285,-0.22827452947843804
+all,separate,shared,shared,Neuron-MSN,Oligodendrocyte,2853,2852,0.034223436654653196
+all,separate,shared,shared,Neuron-MSN,OPC,287,284,-0.11574749284827653
+all,separate,shared,shared,Neuron-MSN,Pericyte,318,314,0.06411812522821653
+all,separate,shared,shared,Neuron-MSN,T cell,29,8,
+all,separate,shared,shared,Oligodendrocyte,Astrocyte,13695,13693,-0.0617661228616654
+all,separate,shared,shared,Oligodendrocyte,Endothelial,11824,11823,-0.006765190863319552
+all,separate,shared,shared,Oligodendrocyte,Macrophage,273,246,0.0420257656093115
+all,separate,shared,shared,Oligodendrocyte,Microglia,5947,5945,-0.0062080734530992375
+all,separate,shared,shared,Oligodendrocyte,Neuron-Excitatory,39606,39573,-0.00370587047681492
+all,separate,shared,shared,Oligodendrocyte,Neuron-MSN,23598,23576,-0.144512628793066
+all,separate,shared,shared,Oligodendrocyte,Oligodendrocyte,20538,20537,0.022901746944767803
+all,separate,shared,shared,Oligodendrocyte,OPC,2976,2966,-0.1516333041324438
+all,separate,shared,shared,Oligodendrocyte,Pericyte,3236,3229,0.1713286692174035
+all,separate,shared,shared,Oligodendrocyte,T cell,74,37,
+all,separate,shared,shared,OPC,Astrocyte,6128,6128,0.03317262351373369
+all,separate,shared,shared,OPC,Endothelial,4132,4132,-0.013698441080674327
+all,separate,shared,shared,OPC,Macrophage,100,95,0.1516841943773819
+all,separate,shared,shared,OPC,Microglia,2127,2126,-0.03931167030108148
+all,separate,shared,shared,OPC,Neuron-Excitatory,13755,13752,0.06042819651904352
+all,separate,shared,shared,OPC,Neuron-MSN,4766,4760,0.10290887009554528
+all,separate,shared,shared,OPC,Oligodendrocyte,7901,7901,-0.10215179850342855
+all,separate,shared,shared,OPC,OPC,1309,1309,-0.10125794327312691
+all,separate,shared,shared,OPC,Pericyte,1093,1090,-0.0059910725858716785
+all,separate,shared,shared,OPC,T cell,15,9,
+all,separate,shared,shared,Pericyte,Astrocyte,6224,6224,0.09010562863583754
+all,separate,shared,shared,Pericyte,Endothelial,7762,7762,-0.11101998628992778
+all,separate,shared,shared,Pericyte,Macrophage,294,286,-0.17613751830739052
+all,separate,shared,shared,Pericyte,Microglia,2294,2294,0.04421432282142019
+all,separate,shared,shared,Pericyte,Neuron-Excitatory,13068,13063,-0.05721300823780181
+all,separate,shared,shared,Pericyte,Neuron-MSN,6461,6454,0.07904496468735298
+all,separate,shared,shared,Pericyte,Oligodendrocyte,5710,5709,-0.058568905887827864
+all,separate,shared,shared,Pericyte,OPC,1060,1059,-0.024902489384605177
+all,separate,shared,shared,Pericyte,Pericyte,1325,1325,-0.7104778440814025
+all,separate,shared,shared,Pericyte,T cell,59,42,
+all,separate,shared,shared,T cell,Astrocyte,185,185,0.49302330920528004
+all,separate,shared,shared,T cell,Endothelial,250,250,0.23908522553710923
+all,separate,shared,shared,T cell,Macrophage,45,44,
+all,separate,shared,shared,T cell,Microglia,57,57,0.5400632228342893
+all,separate,shared,shared,T cell,Neuron-Excitatory,145,145,0.20765914083689008
+all,separate,shared,shared,T cell,Neuron-MSN,75,74,-0.046668474679882305
+all,separate,shared,shared,T cell,Oligodendrocyte,169,169,0.9864600728746962
+all,separate,shared,shared,T cell,OPC,16,16,
+all,separate,shared,shared,T cell,Pericyte,119,119,-0.8165038345064493
+all,separate,shared,shared,T cell,T cell,30,26,
+all,separate,shared,separate,Astrocyte,Astrocyte,10799,10741,0.30624738353792946
+all,separate,shared,separate,Astrocyte,Endothelial,11592,11541,0.1048675176874408
+all,separate,shared,separate,Astrocyte,Macrophage,284,242,0.041821167717114964
+all,separate,shared,separate,Astrocyte,Microglia,5589,5538,0.04946814921349644
+all,separate,shared,separate,Astrocyte,Neuron-Excitatory,40016,39992,-0.03903895166969847
+all,separate,shared,separate,Astrocyte,Neuron-MSN,19652,19577,0.16743831188279953
+all,separate,shared,separate,Astrocyte,Oligodendrocyte,25213,25135,0.04695138624426078
+all,separate,shared,separate,Astrocyte,OPC,3510,3467,0.056204027650634716
+all,separate,shared,separate,Astrocyte,Pericyte,3372,3340,-0.04049274299150524
+all,separate,shared,separate,Astrocyte,T cell,77,40,
+all,separate,shared,separate,Endothelial,Astrocyte,16452,16452,-0.0852129150135772
+all,separate,shared,separate,Endothelial,Endothelial,9576,9574,-0.06357223354378655
+all,separate,shared,separate,Endothelial,Macrophage,380,334,-0.0805855861249618
+all,separate,shared,separate,Endothelial,Microglia,6662,6661,-0.05031421786925347
+all,separate,shared,separate,Endothelial,Neuron-Excitatory,42053,42052,-0.0702447147937896
+all,separate,shared,separate,Endothelial,Neuron-MSN,19203,19178,0.009920890798211752
+all,separate,shared,separate,Endothelial,Oligodendrocyte,17043,17041,-0.139459724089522
+all,separate,shared,separate,Endothelial,OPC,3472,3469,-0.019620450773416682
+all,separate,shared,separate,Endothelial,Pericyte,5279,5277,0.0811752013156266
+all,separate,shared,separate,Endothelial,T cell,105,46,
+all,separate,shared,separate,Macrophage,Astrocyte,940,940,0.5081858395643076
+all,separate,shared,separate,Macrophage,Endothelial,733,733,-0.016567899394870807
+all,separate,shared,separate,Macrophage,Macrophage,97,97,0.04811887336542838
+all,separate,shared,separate,Macrophage,Microglia,172,172,0.3604955393573299
+all,separate,shared,separate,Macrophage,Neuron-Excitatory,959,959,0.008310619767657748
+all,separate,shared,separate,Macrophage,Neuron-MSN,271,270,0.3281010858449711
+all,separate,shared,separate,Macrophage,Oligodendrocyte,435,435,-0.13021949388221918
+all,separate,shared,separate,Macrophage,OPC,89,89,0.1797114522887767
+all,separate,shared,separate,Macrophage,Pericyte,450,450,-0.6108513448637918
+all,separate,shared,separate,Macrophage,T cell,42,37,
+all,separate,shared,separate,Microglia,Astrocyte,8752,8752,-0.0466979635604876
+all,separate,shared,separate,Microglia,Endothelial,7657,7656,-0.012675210623328879
+all,separate,shared,separate,Microglia,Macrophage,168,164,-0.07070576004058003
+all,separate,shared,separate,Microglia,Microglia,972,972,0.08455713160701182
+all,separate,shared,separate,Microglia,Neuron-Excitatory,21609,21609,-0.006911711939728552
+all,separate,shared,separate,Microglia,Neuron-MSN,10090,10082,-0.06537949644927907
+all,separate,shared,separate,Microglia,Oligodendrocyte,12221,12220,0.06105042511766616
+all,separate,shared,separate,Microglia,OPC,2002,2001,-0.05566899146028907
+all,separate,shared,separate,Microglia,Pericyte,2225,2224,0.06737907209691715
+all,separate,shared,separate,Microglia,T cell,51,35,
+all,separate,shared,separate,Neuron-Excitatory,Astrocyte,4338,4337,-0.18940357776497752
+all,separate,shared,separate,Neuron-Excitatory,Endothelial,1429,1427,-0.10539408182744862
+all,separate,shared,separate,Neuron-Excitatory,Macrophage,260,157,0.22331773915333883
+all,separate,shared,separate,Neuron-Excitatory,Microglia,1013,1011,-0.26418284024272465
+all,separate,shared,separate,Neuron-Excitatory,Neuron-Excitatory,1664,1651,0.1488727493638149
+all,separate,shared,separate,Neuron-Excitatory,Neuron-MSN,572,494,0.04126363522339661
+all,separate,shared,separate,Neuron-Excitatory,Oligodendrocyte,4411,4409,-1.0457609383799558
+all,separate,shared,separate,Neuron-Excitatory,OPC,853,852,-0.058084754649219916
+all,separate,shared,separate,Neuron-Excitatory,Pericyte,625,623,-0.010773324223225902
+all,separate,shared,separate,Neuron-Excitatory,T cell,73,33,
+all,separate,shared,separate,Neuron-MSN,Astrocyte,1071,1070,0.4268716222173518
+all,separate,shared,separate,Neuron-MSN,Endothelial,379,379,-0.052483850457285174
+all,separate,shared,separate,Neuron-MSN,Macrophage,77,59,0.16137126974076582
+all,separate,shared,separate,Neuron-MSN,Microglia,233,232,-0.098115197084448
+all,separate,shared,separate,Neuron-MSN,Neuron-Excitatory,696,675,-0.07616750515511536
+all,separate,shared,separate,Neuron-MSN,Neuron-MSN,365,280,-0.21017857859077327
+all,separate,shared,separate,Neuron-MSN,Oligodendrocyte,1291,1290,0.27060709129214705
+all,separate,shared,separate,Neuron-MSN,OPC,149,146,-0.19023633483770683
+all,separate,shared,separate,Neuron-MSN,Pericyte,153,149,-0.15191267921617999
+all,separate,shared,separate,Neuron-MSN,T cell,30,9,
+all,separate,shared,separate,Oligodendrocyte,Astrocyte,13382,13379,-0.038690611159125886
+all,separate,shared,separate,Oligodendrocyte,Endothelial,11497,11496,0.016020211199906115
+all,separate,shared,separate,Oligodendrocyte,Macrophage,263,235,0.07145953658592127
+all,separate,shared,separate,Oligodendrocyte,Microglia,5832,5830,-0.0009523327201954856
+all,separate,shared,separate,Oligodendrocyte,Neuron-Excitatory,40286,40253,-0.006276902194616982
+all,separate,shared,separate,Oligodendrocyte,Neuron-MSN,21144,21124,-0.14481904479067864
+all,separate,shared,separate,Oligodendrocyte,Oligodendrocyte,20738,20737,0.027062325877584486
+all,separate,shared,separate,Oligodendrocyte,OPC,2918,2908,-0.1269690773299211
+all,separate,shared,separate,Oligodendrocyte,Pericyte,3150,3148,0.18871144777825166
+all,separate,shared,separate,Oligodendrocyte,T cell,74,36,
+all,separate,shared,separate,OPC,Astrocyte,5694,5694,0.0361788927734282
+all,separate,shared,separate,OPC,Endothelial,3825,3825,0.03451218802593585
+all,separate,shared,separate,OPC,Macrophage,88,83,0.029174042001662903
+all,separate,shared,separate,OPC,Microglia,1998,1997,-0.008526299020822733
+all,separate,shared,separate,OPC,Neuron-Excitatory,12456,12453,0.0397515346826757
+all,separate,shared,separate,OPC,Neuron-MSN,4368,4362,0.09400037833855898
+all,separate,shared,separate,OPC,Oligodendrocyte,7272,7272,-0.11037219661789902
+all,separate,shared,separate,OPC,OPC,1208,1208,-0.050054880569374384
+all,separate,shared,separate,OPC,Pericyte,997,994,0.032572274518764245
+all,separate,shared,separate,OPC,T cell,15,8,
+all,separate,shared,separate,Pericyte,Astrocyte,5800,5800,0.1332411029893176
+all,separate,shared,separate,Pericyte,Endothelial,7421,7421,-0.09945153610391448
+all,separate,shared,separate,Pericyte,Macrophage,285,277,-0.1432434568602458
+all,separate,shared,separate,Pericyte,Microglia,2134,2134,0.058755832854673555
+all,separate,shared,separate,Pericyte,Neuron-Excitatory,11646,11641,-0.09332235504153225
+all,separate,shared,separate,Pericyte,Neuron-MSN,5995,5988,0.08794419036482558
+all,separate,shared,separate,Pericyte,Oligodendrocyte,5117,5116,-0.047858572858824965
+all,separate,shared,separate,Pericyte,OPC,980,979,0.04049143596349701
+all,separate,shared,separate,Pericyte,Pericyte,1311,1311,-0.7443512722567596
+all,separate,shared,separate,Pericyte,T cell,59,41,
+all,separate,shared,separate,T cell,Astrocyte,178,178,0.549466027951692
+all,separate,shared,separate,T cell,Endothelial,247,247,0.24271679575486077
+all,separate,shared,separate,T cell,Macrophage,45,44,
+all,separate,shared,separate,T cell,Microglia,54,54,0.5464255076533755
+all,separate,shared,separate,T cell,Neuron-Excitatory,133,133,0.2583747655980689
+all,separate,shared,separate,T cell,Neuron-MSN,74,73,-0.05430752282285017
+all,separate,shared,separate,T cell,Oligodendrocyte,165,165,1.0208707483115396
+all,separate,shared,separate,T cell,OPC,15,15,
+all,separate,shared,separate,T cell,Pericyte,118,118,-0.7818787777468169
+all,separate,shared,separate,T cell,T cell,30,26,
+all,separate,separate,shared,Astrocyte,Astrocyte,12069,12013,0.3172777797940084
+all,separate,separate,shared,Astrocyte,Endothelial,12359,12308,0.10104944565039978
+all,separate,separate,shared,Astrocyte,Macrophage,285,248,0.04142679829927852
+all,separate,separate,shared,Astrocyte,Microglia,5860,5809,0.05434988449706048
+all,separate,separate,shared,Astrocyte,Neuron-Excitatory,44062,44038,-0.025628896431661285
+all,separate,separate,shared,Astrocyte,Neuron-MSN,21183,21101,0.14955210720372608
+all,separate,separate,shared,Astrocyte,Oligodendrocyte,27396,27318,0.04769558592404532
+all,separate,separate,shared,Astrocyte,OPC,3695,3653,0.07970481771309988
+all,separate,separate,shared,Astrocyte,Pericyte,3543,3511,-0.04722986369417913
+all,separate,separate,shared,Astrocyte,T cell,82,42,
+all,separate,separate,shared,Endothelial,Astrocyte,16966,16966,-0.07956342917027522
+all,separate,separate,shared,Endothelial,Endothelial,10385,10383,-0.0628563022282654
+all,separate,separate,shared,Endothelial,Macrophage,393,347,-0.06504591906932398
+all,separate,separate,shared,Endothelial,Microglia,6781,6780,-0.04535071881197675
+all,separate,separate,shared,Endothelial,Neuron-Excitatory,45436,45433,-0.06409926169773038
+all,separate,separate,shared,Endothelial,Neuron-MSN,20752,20727,0.007214893440094729
+all,separate,separate,shared,Endothelial,Oligodendrocyte,18748,18746,-0.12475824915606178
+all,separate,separate,shared,Endothelial,OPC,3624,3622,-0.025148761475938124
+all,separate,separate,shared,Endothelial,Pericyte,5257,5255,0.08402568800878729
+all,separate,separate,shared,Endothelial,T cell,108,49,
+all,separate,separate,shared,Macrophage,Astrocyte,985,985,0.5196769720007394
+all,separate,separate,shared,Macrophage,Endothelial,761,761,-0.02207432919096645
+all,separate,separate,shared,Macrophage,Macrophage,100,100,0.040537500627672564
+all,separate,separate,shared,Macrophage,Microglia,189,189,0.33882439180932306
+all,separate,separate,shared,Macrophage,Neuron-Excitatory,1105,1105,-0.025991968815648962
+all,separate,separate,shared,Macrophage,Neuron-MSN,294,293,0.33101006184343684
+all,separate,separate,shared,Macrophage,Oligodendrocyte,467,467,-0.08540085418920733
+all,separate,separate,shared,Macrophage,OPC,97,97,0.1629516045822464
+all,separate,separate,shared,Macrophage,Pericyte,458,458,-0.6137014677582396
+all,separate,separate,shared,Macrophage,T cell,42,37,
+all,separate,separate,shared,Microglia,Astrocyte,9395,9395,-0.04015660473203399
+all,separate,separate,shared,Microglia,Endothelial,8114,8113,-0.016482181164645626
+all,separate,separate,shared,Microglia,Macrophage,183,179,-0.09920619242475719
+all,separate,separate,shared,Microglia,Microglia,1211,1211,0.10680999864179885
+all,separate,separate,shared,Microglia,Neuron-Excitatory,23461,23461,-0.0034859242228637097
+all,separate,separate,shared,Microglia,Neuron-MSN,10924,10916,-0.048910793535501804
+all,separate,separate,shared,Microglia,Oligodendrocyte,13170,13169,0.06288663659364617
+all,separate,separate,shared,Microglia,OPC,2131,2130,-0.062346271680168895
+all,separate,separate,shared,Microglia,Pericyte,2383,2380,0.0659410104394273
+all,separate,separate,shared,Microglia,T cell,51,34,
+all,separate,separate,shared,Neuron-Excitatory,Astrocyte,4520,4520,-0.12731868798066776
+all,separate,separate,shared,Neuron-Excitatory,Endothelial,1549,1547,-0.14475017502069776
+all,separate,separate,shared,Neuron-Excitatory,Macrophage,258,159,0.18669024066069753
+all,separate,separate,shared,Neuron-Excitatory,Microglia,1079,1077,-0.24272037577876648
+all,separate,separate,shared,Neuron-Excitatory,Neuron-Excitatory,1544,1529,0.13632802364851615
+all,separate,separate,shared,Neuron-Excitatory,Neuron-MSN,642,564,0.07033446517637794
+all,separate,separate,shared,Neuron-Excitatory,Oligodendrocyte,6664,6654,-0.6943023120442858
+all,separate,separate,shared,Neuron-Excitatory,OPC,911,910,-0.0003540108144715154
+all,separate,separate,shared,Neuron-Excitatory,Pericyte,661,654,-0.06727175773567365
+all,separate,separate,shared,Neuron-Excitatory,T cell,77,36,
+all,separate,separate,shared,Neuron-MSN,Astrocyte,1671,1671,0.0874851434109095
+all,separate,separate,shared,Neuron-MSN,Endothelial,1059,1059,-0.1316736945429178
+all,separate,separate,shared,Neuron-MSN,Macrophage,85,63,0.15750718953181586
+all,separate,separate,shared,Neuron-MSN,Microglia,494,493,-0.2561200974036257
+all,separate,separate,shared,Neuron-MSN,Neuron-Excitatory,3506,3485,-0.04631854818317516
+all,separate,separate,shared,Neuron-MSN,Neuron-MSN,370,285,-0.2269571926215495
+all,separate,separate,shared,Neuron-MSN,Oligodendrocyte,2853,2852,0.18154774240632388
+all,separate,separate,shared,Neuron-MSN,OPC,287,284,-0.13223417831089423
+all,separate,separate,shared,Neuron-MSN,Pericyte,318,314,0.06175592606220639
+all,separate,separate,shared,Neuron-MSN,T cell,29,8,
+all,separate,separate,shared,Oligodendrocyte,Astrocyte,13695,13693,-0.04602372361322436
+all,separate,separate,shared,Oligodendrocyte,Endothelial,11824,11823,0.017526047067125516
+all,separate,separate,shared,Oligodendrocyte,Macrophage,273,246,0.04253111868100758
+all,separate,separate,shared,Oligodendrocyte,Microglia,5947,5945,0.0020899840348547302
+all,separate,separate,shared,Oligodendrocyte,Neuron-Excitatory,39606,39573,-0.008923702464403804
+all,separate,separate,shared,Oligodendrocyte,Neuron-MSN,23598,23576,-0.16070141306113264
+all,separate,separate,shared,Oligodendrocyte,Oligodendrocyte,20538,20537,0.030409591913986452
+all,separate,separate,shared,Oligodendrocyte,OPC,2976,2966,-0.14991683178579765
+all,separate,separate,shared,Oligodendrocyte,Pericyte,3236,3229,0.1883656320100693
+all,separate,separate,shared,Oligodendrocyte,T cell,74,37,
+all,separate,separate,shared,OPC,Astrocyte,6128,6128,0.06564719468700318
+all,separate,separate,shared,OPC,Endothelial,4132,4132,0.029330680143070068
+all,separate,separate,shared,OPC,Macrophage,100,95,0.11610689961637977
+all,separate,separate,shared,OPC,Microglia,2127,2126,-0.019801612008402074
+all,separate,separate,shared,OPC,Neuron-Excitatory,13755,13752,0.052165223920493005
+all,separate,separate,shared,OPC,Neuron-MSN,4766,4760,0.07718403622725094
+all,separate,separate,shared,OPC,Oligodendrocyte,7901,7901,-0.09123191589456661
+all,separate,separate,shared,OPC,OPC,1309,1309,-0.04606240809693923
+all,separate,separate,shared,OPC,Pericyte,1093,1090,0.03996331324560761
+all,separate,separate,shared,OPC,T cell,15,9,
+all,separate,separate,shared,Pericyte,Astrocyte,6224,6224,0.14308987193687295
+all,separate,separate,shared,Pericyte,Endothelial,7762,7762,-0.09744702420319454
+all,separate,separate,shared,Pericyte,Macrophage,294,286,-0.16953582210629034
+all,separate,separate,shared,Pericyte,Microglia,2294,2294,0.06209146836836805
+all,separate,separate,shared,Pericyte,Neuron-Excitatory,13068,13063,-0.06392334231465108
+all,separate,separate,shared,Pericyte,Neuron-MSN,6461,6454,0.06453933955220947
+all,separate,separate,shared,Pericyte,Oligodendrocyte,5710,5709,-0.047250091239002145
+all,separate,separate,shared,Pericyte,OPC,1060,1059,0.04995430579267657
+all,separate,separate,shared,Pericyte,Pericyte,1325,1325,-0.6893995179302846
+all,separate,separate,shared,Pericyte,T cell,59,42,
+all,separate,separate,shared,T cell,Astrocyte,185,185,0.5405782326503571
+all,separate,separate,shared,T cell,Endothelial,250,250,0.24563904768813827
+all,separate,separate,shared,T cell,Macrophage,45,44,
+all,separate,separate,shared,T cell,Microglia,57,57,0.5331180641573338
+all,separate,separate,shared,T cell,Neuron-Excitatory,145,145,0.20391105845626398
+all,separate,separate,shared,T cell,Neuron-MSN,75,74,-0.06076466431765023
+all,separate,separate,shared,T cell,Oligodendrocyte,169,169,1.0024656443264865
+all,separate,separate,shared,T cell,OPC,16,16,
+all,separate,separate,shared,T cell,Pericyte,119,119,-0.8060245792146253
+all,separate,separate,shared,T cell,T cell,30,26,
+all,separate,separate,separate,Astrocyte,Astrocyte,10799,10741,0.3254326558224607
+all,separate,separate,separate,Astrocyte,Endothelial,11592,11541,0.10688254706163267
+all,separate,separate,separate,Astrocyte,Macrophage,284,242,0.0476542950485473
+all,separate,separate,separate,Astrocyte,Microglia,5589,5538,0.049450612908796696
+all,separate,separate,separate,Astrocyte,Neuron-Excitatory,40016,39992,-0.03907726448034697
+all,separate,separate,separate,Astrocyte,Neuron-MSN,19652,19577,0.16820784203911066
+all,separate,separate,separate,Astrocyte,Oligodendrocyte,25213,25135,0.04714069350048299
+all,separate,separate,separate,Astrocyte,OPC,3510,3467,0.0664003503916915
+all,separate,separate,separate,Astrocyte,Pericyte,3372,3340,-0.04190753056277364
+all,separate,separate,separate,Astrocyte,T cell,77,40,
+all,separate,separate,separate,Endothelial,Astrocyte,16452,16452,-0.08921561321799902
+all,separate,separate,separate,Endothelial,Endothelial,9576,9574,-0.06512256034245863
+all,separate,separate,separate,Endothelial,Macrophage,380,334,-0.07983653049797967
+all,separate,separate,separate,Endothelial,Microglia,6662,6661,-0.05064713020076177
+all,separate,separate,separate,Endothelial,Neuron-Excitatory,42053,42052,-0.07035407373179789
+all,separate,separate,separate,Endothelial,Neuron-MSN,19203,19178,0.009940763156353059
+all,separate,separate,separate,Endothelial,Oligodendrocyte,17043,17041,-0.14035131696817982
+all,separate,separate,separate,Endothelial,OPC,3472,3469,-0.0225624351288581
+all,separate,separate,separate,Endothelial,Pericyte,5279,5277,0.08429555880337465
+all,separate,separate,separate,Endothelial,T cell,105,46,
+all,separate,separate,separate,Macrophage,Astrocyte,940,940,0.5338477775687175
+all,separate,separate,separate,Macrophage,Endothelial,733,733,-0.01698261059787359
+all,separate,separate,separate,Macrophage,Macrophage,97,97,0.04811887336542838
+all,separate,separate,separate,Macrophage,Microglia,172,172,0.3612364882948236
+all,separate,separate,separate,Macrophage,Neuron-Excitatory,959,959,0.008319479778921945
+all,separate,separate,separate,Macrophage,Neuron-MSN,271,270,0.32758118638561634
+all,separate,separate,separate,Macrophage,Oligodendrocyte,435,435,-0.13042978333720645
+all,separate,separate,separate,Macrophage,OPC,89,89,0.20582563200546722
+all,separate,separate,separate,Macrophage,Pericyte,450,450,-0.6130843359291505
+all,separate,separate,separate,Macrophage,T cell,42,37,
+all,separate,separate,separate,Microglia,Astrocyte,8752,8752,-0.048933915133682684
+all,separate,separate,separate,Microglia,Endothelial,7657,7656,-0.013022682762528284
+all,separate,separate,separate,Microglia,Macrophage,168,164,-0.07176231182516589
+all,separate,separate,separate,Microglia,Microglia,972,972,0.08457473386028588
+all,separate,separate,separate,Microglia,Neuron-Excitatory,21609,21609,-0.006919931834182677
+all,separate,separate,separate,Microglia,Neuron-MSN,10090,10082,-0.06549285576980417
+all,separate,separate,separate,Microglia,Oligodendrocyte,12221,12220,0.06139195817375215
+all,separate,separate,separate,Microglia,OPC,2002,2001,-0.06386913655471722
+all,separate,separate,separate,Microglia,Pericyte,2225,2224,0.06875184876492557
+all,separate,separate,separate,Microglia,T cell,51,35,
+all,separate,separate,separate,Neuron-Excitatory,Astrocyte,4338,4337,-0.19665979057722147
+all,separate,separate,separate,Neuron-Excitatory,Endothelial,1429,1427,-0.10524156717092137
+all,separate,separate,separate,Neuron-Excitatory,Macrophage,260,157,0.2149029896063313
+all,separate,separate,separate,Neuron-Excitatory,Microglia,1013,1011,-0.2652629018921808
+all,separate,separate,separate,Neuron-Excitatory,Neuron-Excitatory,1664,1651,0.14849264425114267
+all,separate,separate,separate,Neuron-Excitatory,Neuron-MSN,572,494,0.04084287055234345
+all,separate,separate,separate,Neuron-Excitatory,Oligodendrocyte,4411,4409,-1.0653094867248651
+all,separate,separate,separate,Neuron-Excitatory,OPC,853,852,-0.06436421856084087
+all,separate,separate,separate,Neuron-Excitatory,Pericyte,625,623,-0.010722063068087265
+all,separate,separate,separate,Neuron-Excitatory,T cell,73,33,
+all,separate,separate,separate,Neuron-MSN,Astrocyte,1071,1070,0.44876235551149385
+all,separate,separate,separate,Neuron-MSN,Endothelial,379,379,-0.05359500890429182
+all,separate,separate,separate,Neuron-MSN,Macrophage,77,59,0.14053293681530674
+all,separate,separate,separate,Neuron-MSN,Microglia,233,232,-0.09823278487091551
+all,separate,separate,separate,Neuron-MSN,Neuron-Excitatory,696,675,-0.07606766089346982
+all,separate,separate,separate,Neuron-MSN,Neuron-MSN,365,280,-0.20776357608543658
+all,separate,separate,separate,Neuron-MSN,Oligodendrocyte,1291,1290,0.2751956150766428
+all,separate,separate,separate,Neuron-MSN,OPC,149,146,-0.22280312843579353
+all,separate,separate,separate,Neuron-MSN,Pericyte,153,149,-0.15533900913619447
+all,separate,separate,separate,Neuron-MSN,T cell,30,9,
+all,separate,separate,separate,Oligodendrocyte,Astrocyte,13382,13379,-0.04118500653248649
+all,separate,separate,separate,Oligodendrocyte,Endothelial,11497,11496,0.016535072602686413
+all,separate,separate,separate,Oligodendrocyte,Macrophage,263,235,0.0706669464941411
+all,separate,separate,separate,Oligodendrocyte,Microglia,5832,5830,-0.0009591586532966697
+all,separate,separate,separate,Oligodendrocyte,Neuron-Excitatory,40286,40253,-0.006277668035708616
+all,separate,separate,separate,Oligodendrocyte,Neuron-MSN,21144,21124,-0.1453630586276967
+all,separate,separate,separate,Oligodendrocyte,Oligodendrocyte,20738,20737,0.02722131955747211
+all,separate,separate,separate,Oligodendrocyte,OPC,2918,2908,-0.15051204103453467
+all,separate,separate,separate,Oligodendrocyte,Pericyte,3150,3148,0.19400641711166144
+all,separate,separate,separate,Oligodendrocyte,T cell,74,36,
+all,separate,separate,separate,OPC,Astrocyte,5694,5694,0.037941683622400364
+all,separate,separate,separate,OPC,Endothelial,3825,3825,0.03536036392608734
+all,separate,separate,separate,OPC,Macrophage,88,83,0.029134128390107872
+all,separate,separate,separate,OPC,Microglia,1998,1997,-0.008583200604664418
+all,separate,separate,separate,OPC,Neuron-Excitatory,12456,12453,0.03980329313306975
+all,separate,separate,separate,OPC,Neuron-MSN,4368,4362,0.09423340564230893
+all,separate,separate,separate,OPC,Oligodendrocyte,7272,7272,-0.11111037534732729
+all,separate,separate,separate,OPC,OPC,1208,1208,-0.05480323451817653
+all,separate,separate,separate,OPC,Pericyte,997,994,0.033066672994104304
+all,separate,separate,separate,OPC,T cell,15,8,
+all,separate,separate,separate,Pericyte,Astrocyte,5800,5800,0.14115970580891118
+all,separate,separate,separate,Pericyte,Endothelial,7421,7421,-0.10212015629785666
+all,separate,separate,separate,Pericyte,Macrophage,285,277,-0.14394000584800232
+all,separate,separate,separate,Pericyte,Microglia,2134,2134,0.059027480896619675
+all,separate,separate,separate,Pericyte,Neuron-Excitatory,11646,11641,-0.09348870433142907
+all,separate,separate,separate,Pericyte,Neuron-MSN,5995,5988,0.08818303983406443
+all,separate,separate,separate,Pericyte,Oligodendrocyte,5117,5116,-0.048250468422414476
+all,separate,separate,separate,Pericyte,OPC,980,979,0.0467753747186767
+all,separate,separate,separate,Pericyte,Pericyte,1311,1311,-0.7425507353642559
+all,separate,separate,separate,Pericyte,T cell,59,41,
+all,separate,separate,separate,T cell,Astrocyte,178,178,0.5645157170412539
+all,separate,separate,separate,T cell,Endothelial,247,247,0.24441775155178214
+all,separate,separate,separate,T cell,Macrophage,45,44,
+all,separate,separate,separate,T cell,Microglia,54,54,0.5476625486346282
+all,separate,separate,separate,T cell,Neuron-Excitatory,133,133,0.25862752182159404
+all,separate,separate,separate,T cell,Neuron-MSN,74,73,-0.05428946554027933
+all,separate,separate,separate,T cell,Oligodendrocyte,165,165,1.021327493502226
+all,separate,separate,separate,T cell,OPC,15,15,
+all,separate,separate,separate,T cell,Pericyte,118,118,-0.7974659238448775
+all,separate,separate,separate,T cell,T cell,30,26,
+controls,shared,separate,separate,Astrocyte,Astrocyte,5605,5577,0.28509939170295767
+controls,shared,separate,separate,Astrocyte,Endothelial,5570,5540,0.07249142997798314
+controls,shared,separate,separate,Astrocyte,Macrophage,197,165,0.08336767600734836
+controls,shared,separate,separate,Astrocyte,Microglia,3007,2988,0.04542806782800458
+controls,shared,separate,separate,Astrocyte,Neuron-Excitatory,20349,20338,-0.05294685656791828
+controls,shared,separate,separate,Astrocyte,Neuron-MSN,9124,9091,0.07009847454669374
+controls,shared,separate,separate,Astrocyte,Oligodendrocyte,13117,13100,-0.020968834942221612
+controls,shared,separate,separate,Astrocyte,OPC,1837,1813,0.06495792125650879
+controls,shared,separate,separate,Astrocyte,Pericyte,1722,1713,-0.06428760767645138
+controls,shared,separate,separate,Astrocyte,T cell,41,20,
+controls,shared,separate,separate,Endothelial,Astrocyte,7634,7634,-0.11018185138997035
+controls,shared,separate,separate,Endothelial,Endothelial,4768,4766,-0.08878863143741605
+controls,shared,separate,separate,Endothelial,Macrophage,223,199,-0.0446869614567895
+controls,shared,separate,separate,Endothelial,Microglia,3424,3424,-0.05867305410396086
+controls,shared,separate,separate,Endothelial,Neuron-Excitatory,20531,20531,-0.03918596246116581
+controls,shared,separate,separate,Endothelial,Neuron-MSN,9208,9192,0.002423538851406549
+controls,shared,separate,separate,Endothelial,Oligodendrocyte,9112,9110,-0.18415800551158787
+controls,shared,separate,separate,Endothelial,OPC,1765,1764,-0.059627382519855
+controls,shared,separate,separate,Endothelial,Pericyte,2650,2648,0.07119753832201696
+controls,shared,separate,separate,Endothelial,T cell,48,34,
+controls,shared,separate,separate,Macrophage,Astrocyte,481,481,0.48673631077959373
+controls,shared,separate,separate,Macrophage,Endothelial,335,335,0.03920590529353822
+controls,shared,separate,separate,Macrophage,Macrophage,35,35,
+controls,shared,separate,separate,Macrophage,Microglia,109,109,0.2344447699930758
+controls,shared,separate,separate,Macrophage,Neuron-Excitatory,691,691,0.03236769059498996
+controls,shared,separate,separate,Macrophage,Neuron-MSN,172,172,0.41914824260326616
+controls,shared,separate,separate,Macrophage,Oligodendrocyte,245,245,0.0379679220392073
+controls,shared,separate,separate,Macrophage,OPC,46,46,
+controls,shared,separate,separate,Macrophage,Pericyte,210,210,-0.4568555851321585
+controls,shared,separate,separate,Macrophage,T cell,10,9,
+controls,shared,separate,separate,Microglia,Astrocyte,4563,4563,-0.028706919540364754
+controls,shared,separate,separate,Microglia,Endothelial,3882,3882,0.016963842426224507
+controls,shared,separate,separate,Microglia,Macrophage,102,98,0.0009543639413690877
+controls,shared,separate,separate,Microglia,Microglia,670,670,0.10121635357482671
+controls,shared,separate,separate,Microglia,Neuron-Excitatory,11373,11373,-0.010949999548526324
+controls,shared,separate,separate,Microglia,Neuron-MSN,5338,5332,-0.04582660670456882
+controls,shared,separate,separate,Microglia,Oligodendrocyte,7083,7082,0.027227976134754892
+controls,shared,separate,separate,Microglia,OPC,1131,1131,-0.10105198585251712
+controls,shared,separate,separate,Microglia,Pericyte,1170,1170,0.07326563702548146
+controls,shared,separate,separate,Microglia,T cell,27,19,
+controls,shared,separate,separate,Neuron-Excitatory,Astrocyte,2143,2142,-0.256358833450946
+controls,shared,separate,separate,Neuron-Excitatory,Endothelial,772,772,-0.30772636276402593
+controls,shared,separate,separate,Neuron-Excitatory,Macrophage,153,81,0.37964764652955535
+controls,shared,separate,separate,Neuron-Excitatory,Microglia,563,563,-0.35827723089069013
+controls,shared,separate,separate,Neuron-Excitatory,Neuron-Excitatory,1235,1225,0.1515592287192109
+controls,shared,separate,separate,Neuron-Excitatory,Neuron-MSN,437,378,0.030384579343379004
+controls,shared,separate,separate,Neuron-Excitatory,Oligodendrocyte,2753,2751,-1.1935636729077717
+controls,shared,separate,separate,Neuron-Excitatory,OPC,467,466,-0.18014475408931915
+controls,shared,separate,separate,Neuron-Excitatory,Pericyte,353,353,-0.026216199682108206
+controls,shared,separate,separate,Neuron-Excitatory,T cell,38,17,
+controls,shared,separate,separate,Neuron-MSN,Astrocyte,598,597,0.38781154734109935
+controls,shared,separate,separate,Neuron-MSN,Endothelial,253,253,0.037877622596578696
+controls,shared,separate,separate,Neuron-MSN,Macrophage,39,28,
+controls,shared,separate,separate,Neuron-MSN,Microglia,171,170,-0.06387227114740024
+controls,shared,separate,separate,Neuron-MSN,Neuron-Excitatory,534,515,-0.15413407814558627
+controls,shared,separate,separate,Neuron-MSN,Neuron-MSN,245,199,-0.2820330328332718
+controls,shared,separate,separate,Neuron-MSN,Oligodendrocyte,731,730,0.23661284721002215
+controls,shared,separate,separate,Neuron-MSN,OPC,96,93,0.0030535418124892455
+controls,shared,separate,separate,Neuron-MSN,Pericyte,106,102,0.09207107946081987
+controls,shared,separate,separate,Neuron-MSN,T cell,12,4,
+controls,shared,separate,separate,Oligodendrocyte,Astrocyte,6590,6587,-0.07062257018634356
+controls,shared,separate,separate,Oligodendrocyte,Endothelial,5878,5877,-0.020889622438560084
+controls,shared,separate,separate,Oligodendrocyte,Macrophage,165,143,0.05931857311238991
+controls,shared,separate,separate,Oligodendrocyte,Microglia,3184,3183,0.01183984104131569
+controls,shared,separate,separate,Oligodendrocyte,Neuron-Excitatory,22431,22411,-0.05387115847346381
+controls,shared,separate,separate,Oligodendrocyte,Neuron-MSN,10509,10500,-0.12499384155520975
+controls,shared,separate,separate,Oligodendrocyte,Oligodendrocyte,11327,11326,0.016844818998811056
+controls,shared,separate,separate,Oligodendrocyte,OPC,1584,1575,-0.13013554201735306
+controls,shared,separate,separate,Oligodendrocyte,Pericyte,1652,1652,0.1527045264366069
+controls,shared,separate,separate,Oligodendrocyte,T cell,38,15,
+controls,shared,separate,separate,OPC,Astrocyte,2860,2860,0.01711323991828962
+controls,shared,separate,separate,OPC,Endothelial,1938,1938,-0.007236620606074101
+controls,shared,separate,separate,OPC,Macrophage,48,45,
+controls,shared,separate,separate,OPC,Microglia,1127,1126,-0.03523549620152246
+controls,shared,separate,separate,OPC,Neuron-Excitatory,6702,6702,0.0102581545934971
+controls,shared,separate,separate,OPC,Neuron-MSN,2270,2266,0.06654837108121664
+controls,shared,separate,separate,OPC,Oligodendrocyte,4032,4032,-0.18005792352519287
+controls,shared,separate,separate,OPC,OPC,743,743,-0.052711052880993266
+controls,shared,separate,separate,OPC,Pericyte,504,501,0.0266823201137045
+controls,shared,separate,separate,OPC,T cell,8,6,
+controls,shared,separate,separate,Pericyte,Astrocyte,2872,2872,0.07548477213124273
+controls,shared,separate,separate,Pericyte,Endothelial,3591,3591,-0.0935124255226815
+controls,shared,separate,separate,Pericyte,Macrophage,132,131,-0.15566622796494103
+controls,shared,separate,separate,Pericyte,Microglia,1137,1137,0.009712205673092084
+controls,shared,separate,separate,Pericyte,Neuron-Excitatory,5795,5793,-0.057564339553253074
+controls,shared,separate,separate,Pericyte,Neuron-MSN,3022,3017,0.0329931232380259
+controls,shared,separate,separate,Pericyte,Oligodendrocyte,2768,2767,-0.09873350787643953
+controls,shared,separate,separate,Pericyte,OPC,502,501,-0.04387425495990587
+controls,shared,separate,separate,Pericyte,Pericyte,734,734,-0.5291873065277534
+controls,shared,separate,separate,Pericyte,T cell,26,18,
+controls,shared,separate,separate,T cell,Astrocyte,82,82,0.5631879937701894
+controls,shared,separate,separate,T cell,Endothelial,91,91,0.5896980085606236
+controls,shared,separate,separate,T cell,Macrophage,11,10,
+controls,shared,separate,separate,T cell,Microglia,26,26,
+controls,shared,separate,separate,T cell,Neuron-Excitatory,73,73,0.5922690741503932
+controls,shared,separate,separate,T cell,Neuron-MSN,30,30,
+controls,shared,separate,separate,T cell,Oligodendrocyte,116,116,1.417151815074651
+controls,shared,separate,separate,T cell,OPC,8,8,
+controls,shared,separate,separate,T cell,Pericyte,61,61,-0.9932938840202318
+controls,shared,separate,separate,T cell,T cell,10,6,
+controls,separate,separate,separate,Astrocyte,Astrocyte,5605,5577,0.3006010343808108
+controls,separate,separate,separate,Astrocyte,Endothelial,5570,5540,0.06102547184117686
+controls,separate,separate,separate,Astrocyte,Macrophage,197,165,0.0729428584087916
+controls,separate,separate,separate,Astrocyte,Microglia,3007,2988,0.04418382600814008
+controls,separate,separate,separate,Astrocyte,Neuron-Excitatory,20349,20338,-0.06026519257924328
+controls,separate,separate,separate,Astrocyte,Neuron-MSN,9124,9091,0.06567407113973536
+controls,separate,separate,separate,Astrocyte,Oligodendrocyte,13117,13100,-0.023846071513781115
+controls,separate,separate,separate,Astrocyte,OPC,1837,1813,0.05785827566056282
+controls,separate,separate,separate,Astrocyte,Pericyte,1722,1713,-0.06606585162979958
+controls,separate,separate,separate,Astrocyte,T cell,41,20,
+controls,separate,separate,separate,Endothelial,Astrocyte,7634,7634,-0.10982410093384402
+controls,separate,separate,separate,Endothelial,Endothelial,4768,4766,-0.08258539843750086
+controls,separate,separate,separate,Endothelial,Macrophage,223,199,-0.03135209760234761
+controls,separate,separate,separate,Endothelial,Microglia,3424,3424,-0.05199570339572736
+controls,separate,separate,separate,Endothelial,Neuron-Excitatory,20531,20531,-0.038614775323808505
+controls,separate,separate,separate,Endothelial,Neuron-MSN,9208,9192,0.006372963616577284
+controls,separate,separate,separate,Endothelial,Oligodendrocyte,9112,9110,-0.18564967072788113
+controls,separate,separate,separate,Endothelial,OPC,1765,1764,-0.05089550088691073
+controls,separate,separate,separate,Endothelial,Pericyte,2650,2648,0.07540783203897401
+controls,separate,separate,separate,Endothelial,T cell,48,34,
+controls,separate,separate,separate,Macrophage,Astrocyte,481,481,0.47931875009387354
+controls,separate,separate,separate,Macrophage,Endothelial,335,335,0.026233193790494352
+controls,separate,separate,separate,Macrophage,Macrophage,35,35,
+controls,separate,separate,separate,Macrophage,Microglia,109,109,0.22341643712049847
+controls,separate,separate,separate,Macrophage,Neuron-Excitatory,691,691,0.03506025816956803
+controls,separate,separate,separate,Macrophage,Neuron-MSN,172,172,0.4335051389104659
+controls,separate,separate,separate,Macrophage,Oligodendrocyte,245,245,0.039051806961313856
+controls,separate,separate,separate,Macrophage,OPC,46,46,
+controls,separate,separate,separate,Macrophage,Pericyte,210,210,-0.47183635591483103
+controls,separate,separate,separate,Macrophage,T cell,10,9,
+controls,separate,separate,separate,Microglia,Astrocyte,4563,4563,-0.02238355486598024
+controls,separate,separate,separate,Microglia,Endothelial,3882,3882,0.011092200566305855
+controls,separate,separate,separate,Microglia,Macrophage,102,98,-0.1266500011511023
+controls,separate,separate,separate,Microglia,Microglia,670,670,0.0931702402427221
+controls,separate,separate,separate,Microglia,Neuron-Excitatory,11373,11373,-0.013863505765986136
+controls,separate,separate,separate,Microglia,Neuron-MSN,5338,5332,-0.041151108981001064
+controls,separate,separate,separate,Microglia,Oligodendrocyte,7083,7082,0.02607763141477335
+controls,separate,separate,separate,Microglia,OPC,1131,1131,-0.10253485780612974
+controls,separate,separate,separate,Microglia,Pericyte,1170,1170,0.08217982100950426
+controls,separate,separate,separate,Microglia,T cell,27,19,
+controls,separate,separate,separate,Neuron-Excitatory,Astrocyte,2143,2142,-0.2570751397924545
+controls,separate,separate,separate,Neuron-Excitatory,Endothelial,772,772,-0.29814694687786386
+controls,separate,separate,separate,Neuron-Excitatory,Macrophage,153,81,0.4455167738237237
+controls,separate,separate,separate,Neuron-Excitatory,Microglia,563,563,-0.34323373605185925
+controls,separate,separate,separate,Neuron-Excitatory,Neuron-Excitatory,1235,1225,0.1708374189790942
+controls,separate,separate,separate,Neuron-Excitatory,Neuron-MSN,437,378,0.012484688599728486
+controls,separate,separate,separate,Neuron-Excitatory,Oligodendrocyte,2753,2751,-1.1813912894318073
+controls,separate,separate,separate,Neuron-Excitatory,OPC,467,466,-0.1553288677002568
+controls,separate,separate,separate,Neuron-Excitatory,Pericyte,353,353,-0.0234726406705191
+controls,separate,separate,separate,Neuron-Excitatory,T cell,38,17,
+controls,separate,separate,separate,Neuron-MSN,Astrocyte,598,597,0.38736855050530905
+controls,separate,separate,separate,Neuron-MSN,Endothelial,253,253,0.03000202038965397
+controls,separate,separate,separate,Neuron-MSN,Macrophage,39,28,
+controls,separate,separate,separate,Neuron-MSN,Microglia,171,170,-0.06631940757554583
+controls,separate,separate,separate,Neuron-MSN,Neuron-Excitatory,534,515,-0.1470881375145743
+controls,separate,separate,separate,Neuron-MSN,Neuron-MSN,245,199,-0.22290169370141802
+controls,separate,separate,separate,Neuron-MSN,Oligodendrocyte,731,730,0.21661217211680564
+controls,separate,separate,separate,Neuron-MSN,OPC,96,93,-0.015043856296579845
+controls,separate,separate,separate,Neuron-MSN,Pericyte,106,102,0.07248227595413886
+controls,separate,separate,separate,Neuron-MSN,T cell,12,4,
+controls,separate,separate,separate,Oligodendrocyte,Astrocyte,6590,6587,-0.0717032316319203
+controls,separate,separate,separate,Oligodendrocyte,Endothelial,5878,5877,-0.01767761976998741
+controls,separate,separate,separate,Oligodendrocyte,Macrophage,165,143,0.09698704972182878
+controls,separate,separate,separate,Oligodendrocyte,Microglia,3184,3183,0.011160929890881396
+controls,separate,separate,separate,Oligodendrocyte,Neuron-Excitatory,22431,22411,-0.055122312303785115
+controls,separate,separate,separate,Oligodendrocyte,Neuron-MSN,10509,10500,-0.12748966539609047
+controls,separate,separate,separate,Oligodendrocyte,Oligodendrocyte,11327,11326,0.015754701534149974
+controls,separate,separate,separate,Oligodendrocyte,OPC,1584,1575,-0.12346952458220203
+controls,separate,separate,separate,Oligodendrocyte,Pericyte,1652,1652,0.15274758150931886
+controls,separate,separate,separate,Oligodendrocyte,T cell,38,15,
+controls,separate,separate,separate,OPC,Astrocyte,2860,2860,0.02424829035789477
+controls,separate,separate,separate,OPC,Endothelial,1938,1938,-0.006804848751973558
+controls,separate,separate,separate,OPC,Macrophage,48,45,
+controls,separate,separate,separate,OPC,Microglia,1127,1126,-0.023866746000943833
+controls,separate,separate,separate,OPC,Neuron-Excitatory,6702,6702,0.010304637962481003
+controls,separate,separate,separate,OPC,Neuron-MSN,2270,2266,0.0635326879961327
+controls,separate,separate,separate,OPC,Oligodendrocyte,4032,4032,-0.18039290151550602
+controls,separate,separate,separate,OPC,OPC,743,743,-0.048843767753259715
+controls,separate,separate,separate,OPC,Pericyte,504,501,0.03295930264633481
+controls,separate,separate,separate,OPC,T cell,8,6,
+controls,separate,separate,separate,Pericyte,Astrocyte,2872,2872,0.09603160395769471
+controls,separate,separate,separate,Pericyte,Endothelial,3591,3591,-0.0939637816062762
+controls,separate,separate,separate,Pericyte,Macrophage,132,131,-0.18760212781848787
+controls,separate,separate,separate,Pericyte,Microglia,1137,1137,0.017797399512270093
+controls,separate,separate,separate,Pericyte,Neuron-Excitatory,5795,5793,-0.0584880192573341
+controls,separate,separate,separate,Pericyte,Neuron-MSN,3022,3017,0.017290037559925635
+controls,separate,separate,separate,Pericyte,Oligodendrocyte,2768,2767,-0.10025388297681603
+controls,separate,separate,separate,Pericyte,OPC,502,501,-0.04617892116841175
+controls,separate,separate,separate,Pericyte,Pericyte,734,734,-0.5418534109333785
+controls,separate,separate,separate,Pericyte,T cell,26,18,
+controls,separate,separate,separate,T cell,Astrocyte,82,82,0.6211678534077532
+controls,separate,separate,separate,T cell,Endothelial,91,91,0.556799219341837
+controls,separate,separate,separate,T cell,Macrophage,11,10,
+controls,separate,separate,separate,T cell,Microglia,26,26,
+controls,separate,separate,separate,T cell,Neuron-Excitatory,73,73,0.5667614826786344
+controls,separate,separate,separate,T cell,Neuron-MSN,30,30,
+controls,separate,separate,separate,T cell,Oligodendrocyte,116,116,1.4203000665016219
+controls,separate,separate,separate,T cell,OPC,8,8,
+controls,separate,separate,separate,T cell,Pericyte,61,61,-0.9693614336871714
+controls,separate,separate,separate,T cell,T cell,10,6,
+controls,controls_only,separate,separate,Astrocyte,Astrocyte,5605,5577,0.3068175310842158
+controls,controls_only,separate,separate,Astrocyte,Endothelial,5570,5540,0.06848800172364324
+controls,controls_only,separate,separate,Astrocyte,Macrophage,197,165,0.01608571587534886
+controls,controls_only,separate,separate,Astrocyte,Microglia,3007,2988,0.049066275686042736
+controls,controls_only,separate,separate,Astrocyte,Neuron-Excitatory,20349,20338,-0.042801659197738644
+controls,controls_only,separate,separate,Astrocyte,Neuron-MSN,9124,9091,0.10268023878545995
+controls,controls_only,separate,separate,Astrocyte,Oligodendrocyte,13117,13100,-0.023539441068312267
+controls,controls_only,separate,separate,Astrocyte,OPC,1837,1813,0.0672651508154863
+controls,controls_only,separate,separate,Astrocyte,Pericyte,1722,1713,-0.04700809422074701
+controls,controls_only,separate,separate,Astrocyte,T cell,41,20,
+controls,controls_only,separate,separate,Endothelial,Astrocyte,7634,7634,-0.1109372966069652
+controls,controls_only,separate,separate,Endothelial,Endothelial,4768,4766,-0.07320530823630775
+controls,controls_only,separate,separate,Endothelial,Macrophage,223,199,-0.11320765042991202
+controls,controls_only,separate,separate,Endothelial,Microglia,3424,3424,-0.049058233545342424
+controls,controls_only,separate,separate,Endothelial,Neuron-Excitatory,20531,20531,-0.051405793825338525
+controls,controls_only,separate,separate,Endothelial,Neuron-MSN,9208,9192,-0.0047972766974486315
+controls,controls_only,separate,separate,Endothelial,Oligodendrocyte,9112,9110,-0.18672994675670443
+controls,controls_only,separate,separate,Endothelial,OPC,1765,1764,-0.05584351541087286
+controls,controls_only,separate,separate,Endothelial,Pericyte,2650,2648,0.08846978919868219
+controls,controls_only,separate,separate,Endothelial,T cell,48,34,
+controls,controls_only,separate,separate,Macrophage,Astrocyte,481,481,0.489727014765568
+controls,controls_only,separate,separate,Macrophage,Endothelial,335,335,0.07636042859517041
+controls,controls_only,separate,separate,Macrophage,Macrophage,35,35,
+controls,controls_only,separate,separate,Macrophage,Microglia,109,109,0.25901694813204584
+controls,controls_only,separate,separate,Macrophage,Neuron-Excitatory,691,691,0.11511397624470847
+controls,controls_only,separate,separate,Macrophage,Neuron-MSN,172,172,0.44910916870235396
+controls,controls_only,separate,separate,Macrophage,Oligodendrocyte,245,245,0.04888483977643232
+controls,controls_only,separate,separate,Macrophage,OPC,46,46,
+controls,controls_only,separate,separate,Macrophage,Pericyte,210,210,-0.4942335108123404
+controls,controls_only,separate,separate,Macrophage,T cell,10,9,
+controls,controls_only,separate,separate,Microglia,Astrocyte,4563,4563,-0.020057121524949796
+controls,controls_only,separate,separate,Microglia,Endothelial,3882,3882,0.009552999905072933
+controls,controls_only,separate,separate,Microglia,Macrophage,102,98,-0.15872789501464668
+controls,controls_only,separate,separate,Microglia,Microglia,670,670,0.08528075111511509
+controls,controls_only,separate,separate,Microglia,Neuron-Excitatory,11373,11373,-0.008564276947533528
+controls,controls_only,separate,separate,Microglia,Neuron-MSN,5338,5332,-0.08309233009922051
+controls,controls_only,separate,separate,Microglia,Oligodendrocyte,7083,7082,0.02807906835429544
+controls,controls_only,separate,separate,Microglia,OPC,1131,1131,-0.09127361375105629
+controls,controls_only,separate,separate,Microglia,Pericyte,1170,1170,0.06774819490918993
+controls,controls_only,separate,separate,Microglia,T cell,27,19,
+controls,controls_only,separate,separate,Neuron-Excitatory,Astrocyte,2143,2142,-0.26145631564554994
+controls,controls_only,separate,separate,Neuron-Excitatory,Endothelial,772,772,-0.27821480185675185
+controls,controls_only,separate,separate,Neuron-Excitatory,Macrophage,153,81,0.4760213118829369
+controls,controls_only,separate,separate,Neuron-Excitatory,Microglia,563,563,-0.2980238290558573
+controls,controls_only,separate,separate,Neuron-Excitatory,Neuron-Excitatory,1235,1225,0.18751491605731577
+controls,controls_only,separate,separate,Neuron-Excitatory,Neuron-MSN,437,378,0.13494471518183535
+controls,controls_only,separate,separate,Neuron-Excitatory,Oligodendrocyte,2753,2751,-1.1804688751052423
+controls,controls_only,separate,separate,Neuron-Excitatory,OPC,467,466,-0.18001472175471075
+controls,controls_only,separate,separate,Neuron-Excitatory,Pericyte,353,353,-0.02531485420267889
+controls,controls_only,separate,separate,Neuron-Excitatory,T cell,38,17,
+controls,controls_only,separate,separate,Neuron-MSN,Astrocyte,598,597,0.39839803865918033
+controls,controls_only,separate,separate,Neuron-MSN,Endothelial,253,253,0.052330517567148974
+controls,controls_only,separate,separate,Neuron-MSN,Macrophage,39,28,
+controls,controls_only,separate,separate,Neuron-MSN,Microglia,171,170,-0.11221017294657268
+controls,controls_only,separate,separate,Neuron-MSN,Neuron-Excitatory,534,515,-0.12559526624399822
+controls,controls_only,separate,separate,Neuron-MSN,Neuron-MSN,245,199,-0.20892348233179667
+controls,controls_only,separate,separate,Neuron-MSN,Oligodendrocyte,731,730,0.21025574746049977
+controls,controls_only,separate,separate,Neuron-MSN,OPC,96,93,-0.048164256433088436
+controls,controls_only,separate,separate,Neuron-MSN,Pericyte,106,102,0.08039557603250254
+controls,controls_only,separate,separate,Neuron-MSN,T cell,12,4,
+controls,controls_only,separate,separate,Oligodendrocyte,Astrocyte,6590,6587,-0.07186690990786886
+controls,controls_only,separate,separate,Oligodendrocyte,Endothelial,5878,5877,-0.01842351737996449
+controls,controls_only,separate,separate,Oligodendrocyte,Macrophage,165,143,-0.03702484822358214
+controls,controls_only,separate,separate,Oligodendrocyte,Microglia,3184,3183,0.01371680767063023
+controls,controls_only,separate,separate,Oligodendrocyte,Neuron-Excitatory,22431,22411,-0.046519780116541745
+controls,controls_only,separate,separate,Oligodendrocyte,Neuron-MSN,10509,10500,-0.14018607076769465
+controls,controls_only,separate,separate,Oligodendrocyte,Oligodendrocyte,11327,11326,0.017335831037444002
+controls,controls_only,separate,separate,Oligodendrocyte,OPC,1584,1575,-0.09447426119973618
+controls,controls_only,separate,separate,Oligodendrocyte,Pericyte,1652,1652,0.13922919684976207
+controls,controls_only,separate,separate,Oligodendrocyte,T cell,38,15,
+controls,controls_only,separate,separate,OPC,Astrocyte,2860,2860,0.022694209887139157
+controls,controls_only,separate,separate,OPC,Endothelial,1938,1938,-0.020290122733769837
+controls,controls_only,separate,separate,OPC,Macrophage,48,45,
+controls,controls_only,separate,separate,OPC,Microglia,1127,1126,-0.011515414050597023
+controls,controls_only,separate,separate,OPC,Neuron-Excitatory,6702,6702,0.045456359280556746
+controls,controls_only,separate,separate,OPC,Neuron-MSN,2270,2266,0.08901640191711564
+controls,controls_only,separate,separate,OPC,Oligodendrocyte,4032,4032,-0.1795877743784129
+controls,controls_only,separate,separate,OPC,OPC,743,743,-0.057861744086172215
+controls,controls_only,separate,separate,OPC,Pericyte,504,501,0.03188975763344973
+controls,controls_only,separate,separate,OPC,T cell,8,6,
+controls,controls_only,separate,separate,Pericyte,Astrocyte,2872,2872,0.09838746634070922
+controls,controls_only,separate,separate,Pericyte,Endothelial,3591,3591,-0.06829909522625137
+controls,controls_only,separate,separate,Pericyte,Macrophage,132,131,-0.2194199178893268
+controls,controls_only,separate,separate,Pericyte,Microglia,1137,1137,0.032313581700300006
+controls,controls_only,separate,separate,Pericyte,Neuron-Excitatory,5795,5793,-0.07529048483281138
+controls,controls_only,separate,separate,Pericyte,Neuron-MSN,3022,3017,0.022246767401615433
+controls,controls_only,separate,separate,Pericyte,Oligodendrocyte,2768,2767,-0.10137941018989241
+controls,controls_only,separate,separate,Pericyte,OPC,502,501,-0.03671676471978095
+controls,controls_only,separate,separate,Pericyte,Pericyte,734,734,-0.514465341798522
+controls,controls_only,separate,separate,Pericyte,T cell,26,18,
+controls,controls_only,separate,separate,T cell,Astrocyte,82,82,0.6109313961388748
+controls,controls_only,separate,separate,T cell,Endothelial,91,91,0.5920158425233129
+controls,controls_only,separate,separate,T cell,Macrophage,11,10,
+controls,controls_only,separate,separate,T cell,Microglia,26,26,
+controls,controls_only,separate,separate,T cell,Neuron-Excitatory,73,73,0.6984402583346003
+controls,controls_only,separate,separate,T cell,Neuron-MSN,30,30,
+controls,controls_only,separate,separate,T cell,Oligodendrocyte,116,116,1.4454567346249267
+controls,controls_only,separate,separate,T cell,OPC,8,8,
+controls,controls_only,separate,separate,T cell,Pericyte,61,61,-0.96423069945269
+controls,controls_only,separate,separate,T cell,T cell,10,6,

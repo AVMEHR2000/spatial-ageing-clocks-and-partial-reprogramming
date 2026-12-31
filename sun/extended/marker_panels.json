@@ -1,0 +1,226 @@
+{
+  "aging_coronal": {
+    "Neuron": [
+      "Dpp6"
+    ],
+    "Excitatory Neuron": [
+      "Slc17a7"
+    ],
+    "Inhibitory Neuron": [
+      "Slc32a1",
+      "Gad1",
+      "Gad2"
+    ],
+    "MSN": [
+      "Drd2",
+      "Adora2a"
+    ],
+    "Oligodendrocyte": [
+      "Olig1",
+      "Olig2",
+      "Opalin",
+      "Mog",
+      "Cldn11"
+    ],
+    "OPC": [
+      "Pdgfra",
+      "Vcan"
+    ],
+    "Astrocyte": [
+      "Aqp4",
+      "Gfap",
+      "Aldh1l1"
+    ],
+    "Microglia": [
+      "Cx3cr1",
+      "Csf1r",
+      "C1qa",
+      "C1qb",
+      "Hexb"
+    ],
+    "Endothelial": [
+      "Flt1",
+      "Cldn5",
+      "Apold1",
+      "Ly6c1"
+    ],
+    "Pericyte": [
+      "Kcnj8",
+      "Vtn",
+      "Ifitm1"
+    ],
+    "VSMC": [
+      "Acta2"
+    ],
+    "VLMC": [
+      "Slc6a13"
+    ],
+    "Ependymal": [
+      "Ccdc153",
+      "Rarres2",
+      "Tmem212"
+    ],
+    "Neuroblast": [
+      "Stmn2",
+      "Dlx6os1",
+      "Igfbpl1",
+      "Dcx",
+      "Cd24a",
+      "Tubb3",
+      "Sox11",
+      "Dlx1"
+    ],
+    "NSC": [
+      "Pclaf",
+      "H2afx",
+      "Rrm2",
+      "Insm1",
+      "Egfr",
+      "Mki67",
+      "Mcm2",
+      "Cdk1"
+    ],
+    "Macrophage": [
+      "Mrc1",
+      "Pf4",
+      "Lyz2"
+    ],
+    "T cell": [
+      "Cd3e",
+      "Nkg7",
+      "Ccl5",
+      "Ms4a4b",
+      "Cd3g"
+    ],
+    "B cell": [
+      "Cd79a",
+      "Cd19",
+      "Ighm",
+      "Ighd"
+    ],
+    "Neutrophil": [
+      "S100a9",
+      "Itgam",
+      "Cxcr2"
+    ],
+    "Mast cell": [
+      "Hdc",
+      "Cma1"
+    ],
+    "Dendritic cell": [
+      "Cd209a"
+    ]
+  },
+  "aging_sagittal": {
+    "Neuron": [
+      "Dpp6"
+    ],
+    "Excitatory Neuron": [
+      "Slc17a7"
+    ],
+    "Inhibitory Neuron": [
+      "Slc32a1",
+      "Gad1",
+      "Gad2"
+    ],
+    "MSN": [
+      "Drd2",
+      "Adora2a"
+    ],
+    "Oligodendrocyte": [
+      "Olig1",
+      "Olig2",
+      "Opalin",
+      "Mog",
+      "Cldn11"
+    ],
+    "OPC": [
+      "Pdgfra",
+      "Vcan"
+    ],
+    "Astrocyte": [
+      "Aqp4",
+      "Gfap",
+      "Aldh1l1"
+    ],
+    "Microglia": [
+      "Cx3cr1",
+      "Csf1r",
+      "C1qa",
+      "C1qb",
+      "Hexb"
+    ],
+    "Endothelial": [
+      "Flt1",
+      "Cldn5",
+      "Apold1",
+      "Ly6c1"
+    ],
+    "Pericyte": [
+      "Kcnj8",
+      "Vtn",
+      "Ifitm1"
+    ],
+    "VSMC": [
+      "Acta2"
+    ],
+    "VLMC": [
+      "Slc6a13"
+    ],
+    "Ependymal": [
+      "Ccdc153",
+      "Rarres2",
+      "Tmem212"
+    ],
+    "Neuroblast": [
+      "Stmn2",
+      "Dlx6os1",
+      "Igfbpl1",
+      "Dcx",
+      "Cd24a",
+      "Tubb3",
+      "Sox11",
+      "Dlx1"
+    ],
+    "NSC": [
+      "Pclaf",
+      "H2afx",
+      "Rrm2",
+      "Insm1",
+      "Egfr",
+      "Mki67",
+      "Mcm2",
+      "Cdk1"
+    ],
+    "Macrophage": [
+      "Mrc1",
+      "Pf4",
+      "Lyz2"
+    ],
+    "T cell": [
+      "Cd3e",
+      "Nkg7",
+      "Ccl5",
+      "Ms4a4b",
+      "Cd3g"
+    ],
+    "B cell": [
+      "Cd79a",
+      "Cd19",
+      "Ighm",
+      "Ighd"
+    ],
+    "Neutrophil": [
+      "S100a9",
+      "Itgam",
+      "Cxcr2"
+    ],
+    "Mast cell": [
+      "Hdc",
+      "Cma1"
+    ],
+    "Dendritic cell": [
+      "Cd209a"
+    ]
+  }
+}

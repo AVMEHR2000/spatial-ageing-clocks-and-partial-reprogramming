@@ -1,0 +1,109 @@
+analysis,batch,effector,mean_effect
+random,both,Neuron-Excitatory,-0.0009067137932699143
+random,both,Neuron-Inhibitory,0.018811348305335398
+random,both,Neuron-MSN,0.011220531034492717
+random,both,Astrocyte,0.012116637356579004
+random,both,Microglia,-0.0032992760030780693
+random,both,Oligodendrocyte,0.02272587173713581
+random,both,OPC,-0.001506351286256908
+random,both,Endothelial,0.010749046946621769
+random,both,Pericyte,0.01115850685677837
+random,both,VSMC,0.07652688154971499
+random,both,VLMC,0.09871601114904673
+random,both,Ependymal,0.051578027337303906
+random,both,Neuroblast,-0.042865670546511206
+random,both,NSC,-0.16827038797158034
+random,both,Macrophage,0.08328821100154536
+random,both,Neutrophil,0.0375971669370852
+random,both,T cell,0.13228786810482668
+random,both,B cell,0.023400323889207604
+counts,both,Neuron-Excitatory,-0.01675833946599658
+counts,both,Neuron-Inhibitory,-0.003574109111062288
+counts,both,Neuron-MSN,0.0088575658856081
+counts,both,Astrocyte,-0.006744174745452935
+counts,both,Microglia,-0.016618613176135923
+counts,both,Oligodendrocyte,0.013618159719561474
+counts,both,OPC,0.025147052679956913
+counts,both,Endothelial,-0.00011262671797230719
+counts,both,Pericyte,-0.003031373417075382
+counts,both,VSMC,0.07367866719915232
+counts,both,VLMC,0.07545527145966406
+counts,both,Ependymal,0.08179296923598954
+counts,both,Neuroblast,-0.06402091072994243
+counts,both,NSC,-0.1601320393454438
+counts,both,Macrophage,0.06632084621888214
+counts,both,Neutrophil,0.07820724384619888
+counts,both,T cell,0.12179739891175168
+counts,both,B cell,-0.005661062551482856
+by_batch,A,Neuron-Excitatory,-0.038576068907729716
+by_batch,A,Neuron-Inhibitory,0.01709791178853651
+by_batch,A,Neuron-MSN,-0.02131487362578491
+by_batch,A,Astrocyte,0.01562843786976388
+by_batch,A,Microglia,-0.039093738224857996
+by_batch,A,Oligodendrocyte,0.020281217681795922
+by_batch,A,OPC,0.04426487421279484
+by_batch,A,Endothelial,0.005221674257264588
+by_batch,A,Pericyte,0.007907944833124469
+by_batch,A,VSMC,0.08361941639607522
+by_batch,A,VLMC,0.09414545313271003
+by_batch,A,Ependymal,0.2746107600076894
+by_batch,A,Neuroblast,-0.17324187382100115
+by_batch,A,NSC,-0.289379888765474
+by_batch,A,Macrophage,0.11261532533099701
+by_batch,A,Neutrophil,0.10392688861414419
+by_batch,A,T cell,0.3045973393578033
+by_batch,A,B cell,0.07353935194371086
+by_batch,B,Neuron-Excitatory,-0.027335506781770668
+by_batch,B,Neuron-Inhibitory,0.009044067114036063
+by_batch,B,Neuron-MSN,0.03440914570883213
+by_batch,B,Astrocyte,0.027148064507282212
+by_batch,B,Microglia,0.05367965306298556
+by_batch,B,Oligodendrocyte,0.05032929492637585
+by_batch,B,OPC,0.04991902667654842
+by_batch,B,Endothelial,-0.01812574203472586
+by_batch,B,Pericyte,0.045076787370198816
+by_batch,B,VSMC,0.04519347946824168
+by_batch,B,VLMC,0.15171348744552918
+by_batch,B,Ependymal,0.09737832262312758
+by_batch,B,Neuroblast,-0.07222211766691643
+by_batch,B,NSC,-0.09771494155737546
+by_batch,B,Macrophage,0.10153182642878937
+by_batch,B,Neutrophil,0.0872242404463595
+by_batch,B,T cell,0.22876268157205282
+by_batch,B,B cell,0.09606527511380909
+raw,both,Neuron-Excitatory,-0.06202815249750149
+raw,both,Neuron-Inhibitory,-0.04476741243229386
+raw,both,Neuron-MSN,-0.048345165641466036
+raw,both,Astrocyte,0.03155013661539161
+raw,both,Microglia,0.0573589722938086
+raw,both,Oligodendrocyte,0.0758314565419278
+raw,both,OPC,-0.02104505475059127
+raw,both,Endothelial,-0.015119237366201974
+raw,both,Pericyte,-0.011582886223572373
+raw,both,VSMC,0.18587990154681908
+raw,both,VLMC,0.2170191376437505
+raw,both,Ependymal,0.16901867215956612
+raw,both,Neuroblast,0.016394832409878338
+raw,both,NSC,-0.12562408336820002
+raw,both,Macrophage,0.17763390630934167
+raw,both,Neutrophil,0.09901237556620776
+raw,both,T cell,0.2961013929000242
+raw,both,B cell,0.04717260104385994
+filtered,both,Neuron-Excitatory,-0.057168878931500265
+filtered,both,Neuron-Inhibitory,0.01809907797556828
+filtered,both,Neuron-MSN,-0.010844359286432244
+filtered,both,Astrocyte,0.039661253891703385
+filtered,both,Microglia,0.05892437394220366
+filtered,both,Oligodendrocyte,0.07252680300828497
+filtered,both,OPC,-0.015034420256911856
+filtered,both,Endothelial,0.016209093936055435
+filtered,both,Pericyte,0.022373065713985663
+filtered,both,VSMC,0.08170921963886672
+filtered,both,VLMC,0.16742889565641422
+filtered,both,Ependymal,0.2687074045063449
+filtered,both,Neuroblast,0.00577299774957608
+filtered,both,NSC,-0.06859192980307119
+filtered,both,Macrophage,0.10965476306525947
+filtered,both,Neutrophil,0.23821922186975203
+filtered,both,T cell,0.3731567584731875
+filtered,both,B cell,0.13433840503530078

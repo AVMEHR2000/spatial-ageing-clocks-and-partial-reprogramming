@@ -1,0 +1,78 @@
+"table","sheet","numeric_rows","formatted_rows","published_rows","identical_term_set","printed_values_matching"
+8,"Astrocyte_decreasing",184,184,184,TRUE,184
+8,"Astrocyte_increasing",154,144,144,TRUE,144
+8,"B.cell_decreasing",9,9,9,TRUE,9
+8,"B.cell_increasing",120,120,120,TRUE,120
+8,"Endothelial_decreasing",137,137,137,TRUE,137
+8,"Endothelial_increasing",96,96,96,TRUE,96
+8,"Ependymal_decreasing",48,48,48,TRUE,48
+8,"Ependymal_increasing",257,252,252,TRUE,252
+8,"Macrophage_decreasing",10,10,10,TRUE,10
+8,"Macrophage_increasing",222,222,222,TRUE,222
+8,"Microglia_decreasing",27,27,27,TRUE,27
+8,"Microglia_increasing",117,117,117,TRUE,117
+8,"NSC_decreasing",2,2,2,TRUE,2
+8,"NSC_increasing",193,191,191,TRUE,191
+8,"Neuroblast_decreasing",47,47,47,TRUE,47
+8,"Neuroblast_increasing",154,154,154,TRUE,154
+8,"Neuron.Excitatory_decreasing",71,71,71,TRUE,71
+8,"Neuron.Excitatory_increasing",60,60,60,TRUE,60
+8,"Neuron.Inhibitory_decreasing",57,57,57,TRUE,57
+8,"Neuron.Inhibitory_increasing",53,53,53,TRUE,53
+8,"Neuron.MSN_decreasing",50,50,50,TRUE,50
+8,"Neuron.MSN_increasing",96,92,92,TRUE,92
+8,"Neutrophil_decreasing",95,95,95,TRUE,95
+8,"Neutrophil_increasing",65,65,65,TRUE,65
+8,"OPC_decreasing",74,74,74,TRUE,74
+8,"OPC_increasing",146,142,142,TRUE,142
+8,"Oligodendrocyte_decreasing",56,56,56,TRUE,56
+8,"Oligodendrocyte_increasing",130,130,130,TRUE,130
+8,"Pericyte_decreasing",80,80,80,TRUE,80
+8,"Pericyte_increasing",77,77,77,TRUE,77
+8,"T.cell_decreasing",68,68,68,TRUE,68
+8,"T.cell_increasing",34,34,34,TRUE,34
+8,"VLMC_decreasing",129,129,129,TRUE,129
+8,"VLMC_increasing",38,38,38,TRUE,38
+8,"VSMC_decreasing",88,88,88,TRUE,88
+8,"VSMC_increasing",37,37,37,TRUE,37
+9,"Decreasing Early",42,42,42,TRUE,42
+9,"Decreasing Gradual",120,120,120,TRUE,120
+9,"Early Peak",87,87,87,TRUE,87
+9,"Increasing Gradual",301,301,301,TRUE,301
+9,"Increasing Late",128,128,128,TRUE,128
+9,"Late Peak",29,29,29,TRUE,29
+9,"Midlife Decrease",89,89,89,TRUE,89
+9,"Midlife Peak",19,19,19,TRUE,19
+9,"Midlife Trough",229,228,228,TRUE,228
+11,"Astrocyte_decreasing",95,95,95,TRUE,95
+11,"Astrocyte_increasing",116,116,116,TRUE,116
+11,"Endothelial_decreasing",99,99,99,TRUE,99
+11,"Endothelial_increasing",53,53,53,TRUE,53
+11,"Ependymal_decreasing",58,58,58,TRUE,58
+11,"Ependymal_increasing",122,122,122,TRUE,122
+11,"Macrophage_decreasing",90,90,90,TRUE,90
+11,"Macrophage_increasing",71,71,71,TRUE,71
+11,"Microglia_decreasing",127,127,127,TRUE,127
+11,"Microglia_increasing",94,94,94,TRUE,94
+11,"NSC_decreasing",35,35,35,TRUE,35
+11,"NSC_increasing",154,154,154,TRUE,154
+11,"Neuroblast_decreasing",44,44,44,TRUE,44
+11,"Neuroblast_increasing",138,138,138,TRUE,138
+11,"Neuron-Excitatory_decreasing",104,104,104,TRUE,104
+11,"Neuron-Excitatory_increasing",106,106,106,TRUE,106
+11,"Neuron-MSN_decreasing",118,118,118,TRUE,118
+11,"Neuron-MSN_increasing",190,190,190,TRUE,190
+11,"OPC_decreasing",172,172,172,TRUE,172
+11,"OPC_increasing",91,91,91,TRUE,91
+11,"Oligodendrocyte_decreasing",122,120,120,TRUE,120
+11,"Oligodendrocyte_increasing",111,111,111,TRUE,111
+11,"Pericyte_decreasing",43,43,43,TRUE,43
+11,"Pericyte_increasing",260,255,255,TRUE,255
+11,"T cell_decreasing",96,96,96,TRUE,96
+11,"T cell_increasing",32,32,32,TRUE,32
+11,"VSMC_decreasing",188,187,187,TRUE,187
+11,"VSMC_increasing",54,53,53,TRUE,53
+13,"Endothelial (Decreasing) No VEN",152,152,152,TRUE,152
+13,"Endothelial (Decreasing) VEN",132,132,132,TRUE,132
+13,"Endothelial (Increasing) No VEN",75,75,75,TRUE,75
+13,"Endothelial (Increasing) VEN",140,140,140,TRUE,140

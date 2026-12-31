@@ -1,0 +1,500 @@
+sheet,term_id,term,background,selected,annotated,significant,expected,p,published_p,p_matches,listed_genes,listed_in_reconstructed_set
+Endothelial (Increasing) No VEN,GO:1902531,regulation of intracellular signal transduction,295,86,79,34,23.03,0.0014666572505372376,0.0015,True,34,34
+Endothelial (Increasing) No VEN,GO:0060033,anatomical structure regression,295,86,5,5,1.46,0.0019354225669537776,0.0019,True,5,5
+Endothelial (Increasing) No VEN,GO:1990384,hyaloid vascular plexus regression,295,86,5,5,1.46,0.0019354225669537776,0.0019,True,5,5
+Endothelial (Increasing) No VEN,GO:2000403,positive regulation of lymphocyte migration,295,86,4,4,1.17,0.006868389841262796,0.0069,True,4,4
+Endothelial (Increasing) No VEN,GO:2000406,positive regulation of T cell migration,295,86,4,4,1.17,0.006868389841262796,0.0069,True,4,4
+Endothelial (Increasing) No VEN,GO:0007423,sensory organ development,295,86,35,17,10.2,0.007793069680221694,0.0078,True,17,17
+Endothelial (Increasing) No VEN,GO:0033627,cell adhesion mediated by integrin,295,86,8,6,2.33,0.008815502243141054,0.0088,True,6,6
+Endothelial (Increasing) No VEN,GO:0044839,cell cycle G2/M phase transition,295,86,6,5,1.75,0.008909617678907907,0.0089,True,5,5
+Endothelial (Increasing) No VEN,GO:1902749,regulation of cell cycle G2/M phase transition,295,86,6,5,1.75,0.008909617678907907,0.0089,True,5,5
+Endothelial (Increasing) No VEN,GO:1902533,positive regulation of intracellular signal transduction,295,86,71,29,20.7,0.01069510413322839,0.0107,True,29,29
+Endothelial (Increasing) No VEN,GO:0001654,eye development,295,86,28,14,8.16,0.01195922473952089,0.0120,True,14,14
+Endothelial (Increasing) No VEN,GO:0050769,positive regulation of neurogenesis,295,86,28,14,8.16,0.01195922473952089,0.0120,True,14,14
+Endothelial (Increasing) No VEN,GO:0035556,intracellular signal transduction,295,86,100,38,29.15,0.012525690258135736,0.0125,True,38,38
+Endothelial (Increasing) No VEN,GO:0031401,positive regulation of protein modification process,295,86,60,25,17.49,0.014240971585278048,0.0142,True,25,25
+Endothelial (Increasing) No VEN,GO:0051336,regulation of hydrolase activity,295,86,40,18,11.66,0.016489458529964262,0.0165,True,18,18
+Endothelial (Increasing) No VEN,GO:0060322,head development,295,86,40,18,11.66,0.016489458529964262,0.0165,True,18,18
+Endothelial (Increasing) No VEN,GO:0045123,cellular extravasation,295,86,11,7,3.21,0.016544811294771245,0.0165,True,7,7
+Endothelial (Increasing) No VEN,GO:0051962,positive regulation of nervous system development,295,86,29,14,8.45,0.017486995259413263,0.0175,True,14,14
+Endothelial (Increasing) No VEN,GO:0042770,signal transduction in response to DNA damage,295,86,9,6,2.62,0.02021953845996388,0.0202,True,6,6
+Endothelial (Increasing) No VEN,GO:0009967,positive regulation of signal transduction,295,86,90,34,26.24,0.02261730420791767,0.0226,True,34,34
+Endothelial (Increasing) No VEN,GO:0043010,camera-type eye development,295,86,27,13,7.87,0.022790301516511565,0.0228,True,13,13
+Endothelial (Increasing) No VEN,GO:0048646,anatomical structure formation involved in morphogenesis,295,86,62,25,18.07,0.023310442841576025,0.0233,True,25,25
+Endothelial (Increasing) No VEN,GO:0030330,"DNA damage response, signal transduction by p53 class mediator",295,86,7,5,2.04,0.023968087401604714,0.0240,True,5,5
+Endothelial (Increasing) No VEN,GO:0031503,protein-containing complex localization,295,86,7,5,2.04,0.023968087401604714,0.0240,True,5,5
+Endothelial (Increasing) No VEN,GO:0071677,positive regulation of mononuclear cell migration,295,86,7,5,2.04,0.023968087401604714,0.0240,True,5,5
+Endothelial (Increasing) No VEN,GO:0072678,T cell migration,295,86,7,5,2.04,0.023968087401604714,0.0240,True,5,5
+Endothelial (Increasing) No VEN,GO:0010819,regulation of T cell chemotaxis,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0010820,positive regulation of T cell chemotaxis,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0010863,positive regulation of phospholipase C activity,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0019080,viral gene expression,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0019083,viral transcription,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0033209,tumor necrosis factor-mediated signaling pathway,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0050904,diapedesis,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0061029,eyelid development in camera-type eye,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0071480,cellular response to gamma radiation,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0140131,positive regulation of lymphocyte chemotaxis,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:1900274,regulation of phospholipase C activity,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:1901623,regulation of lymphocyte chemotaxis,295,86,3,3,0.87,0.024163491971671527,0.0242,True,3,3
+Endothelial (Increasing) No VEN,GO:0048880,sensory system development,295,86,30,14,8.75,0.02479414679722212,0.0248,True,14,14
+Endothelial (Increasing) No VEN,GO:0150063,visual system development,295,86,30,14,8.75,0.02479414679722212,0.0248,True,14,14
+Endothelial (Increasing) No VEN,GO:0000086,G2/M transition of mitotic cell cycle,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0002548,monocyte chemotaxis,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0010389,regulation of G2/M transition of mitotic cell cycle,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0010517,regulation of phospholipase activity,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0010518,positive regulation of phospholipase activity,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0010818,T cell chemotaxis,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0021984,adenohypophysis development,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0043516,"regulation of DNA damage response, signal transduction by p53 class mediator",295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0060191,regulation of lipase activity,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0060193,positive regulation of lipase activity,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0061912,selective autophagy,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0098810,neurotransmitter reuptake,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0099072,regulation of postsynaptic membrane neurotransmitter receptor levels,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:2000404,regulation of T cell migration,295,86,5,4,1.46,0.02660025893849887,0.0266,True,4,4
+Endothelial (Increasing) No VEN,GO:0007420,brain development,295,86,36,16,10.49,0.02771295837902028,0.0277,True,16,16
+Endothelial (Increasing) No VEN,GO:0031399,regulation of protein modification process,295,86,69,27,20.12,0.028202204288323745,0.0282,True,27,27
+Endothelial (Increasing) No VEN,GO:0030323,respiratory tube development,295,86,17,9,4.96,0.02961338475326392,0.0296,True,9,9
+Endothelial (Increasing) No VEN,GO:0030324,lung development,295,86,17,9,4.96,0.02961338475326392,0.0296,True,9,9
+Endothelial (Increasing) No VEN,GO:0060541,respiratory system development,295,86,17,9,4.96,0.02961338475326392,0.0296,True,9,9
+Endothelial (Increasing) No VEN,GO:0016049,cell growth,295,86,28,13,8.16,0.03217723472323684,0.0322,True,13,13
+Endothelial (Increasing) No VEN,GO:0001932,regulation of protein phosphorylation,295,86,64,25,18.66,0.03645547107534844,0.0365,True,25,25
+Endothelial (Increasing) No VEN,GO:0001558,regulation of cell growth,295,86,23,11,6.71,0.03853156527257776,0.0385,True,11,11
+Endothelial (Increasing) No VEN,GO:0065008,regulation of biological quality,295,86,116,41,33.82,0.04033153526475565,0.0403,True,41,41
+Endothelial (Increasing) No VEN,GO:0001934,positive regulation of protein phosphorylation,295,86,56,22,16.33,0.04752063289209321,0.0475,True,22,22
+Endothelial (Increasing) No VEN,GO:0001504,neurotransmitter uptake,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0002052,positive regulation of neuroblast proliferation,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0006470,protein dephosphorylation,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0007632,visual behavior,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0016525,negative regulation of angiogenesis,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0021536,diencephalon development,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0043087,regulation of GTPase activity,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:0072331,signal transduction by p53 class mediator,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:1901343,negative regulation of vasculature development,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:1990138,neuron projection extension,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Increasing) No VEN,GO:2000181,negative regulation of blood vessel morphogenesis,295,86,8,5,2.33,0.049222395999044155,0.0492,True,5,5
+Endothelial (Decreasing) No VEN,GO:0150115,cell-substrate junction organization,295,95,6,6,1.93,0.000999298720797512,0.0010,True,6,6
+Endothelial (Decreasing) No VEN,GO:0150116,regulation of cell-substrate junction organization,295,95,6,6,1.93,0.000999298720797512,0.0010,True,6,6
+Endothelial (Decreasing) No VEN,GO:1901888,regulation of cell junction assembly,295,95,12,9,3.86,0.0024353275403622347,0.0024,True,9,9
+Endothelial (Decreasing) No VEN,GO:0071375,cellular response to peptide hormone stimulus,295,95,25,15,8.05,0.0026164443097151,0.0026,True,15,15
+Endothelial (Decreasing) No VEN,GO:0044255,cellular lipid metabolic process,295,95,30,17,9.66,0.003106934036731037,0.0031,True,17,17
+Endothelial (Decreasing) No VEN,GO:0007044,cell-substrate junction assembly,295,95,5,5,1.61,0.0032199625447919835,0.0032,True,5,5
+Endothelial (Decreasing) No VEN,GO:0048041,focal adhesion assembly,295,95,5,5,1.61,0.0032199625447919835,0.0032,True,5,5
+Endothelial (Decreasing) No VEN,GO:0051893,regulation of focal adhesion assembly,295,95,5,5,1.61,0.0032199625447919835,0.0032,True,5,5
+Endothelial (Decreasing) No VEN,GO:0090109,regulation of cell-substrate junction assembly,295,95,5,5,1.61,0.0032199625447919835,0.0032,True,5,5
+Endothelial (Decreasing) No VEN,GO:0097396,response to interleukin-17,295,95,7,6,2.25,0.005148635969783722,0.0051,True,6,6
+Endothelial (Decreasing) No VEN,GO:0097398,cellular response to interleukin-17,295,95,7,6,2.25,0.005148635969783722,0.0051,True,6,6
+Endothelial (Decreasing) No VEN,GO:0031344,regulation of cell projection organization,295,95,36,19,11.59,0.0051962175854043495,0.0052,True,19,19
+Endothelial (Decreasing) No VEN,GO:0120035,regulation of plasma membrane bounded cell projection organization,295,95,36,19,11.59,0.0051962175854043495,0.0052,True,19,19
+Endothelial (Decreasing) No VEN,GO:0008286,insulin receptor signaling pathway,295,95,13,9,4.19,0.005778964016499102,0.0058,True,9,9
+Endothelial (Decreasing) No VEN,GO:0046486,glycerolipid metabolic process,295,95,13,9,4.19,0.005778964016499102,0.0058,True,9,9
+Endothelial (Decreasing) No VEN,GO:0045833,negative regulation of lipid metabolic process,295,95,11,8,3.54,0.0060608031064416715,0.0061,True,8,8
+Endothelial (Decreasing) No VEN,GO:0043434,response to peptide hormone,295,95,29,16,9.34,0.006089131613439406,0.0061,True,16,16
+Endothelial (Decreasing) No VEN,GO:1901653,cellular response to peptide,295,95,29,16,9.34,0.006089131613439406,0.0061,True,16,16
+Endothelial (Decreasing) No VEN,GO:0046907,intracellular transport,295,95,34,18,10.95,0.006368264955215817,0.0064,True,18,18
+Endothelial (Decreasing) No VEN,GO:0030030,cell projection organization,295,95,61,28,19.64,0.008685755454416905,0.0087,True,28,28
+Endothelial (Decreasing) No VEN,GO:0120036,plasma membrane bounded cell projection organization,295,95,61,28,19.64,0.008685755454416905,0.0087,True,28,28
+Endothelial (Decreasing) No VEN,GO:0010975,regulation of neuron projection development,295,95,30,16,9.66,0.00949735741539183,0.0095,True,16,16
+Endothelial (Decreasing) No VEN,GO:0001916,positive regulation of T cell mediated cytotoxicity,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0022900,electron transport chain,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0022904,respiratory electron transport chain,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0042743,hydrogen peroxide metabolic process,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0060612,adipose tissue development,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0097062,dendritic spine maintenance,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0150117,positive regulation of cell-substrate junction organization,295,95,4,4,1.29,0.01029680330257656,0.0103,True,4,4
+Endothelial (Decreasing) No VEN,GO:0048708,astrocyte differentiation,295,95,16,10,5.15,0.010307074775945724,0.0103,True,10,10
+Endothelial (Decreasing) No VEN,GO:0071417,cellular response to organonitrogen compound,295,95,43,21,13.85,0.010683389570601174,0.0107,True,21,21
+Endothelial (Decreasing) No VEN,GO:0010243,response to organonitrogen compound,295,95,59,27,19,0.010735566117657648,0.0107,True,27,27
+Endothelial (Decreasing) No VEN,GO:0051641,cellular localization,295,95,90,38,28.98,0.011167580822833827,0.0112,True,38,38
+Endothelial (Decreasing) No VEN,GO:1901652,response to peptide,295,95,33,17,10.63,0.011688340842533954,0.0117,True,17,17
+Endothelial (Decreasing) No VEN,GO:0016043,cellular component organization,295,95,160,61,51.53,0.012097481015576882,0.0121,True,61,61
+Endothelial (Decreasing) No VEN,GO:0071840,cellular component organization or biogenesis,295,95,160,61,51.53,0.012097481015576882,0.0121,True,61,61
+Endothelial (Decreasing) No VEN,GO:0031345,negative regulation of cell projection organization,295,95,12,8,3.86,0.013311754238600546,0.0133,True,8,8
+Endothelial (Decreasing) No VEN,GO:0033673,negative regulation of kinase activity,295,95,12,8,3.86,0.013311754238600546,0.0133,True,8,8
+Endothelial (Decreasing) No VEN,GO:0001914,regulation of T cell mediated cytotoxicity,295,95,6,5,1.93,0.014323281664764338,0.0143,True,5,5
+Endothelial (Decreasing) No VEN,GO:0097061,dendritic spine organization,295,95,6,5,1.93,0.014323281664764338,0.0143,True,5,5
+Endothelial (Decreasing) No VEN,GO:0099175,regulation of postsynapse organization,295,95,6,5,1.93,0.014323281664764338,0.0143,True,5,5
+Endothelial (Decreasing) No VEN,GO:0106027,neuron projection organization,295,95,6,5,1.93,0.014323281664764338,0.0143,True,5,5
+Endothelial (Decreasing) No VEN,GO:1901890,positive regulation of cell junction assembly,295,95,6,5,1.93,0.014323281664764338,0.0143,True,5,5
+Endothelial (Decreasing) No VEN,GO:0001952,regulation of cell-matrix adhesion,295,95,10,7,3.22,0.014570183773933904,0.0146,True,7,7
+Endothelial (Decreasing) No VEN,GO:0019217,regulation of fatty acid metabolic process,295,95,10,7,3.22,0.014570183773933904,0.0146,True,7,7
+Endothelial (Decreasing) No VEN,GO:0099173,postsynapse organization,295,95,10,7,3.22,0.014570183773933904,0.0146,True,7,7
+Endothelial (Decreasing) No VEN,GO:1901699,cellular response to nitrogen compound,295,95,44,21,14.17,0.01489117200465616,0.0149,True,21,21
+Endothelial (Decreasing) No VEN,GO:0032868,response to insulin,295,95,19,11,6.12,0.015358844181172115,0.0154,True,11,11
+Endothelial (Decreasing) No VEN,GO:1901575,organic substance catabolic process,295,95,55,25,17.71,0.016237280584991052,0.0162,True,25,25
+Endothelial (Decreasing) No VEN,GO:0033365,protein localization to organelle,295,95,34,17,10.95,0.01700841672985208,0.0170,True,17,17
+Endothelial (Decreasing) No VEN,GO:0032869,cellular response to insulin stimulus,295,95,17,10,5.47,0.018267075017781575,0.0183,True,10,10
+Endothelial (Decreasing) No VEN,GO:0006629,lipid metabolic process,295,95,50,23,16.1,0.018276440241502566,0.0183,True,23,23
+Endothelial (Decreasing) No VEN,GO:0033043,regulation of organelle organization,295,95,50,23,16.1,0.018276440241502566,0.0183,True,23,23
+Endothelial (Decreasing) No VEN,GO:1901698,response to nitrogen compound,295,95,61,27,19.64,0.01871284848031537,0.0187,True,27,27
+Endothelial (Decreasing) No VEN,GO:0051128,regulation of cellular component organization,295,95,104,42,33.49,0.01888594438266912,0.0189,True,42,42
+Endothelial (Decreasing) No VEN,GO:0009056,catabolic process,295,95,64,28,20.61,0.019854005745980827,0.0199,True,28,28
+Endothelial (Decreasing) No VEN,GO:0022607,cellular component assembly,295,95,67,29,21.58,0.020926597964832722,0.0209,True,29,29
+Endothelial (Decreasing) No VEN,GO:0032870,cellular response to hormone stimulus,295,95,35,17,11.27,0.024054289903733192,0.0241,True,17,17
+Endothelial (Decreasing) No VEN,GO:0051235,maintenance of location,295,95,20,11,6.44,0.024884599640417754,0.0249,True,11,11
+Endothelial (Decreasing) No VEN,GO:0006996,organelle organization,295,95,82,34,26.41,0.02521883933610849,0.0252,True,34,34
+Endothelial (Decreasing) No VEN,GO:0032990,cell part morphogenesis,295,95,30,15,9.66,0.025345607394470605,0.0253,True,15,15
+Endothelial (Decreasing) No VEN,GO:0048858,cell projection morphogenesis,295,95,30,15,9.66,0.025345607394470605,0.0253,True,15,15
+Endothelial (Decreasing) No VEN,GO:0120039,plasma membrane bounded cell projection morphogenesis,295,95,30,15,9.66,0.025345607394470605,0.0253,True,15,15
+Endothelial (Decreasing) No VEN,GO:0051348,negative regulation of transferase activity,295,95,13,8,4.19,0.025364218593962866,0.0254,True,8,8
+Endothelial (Decreasing) No VEN,GO:0062014,negative regulation of small molecule metabolic process,295,95,13,8,4.19,0.025364218593962866,0.0254,True,8,8
+Endothelial (Decreasing) No VEN,GO:0008104,protein localization,295,95,65,28,20.93,0.02547467509684997,0.0255,True,28,28
+Endothelial (Decreasing) No VEN,GO:0031175,neuron projection development,295,95,54,24,17.39,0.026067572287794483,0.0261,True,24,24
+Endothelial (Decreasing) No VEN,GO:0051129,negative regulation of cellular component organization,295,95,38,18,12.24,0.027214320003764024,0.0272,True,18,18
+Endothelial (Decreasing) No VEN,GO:0033036,macromolecule localization,295,95,74,31,23.83,0.028776547903159682,0.0288,True,31,31
+Endothelial (Decreasing) No VEN,GO:0044087,regulation of cellular component biogenesis,295,95,33,16,10.63,0.02933213682325993,0.0293,True,16,16
+Endothelial (Decreasing) No VEN,GO:0051649,establishment of localization in cell,295,95,60,26,19.32,0.029390308908463874,0.0294,True,26,26
+Endothelial (Decreasing) No VEN,GO:0006469,negative regulation of protein kinase activity,295,95,11,7,3.54,0.029461599942045308,0.0295,True,7,7
+Endothelial (Decreasing) No VEN,GO:0010565,regulation of cellular ketone metabolic process,295,95,11,7,3.54,0.029461599942045308,0.0295,True,7,7
+Endothelial (Decreasing) No VEN,GO:0045732,positive regulation of protein catabolic process,295,95,11,7,3.54,0.029461599942045308,0.0295,True,7,7
+Endothelial (Decreasing) No VEN,GO:0048762,mesenchymal cell differentiation,295,95,11,7,3.54,0.029461599942045308,0.0295,True,7,7
+Endothelial (Decreasing) No VEN,GO:0015031,protein transport,295,95,49,22,15.78,0.02950529258589715,0.0295,True,22,22
+Endothelial (Decreasing) No VEN,GO:0060341,regulation of cellular localization,295,95,49,22,15.78,0.02950529258589715,0.0295,True,22,22
+Endothelial (Decreasing) No VEN,GO:0034330,cell junction organization,295,95,41,19,13.2,0.030233457498481213,0.0302,True,19,19
+Endothelial (Decreasing) No VEN,GO:0048666,neuron development,295,95,63,27,20.29,0.030892576734463995,0.0309,True,27,27
+Endothelial (Decreasing) No VEN,GO:0070727,cellular macromolecule localization,295,95,66,28,21.25,0.03228828971612446,0.0323,True,28,28
+Endothelial (Decreasing) No VEN,GO:0002428,antigen processing and presentation of peptide antigen via MHC class Ib,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0002475,antigen processing and presentation via MHC class Ib,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0002477,antigen processing and presentation of exogenous peptide antigen via MHC class Ib,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0002483,antigen processing and presentation of endogenous peptide antigen,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0003254,regulation of membrane depolarization,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0007530,sex determination,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0007566,embryo implantation,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0010232,vascular transport,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0010310,regulation of hydrogen peroxide metabolic process,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0019883,antigen processing and presentation of endogenous antigen,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0019885,antigen processing and presentation of endogenous peptide antigen via MHC class I,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0030238,male sex determination,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0032507,maintenance of protein location in cell,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0035723,interleukin-15-mediated signaling pathway,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0038110,interleukin-2-mediated signaling pathway,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0045185,maintenance of protein location,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0048524,positive regulation of viral process,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0051289,protein homotetramerization,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0051445,regulation of meiotic cell cycle,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0051446,positive regulation of meiotic cell cycle,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0051894,positive regulation of focal adhesion assembly,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0060019,radial glial cell differentiation,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0061684,chaperone-mediated autophagy,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0070669,response to interleukin-2,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0070672,response to interleukin-15,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0071350,cellular response to interleukin-15,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0071352,cellular response to interleukin-2,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0090209,negative regulation of triglyceride metabolic process,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:1902930,regulation of alcohol biosynthetic process,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:1904177,regulation of adipose tissue development,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:1905897,regulation of response to endoplasmic reticulum stress,295,95,3,3,0.97,0.03268115830817778,0.0327,True,3,3
+Endothelial (Decreasing) No VEN,GO:0044248,cellular catabolic process,295,95,44,20,14.17,0.03309684400266739,0.0331,True,20,20
+Endothelial (Decreasing) No VEN,GO:0044085,cellular component biogenesis,295,95,69,29,22.22,0.033578181519502634,0.0336,True,29,29
+Endothelial (Decreasing) No VEN,GO:0010977,negative regulation of neuron projection development,295,95,9,6,2.9,0.03364458201173953,0.0336,True,6,6
+Endothelial (Decreasing) No VEN,GO:0043954,cellular component maintenance,295,95,9,6,2.9,0.03364458201173953,0.0336,True,6,6
+Endothelial (Decreasing) No VEN,GO:0042127,regulation of cell population proliferation,295,95,122,47,39.29,0.034323893939926325,0.0343,True,47,47
+Endothelial (Decreasing) No VEN,GO:0051130,positive regulation of cellular component organization,295,95,58,25,18.68,0.03556614466901342,0.0356,True,25,25
+Endothelial (Decreasing) No VEN,GO:0006631,fatty acid metabolic process,295,95,16,9,5.15,0.03613079649073883,0.0361,True,9,9
+Endothelial (Decreasing) No VEN,GO:0051651,maintenance of location in cell,295,95,16,9,5.15,0.03613079649073883,0.0361,True,9,9
+Endothelial (Decreasing) No VEN,GO:0000902,cell morphogenesis,295,95,39,18,12.56,0.0367451342204139,0.0367,True,18,18
+Endothelial (Decreasing) No VEN,GO:0001913,T cell mediated cytotoxicity,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0006650,glycerophospholipid metabolic process,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0007565,female pregnancy,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0032350,regulation of hormone metabolic process,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0034440,lipid oxidation,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0043409,negative regulation of MAPK cascade,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0044703,multi-organism reproductive process,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0097009,energy homeostasis,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:1902904,negative regulation of supramolecular fiber organization,295,95,7,5,2.25,0.037259895902215893,0.0373,True,5,5
+Endothelial (Decreasing) No VEN,GO:0034504,protein localization to nucleus,295,95,26,13,8.37,0.03759237807206328,0.0376,True,13,13
+Endothelial (Decreasing) No VEN,GO:0034329,cell junction assembly,295,95,21,11,6.76,0.03811673995107897,0.0381,True,11,11
+Endothelial (Decreasing) No VEN,GO:0006457,protein folding,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0014855,striated muscle cell proliferation,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0043243,positive regulation of protein-containing complex disassembly,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0043244,regulation of protein-containing complex disassembly,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0045923,positive regulation of fatty acid metabolic process,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0046320,regulation of fatty acid oxidation,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0048710,regulation of astrocyte differentiation,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0060396,growth hormone receptor signaling pathway,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0060416,response to growth hormone,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0070741,response to interleukin-6,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0071354,cellular response to interleukin-6,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:0071378,cellular response to growth hormone stimulus,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:1990089,response to nerve growth factor,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:1990090,cellular response to nerve growth factor stimulus,295,95,5,4,1.61,0.038604166333714864,0.0386,True,4,4
+Endothelial (Decreasing) No VEN,GO:1901701,cellular response to oxygen-containing compound,295,95,67,28,21.58,0.040445401742692864,0.0404,True,28,28
+Endothelial (Decreasing) No VEN,GO:0010033,response to organic substance,295,95,126,48,40.58,0.04081543433685327,0.0408,True,48,48
+Endothelial (Decreasing) No VEN,GO:0044281,small molecule metabolic process,295,95,56,24,18.03,0.04288906439012196,0.0429,True,24,24
+Endothelial (Decreasing) No VEN,GO:0019218,regulation of steroid metabolic process,295,95,14,8,4.51,0.04342154550935498,0.0434,True,8,8
+Endothelial (Decreasing) No VEN,GO:0006886,intracellular protein transport,295,95,29,14,9.34,0.043443917555764267,0.0434,True,14,14
+Endothelial (Decreasing) No VEN,GO:0045184,establishment of protein localization,295,95,51,22,16.42,0.04900705579848276,0.0490,True,22,22
+Endothelial (Decreasing) No VEN,GO:0071310,cellular response to organic substance,295,95,100,39,32.2,0.049423660600141264,0.0494,True,39,39
+Endothelial (Increasing) VEN,GO:0043627,response to estrogen,295,12,2,2,0.08,0.001521964718090626,0.0015,True,2,2
+Endothelial (Increasing) VEN,GO:0007095,mitotic G2 DNA damage checkpoint signaling,295,12,4,2,0.16,0.008721037860407886,0.0087,True,2,2
+Endothelial (Increasing) VEN,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,295,12,4,2,0.16,0.008721037860407886,0.0087,True,2,2
+Endothelial (Increasing) VEN,GO:0044818,mitotic G2/M transition checkpoint,295,12,4,2,0.16,0.008721037860407886,0.0087,True,2,2
+Endothelial (Increasing) VEN,GO:1902750,negative regulation of cell cycle G2/M phase transition,295,12,4,2,0.16,0.008721037860407886,0.0087,True,2,2
+Endothelial (Increasing) VEN,GO:0001558,regulation of cell growth,295,12,23,4,0.94,0.009223540076354267,0.0092,True,4,4
+Endothelial (Increasing) VEN,GO:0000086,G2/M transition of mitotic cell cycle,295,12,5,2,0.2,0.014204602649714152,0.0142,True,2,2
+Endothelial (Increasing) VEN,GO:0010389,regulation of G2/M transition of mitotic cell cycle,295,12,5,2,0.2,0.014204602649714152,0.0142,True,2,2
+Endothelial (Increasing) VEN,GO:0031099,regeneration,295,12,15,3,0.61,0.01782038439851474,0.0178,True,3,3
+Endothelial (Increasing) VEN,GO:0016049,cell growth,295,12,28,4,1.14,0.01899784248749468,0.0190,True,4,4
+Endothelial (Increasing) VEN,GO:0000077,DNA damage checkpoint signaling,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0007093,mitotic cell cycle checkpoint signaling,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0031570,DNA integrity checkpoint signaling,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0032835,glomerulus development,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0044773,mitotic DNA damage checkpoint signaling,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0044774,mitotic DNA integrity checkpoint signaling,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0044839,cell cycle G2/M phase transition,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0071479,cellular response to ionizing radiation,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:1902749,regulation of cell cycle G2/M phase transition,295,12,6,2,0.24,0.020822698085083788,0.0208,True,2,2
+Endothelial (Increasing) VEN,GO:0006886,intracellular protein transport,295,12,29,4,1.18,0.02153092983030943,0.0215,True,4,4
+Endothelial (Increasing) VEN,GO:0009888,tissue development,295,12,81,7,3.29,0.021587721627613327,0.0216,True,7,7
+Endothelial (Increasing) VEN,GO:0051128,regulation of cellular component organization,295,12,104,8,4.23,0.02420477384941763,0.0242,True,8,8
+Endothelial (Increasing) VEN,GO:0030855,epithelial cell differentiation,295,12,31,4,1.26,0.02722428345610389,0.0272,True,4,4
+Endothelial (Increasing) VEN,GO:0000075,cell cycle checkpoint signaling,295,12,7,2,0.28,0.028489612797062178,0.0285,True,2,2
+Endothelial (Increasing) VEN,GO:0010575,positive regulation of vascular endothelial growth factor production,295,12,7,2,0.28,0.028489612797062178,0.0285,True,2,2
+Endothelial (Increasing) VEN,GO:0034101,erythrocyte homeostasis,295,12,7,2,0.28,0.028489612797062178,0.0285,True,2,2
+Endothelial (Increasing) VEN,GO:1901991,negative regulation of mitotic cell cycle phase transition,295,12,7,2,0.28,0.028489612797062178,0.0285,True,2,2
+Endothelial (Increasing) VEN,GO:0072001,renal system development,295,12,18,3,0.73,0.029764742797926763,0.0298,True,3,3
+Endothelial (Increasing) VEN,GO:0015031,protein transport,295,12,49,5,1.99,0.03273541955657225,0.0327,True,5,5
+Endothelial (Increasing) VEN,GO:0016043,cellular component organization,295,12,160,10,6.51,0.034777004429517054,0.0348,True,10,10
+Endothelial (Increasing) VEN,GO:0071840,cellular component organization or biogenesis,295,12,160,10,6.51,0.034777004429517054,0.0348,True,10,10
+Endothelial (Increasing) VEN,GO:0010604,positive regulation of macromolecule metabolic process,295,12,135,9,5.49,0.03694850762688108,0.0369,True,9,9
+Endothelial (Increasing) VEN,GO:0016525,negative regulation of angiogenesis,295,12,8,2,0.33,0.03712376559191746,0.0371,True,2,2
+Endothelial (Increasing) VEN,GO:0030308,negative regulation of cell growth,295,12,8,2,0.33,0.03712376559191746,0.0371,True,2,2
+Endothelial (Increasing) VEN,GO:0051588,regulation of neurotransmitter transport,295,12,8,2,0.33,0.03712376559191746,0.0371,True,2,2
+Endothelial (Increasing) VEN,GO:1901343,negative regulation of vasculature development,295,12,8,2,0.33,0.03712376559191746,0.0371,True,2,2
+Endothelial (Increasing) VEN,GO:2000181,negative regulation of blood vessel morphogenesis,295,12,8,2,0.33,0.03712376559191746,0.0371,True,2,2
+Endothelial (Increasing) VEN,GO:0009611,response to wounding,295,12,34,4,1.38,0.03740347475219911,0.0374,True,4,4
+Endothelial (Increasing) VEN,GO:0046907,intracellular transport,295,12,34,4,1.38,0.03740347475219911,0.0374,True,4,4
+Endothelial (Increasing) VEN,GO:0045184,establishment of protein localization,295,12,51,5,2.07,0.03854549512019726,0.0385,True,5,5
+Endothelial (Increasing) VEN,GO:0002424,T cell mediated immune response to tumor cell,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0002840,regulation of T cell mediated immune response to tumor cell,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0002842,positive regulation of T cell mediated immune response to tumor cell,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0006904,vesicle docking involved in exocytosis,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0010742,macrophage derived foam cell differentiation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0014846,esophagus smooth muscle contraction,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0016081,synaptic vesicle docking,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0016082,synaptic vesicle priming,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0019042,viral latency,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0019045,latent virus replication,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0019046,release from viral latency,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0022406,membrane docking,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0030201,heparan sulfate proteoglycan metabolic process,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031338,regulation of vesicle fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031340,positive regulation of vesicle fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031629,synaptic vesicle fusion to presynaptic active zone membrane,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031630,regulation of synaptic vesicle fusion to presynaptic active zone membrane,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031632,positive regulation of synaptic vesicle fusion to presynaptic active zone membrane,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032595,B cell receptor transport within lipid bilayer,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032596,protein transport into membrane raft,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032597,B cell receptor transport into membrane raft,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032599,protein transport out of membrane raft,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032600,chemokine receptor transport out of membrane raft,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032836,glomerular basement membrane development,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032907,transforming growth factor beta3 production,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032910,regulation of transforming growth factor beta3 production,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0032913,negative regulation of transforming growth factor beta3 production,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0033147,negative regulation of intracellular estrogen receptor signaling pathway,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0033606,chemokine receptor transport within lipid bilayer,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0033622,integrin activation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0033623,regulation of integrin activation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0033625,positive regulation of integrin activation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034102,erythrocyte clearance,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034106,regulation of erythrocyte clearance,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034107,negative regulation of erythrocyte clearance,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034117,erythrocyte aggregation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034118,regulation of erythrocyte aggregation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034119,negative regulation of erythrocyte aggregation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034239,regulation of macrophage fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034240,negative regulation of macrophage fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0034242,negative regulation of syncytium formation by plasma membrane fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0035026,leading edge cell differentiation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0035067,negative regulation of histone acetylation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0042103,positive regulation of T cell homeostatic proliferation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0043923,positive regulation by host of viral transcription,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0046014,negative regulation of T cell homeostatic proliferation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0046719,regulation by virus of viral protein levels in host cell,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0046725,negative regulation by virus of viral protein levels in host cell,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0048278,vesicle docking,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0048499,synaptic vesicle membrane organization,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0048790,maintenance of presynaptic active zone structure,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0051581,negative regulation of neurotransmitter uptake,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0051589,negative regulation of neurotransmitter transport,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0051610,serotonin uptake,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0051611,regulation of serotonin uptake,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0051612,negative regulation of serotonin uptake,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0061026,cardiac muscle tissue regeneration,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0061669,spontaneous neurotransmitter secretion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0070106,interleukin-27-mediated signaling pathway,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0071635,negative regulation of transforming growth factor beta production,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0071680,response to indole-3-methanol,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0071681,cellular response to indole-3-methanol,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0072739,response to anisomycin,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0072740,cellular response to anisomycin,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0085020,protein K6-linked ubiquitination,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0090077,foam cell differentiation,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0097151,positive regulation of inhibitory postsynaptic potential,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0097201,negative regulation of transcription from RNA polymerase II promoter in response to stress,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0097484,dendrite extension,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0098828,modulation of inhibitory postsynaptic potential,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0099500,vesicle fusion to plasma membrane,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0099502,calcium-dependent activation of synaptic vesicle fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0110025,DNA strand resection involved in replication fork processing,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0140029,exocytic process,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0140056,organelle localization by membrane tethering,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0150037,regulation of calcium-dependent activation of synaptic vesicle fusion,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1901552,positive regulation of endothelial cell development,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1901632,regulation of synaptic vesicle membrane organization,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1901634,positive regulation of synaptic vesicle membrane organization,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1902042,negative regulation of extrinsic apoptotic signaling pathway via death domain receptors,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1903044,protein localization to membrane raft,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1903142,positive regulation of establishment of endothelial barrier,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1903859,regulation of dendrite extension,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1903861,positive regulation of dendrite extension,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1905178,regulation of cardiac muscle tissue regeneration,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1905179,negative regulation of cardiac muscle tissue regeneration,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1990441,negative regulation of transcription from RNA polymerase II promoter in response to endoplasmic reticulum stress,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1990709,presynaptic active zone organization,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:1990963,establishment of blood-retinal barrier,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:2000001,regulation of DNA damage checkpoint,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:2000009,negative regulation of protein localization to cell surface,295,12,1,1,0.04,0.04067796610169492,0.0407,True,1,1
+Endothelial (Increasing) VEN,GO:0031325,positive regulation of cellular metabolic process,295,12,137,9,5.57,0.04106225190088735,0.0411,True,9,9
+Endothelial (Increasing) VEN,GO:0010468,regulation of gene expression,295,12,139,9,5.65,0.045527486138449286,0.0455,True,9,9
+Endothelial (Increasing) VEN,GO:0008637,apoptotic mitochondrial changes,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:0009267,cellular response to starvation,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:0010574,regulation of vascular endothelial growth factor production,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:0042770,signal transduction in response to DNA damage,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:0048146,positive regulation of fibroblast proliferation,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:1901988,negative regulation of cell cycle phase transition,295,12,9,2,0.37,0.046647549859413384,0.0466,True,2,2
+Endothelial (Increasing) VEN,GO:0010556,regulation of macromolecule biosynthetic process,295,12,140,9,5.69,0.047897845952912264,0.0479,True,9,9
+Endothelial (Decreasing) VEN,GO:0033500,carbohydrate homeostasis,295,11,17,4,0.63,0.001967050989584885,0.0020,True,4,4
+Endothelial (Decreasing) VEN,GO:0042593,glucose homeostasis,295,11,17,4,0.63,0.001967050989584885,0.0020,True,4,4
+Endothelial (Decreasing) VEN,GO:1901576,organic substance biosynthetic process,295,11,179,11,6.67,0.003623753312783521,0.0036,True,11,11
+Endothelial (Decreasing) VEN,GO:0006284,base-excision repair,295,11,3,2,0.11,0.0037269955127304574,0.0037,True,2,2
+Endothelial (Decreasing) VEN,GO:0007530,sex determination,295,11,3,2,0.11,0.0037269955127304574,0.0037,True,2,2
+Endothelial (Decreasing) VEN,GO:0030238,male sex determination,295,11,3,2,0.11,0.0037269955127304574,0.0037,True,2,2
+Endothelial (Decreasing) VEN,GO:0051445,regulation of meiotic cell cycle,295,11,3,2,0.11,0.0037269955127304574,0.0037,True,2,2
+Endothelial (Decreasing) VEN,GO:0051446,positive regulation of meiotic cell cycle,295,11,3,2,0.11,0.0037269955127304574,0.0037,True,2,2
+Endothelial (Decreasing) VEN,GO:0009058,biosynthetic process,295,11,180,11,6.71,0.0038596189130238687,0.0039,True,11,11
+Endothelial (Decreasing) VEN,GO:0006096,glycolytic process,295,11,11,3,0.41,0.005440182404261129,0.0054,True,3,3
+Endothelial (Decreasing) VEN,GO:0031017,exocrine pancreas development,295,11,4,2,0.15,0.00730136049947539,0.0073,True,2,2
+Endothelial (Decreasing) VEN,GO:0038083,peptidyl-tyrosine autophosphorylation,295,11,4,2,0.15,0.00730136049947539,0.0073,True,2,2
+Endothelial (Decreasing) VEN,GO:0097062,dendritic spine maintenance,295,11,4,2,0.15,0.00730136049947539,0.0073,True,2,2
+Endothelial (Decreasing) VEN,GO:0006090,pyruvate metabolic process,295,11,13,3,0.48,0.009041950468758374,0.0090,True,3,3
+Endothelial (Decreasing) VEN,GO:0016052,carbohydrate catabolic process,295,11,13,3,0.48,0.009041950468758374,0.0090,True,3,3
+Endothelial (Decreasing) VEN,GO:0048511,rhythmic process,295,11,26,4,0.97,0.010310060783297414,0.0103,True,4,4
+Endothelial (Decreasing) VEN,GO:0006091,generation of precursor metabolites and energy,295,11,27,4,1.01,0.011859730466101353,0.0119,True,4,4
+Endothelial (Decreasing) VEN,GO:0030325,adrenal gland development,295,11,5,2,0.19,0.011919783987503207,0.0119,True,2,2
+Endothelial (Decreasing) VEN,GO:0043243,positive regulation of protein-containing complex disassembly,295,11,5,2,0.19,0.011919783987503207,0.0119,True,2,2
+Endothelial (Decreasing) VEN,GO:0043244,regulation of protein-containing complex disassembly,295,11,5,2,0.19,0.011919783987503207,0.0119,True,2,2
+Endothelial (Decreasing) VEN,GO:0005975,carbohydrate metabolic process,295,11,29,4,1.08,0.015409302085173803,0.0154,True,4,4
+Endothelial (Decreasing) VEN,GO:0045739,positive regulation of DNA repair,295,11,6,2,0.22,0.017513650367398968,0.0175,True,2,2
+Endothelial (Decreasing) VEN,GO:0097061,dendritic spine organization,295,11,6,2,0.22,0.017513650367398968,0.0175,True,2,2
+Endothelial (Decreasing) VEN,GO:0106027,neuron projection organization,295,11,6,2,0.22,0.017513650367398968,0.0175,True,2,2
+Endothelial (Decreasing) VEN,GO:0044237,cellular metabolic process,295,11,208,11,7.76,0.019759808480251696,0.0198,True,11,11
+Endothelial (Decreasing) VEN,GO:0043467,regulation of generation of precursor metabolites and energy,295,11,17,3,0.63,0.019760819139837908,0.0198,True,3,3
+Endothelial (Decreasing) VEN,GO:0071704,organic substance metabolic process,295,11,210,11,7.83,0.0220105069336137,0.0220,True,11,11
+Endothelial (Decreasing) VEN,GO:0044249,cellular biosynthetic process,295,11,174,10,6.49,0.02396738140201954,0.0240,True,10,10
+Endothelial (Decreasing) VEN,GO:0002888,positive regulation of myeloid leukocyte mediated immunity,295,11,7,2,0.26,0.024017245881741436,0.0240,True,2,2
+Endothelial (Decreasing) VEN,GO:0006282,regulation of DNA repair,295,11,7,2,0.26,0.024017245881741436,0.0240,True,2,2
+Endothelial (Decreasing) VEN,GO:0014074,response to purine-containing compound,295,11,7,2,0.26,0.024017245881741436,0.0240,True,2,2
+Endothelial (Decreasing) VEN,GO:0070873,regulation of glycogen metabolic process,295,11,7,2,0.26,0.024017245881741436,0.0240,True,2,2
+Endothelial (Decreasing) VEN,GO:0006006,glucose metabolic process,295,11,19,3,0.71,0.026993249011028238,0.0270,True,3,3
+Endothelial (Decreasing) VEN,GO:0006109,regulation of carbohydrate metabolic process,295,11,19,3,0.71,0.026993249011028238,0.0270,True,3,3
+Endothelial (Decreasing) VEN,GO:0016051,carbohydrate biosynthetic process,295,11,19,3,0.71,0.026993249011028238,0.0270,True,3,3
+Endothelial (Decreasing) VEN,GO:0019318,hexose metabolic process,295,11,19,3,0.71,0.026993249011028238,0.0270,True,3,3
+Endothelial (Decreasing) VEN,GO:0005996,monosaccharide metabolic process,295,11,20,3,0.75,0.031091252429215423,0.0311,True,3,3
+Endothelial (Decreasing) VEN,GO:0002886,regulation of myeloid leukocyte mediated immunity,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0005977,glycogen metabolic process,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0032984,protein-containing complex disassembly,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0035272,exocrine system development,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0044042,glucan metabolic process,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0045840,positive regulation of mitotic nuclear division,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0051321,meiotic cell cycle,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:2000243,positive regulation of reproductive process,295,11,8,2,0.3,0.0313676637286806,0.0314,True,2,2
+Endothelial (Decreasing) VEN,GO:0008152,metabolic process,295,11,217,11,8.09,0.031847032693869036,0.0318,True,11,11
+Endothelial (Decreasing) VEN,GO:0007623,circadian rhythm,295,11,21,3,0.78,0.035512128843987065,0.0355,True,3,3
+Endothelial (Decreasing) VEN,GO:0001956,positive regulation of neurotransmitter secretion,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0001973,G protein-coupled adenosine receptor signaling pathway,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0002566,somatic diversification of immune receptors via somatic mutation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0003241,growth involved in heart morphogenesis,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0003245,cardiac muscle tissue growth involved in heart morphogenesis,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0003247,post-embryonic cardiac muscle cell growth involved in heart morphogenesis,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0006271,DNA strand elongation involved in DNA replication,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0006272,leading strand elongation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0006287,"base-excision repair, gap-filling",295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0006298,mismatch repair,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0006556,S-adenosylmethionine biosynthetic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0007529,establishment of synaptic specificity at neuromuscular junction,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0008291,acetylcholine metabolic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0008292,acetylcholine biosynthetic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0014049,positive regulation of glutamate secretion,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0014055,"acetylcholine secretion, neurotransmission",295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0014056,"regulation of acetylcholine secretion, neurotransmission",295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0014057,"positive regulation of acetylcholine secretion, neurotransmission",295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0015697,quaternary ammonium group transport,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0015870,acetylcholine transport,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0016446,somatic hypermutation of immunoglobulin genes,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0031000,response to caffeine,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0031508,pericentric heterochromatin formation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0031509,subtelomeric heterochromatin formation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0032201,telomere maintenance via semi-conservative replication,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0033687,osteoblast proliferation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0033688,regulation of osteoblast proliferation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0033690,positive regulation of osteoblast proliferation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0034214,protein hexamerization,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0035588,G protein-coupled purinergic receptor signaling pathway,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0035590,purinergic nucleotide receptor signaling pathway,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0036162,oxytocin production,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0043179,rhythmic excitation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0044272,sulfur compound biosynthetic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0045056,transcytosis,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0046827,positive regulation of protein export from nucleus,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0051697,protein delipidation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0060024,rhythmic synaptic transmission,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0060267,positive regulation of respiratory burst,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0061526,acetylcholine secretion,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0090329,regulation of DNA-templated DNA replication,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0097284,hepatocyte apoptotic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0120186,negative regulation of protein localization to chromatin,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0120187,positive regulation of protein localization to chromatin,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0140667,regulation of oxytocin production,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0140668,positive regulation of oxytocin production,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0140719,constitutive heterochromatin formation,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0140928,inhibition of non-skeletal tissue mineralization,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1900262,regulation of DNA-directed DNA polymerase activity,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1900264,positive regulation of DNA-directed DNA polymerase activity,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1900619,acetate ester metabolic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1900620,acetate ester biosynthetic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1901374,acetate ester transport,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1902990,mitotic telomere maintenance via semi-conservative replication,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1903943,regulation of hepatocyte apoptotic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1903944,negative regulation of hepatocyte apoptotic process,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1905553,regulation of blood vessel branching,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1905555,positive regulation of blood vessel branching,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1905634,regulation of protein localization to chromatin,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1990166,protein localization to site of double-strand break,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1990535,neuron projection maintenance,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:1990680,response to melanocyte-stimulating hormone,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:2000194,regulation of female gonad development,295,11,1,1,0.04,0.03728813559322034,0.0373,True,1,1
+Endothelial (Decreasing) VEN,GO:0000723,telomere maintenance,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0002444,myeloid leukocyte mediated immunity,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0006094,gluconeogenesis,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0006110,regulation of glycolytic process,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0006112,energy reserve metabolic process,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0019319,hexose biosynthetic process,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0032200,telomere organization,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0032881,regulation of polysaccharide metabolic process,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0043954,cellular component maintenance,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0046324,regulation of glucose import,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0046364,monosaccharide biosynthetic process,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0051785,positive regulation of nuclear division,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0097242,amyloid-beta clearance,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0106106,cold-induced thermogenesis,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0120161,regulation of cold-induced thermogenesis,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0120162,positive regulation of cold-induced thermogenesis,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:1990845,adaptive thermogenesis,295,11,9,2,0.34,0.03950471165879142,0.0395,True,2,2
+Endothelial (Decreasing) VEN,GO:0010243,response to organonitrogen compound,295,11,59,5,2.2,0.047089374635001006,0.0471,True,5,5
+Endothelial (Decreasing) VEN,GO:0001912,positive regulation of leukocyte mediated cytotoxicity,295,11,10,2,0.37,0.048370822012710285,0.0484,True,2,2
+Endothelial (Decreasing) VEN,GO:0005976,polysaccharide metabolic process,295,11,10,2,0.37,0.048370822012710285,0.0484,True,2,2
+Endothelial (Decreasing) VEN,GO:0043470,regulation of carbohydrate catabolic process,295,11,10,2,0.37,0.048370822012710285,0.0484,True,2,2
+Endothelial (Decreasing) VEN,GO:0099173,postsynapse organization,295,11,10,2,0.37,0.048370822012710285,0.0484,True,2,2

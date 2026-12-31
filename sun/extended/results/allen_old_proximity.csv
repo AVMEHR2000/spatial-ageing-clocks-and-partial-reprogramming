@@ -1,0 +1,21 @@
+group,target,near,far,effect
+Control,Astrocyte,44,44,0.5469628972227042
+Control,Endothelial,54,54,1.0909972304348046
+Control,Macrophage,4,4,
+Control,Microglia,16,16,0.3267607411081051
+Control,Neuron-Excitatory,60,60,0.6135814568594556
+Control,Neuron-MSN,22,22,-0.1551245656345126
+Control,Oligodendrocyte,104,104,1.5221627758232534
+Control,OPC,5,5,
+Control,Pericyte,24,24,-0.4558401693444562
+Control,T cell,4,4,
+LPS,Astrocyte,28,28,-0.007621498769829464
+LPS,Endothelial,28,28,-0.010713909209220466
+LPS,Macrophage,9,9,
+LPS,Microglia,7,7,
+LPS,Neuron-Excitatory,20,20,-0.05906428588621402
+LPS,Neuron-MSN,14,13,-0.06792764368220908
+LPS,Oligodendrocyte,21,21,0.05696033363230234
+LPS,OPC,2,2,
+LPS,Pericyte,6,6,
+LPS,T cell,2,2,

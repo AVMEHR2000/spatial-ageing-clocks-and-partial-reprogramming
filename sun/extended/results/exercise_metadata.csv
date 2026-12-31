@@ -1,0 +1,13 @@
+dataset,mouse,age,slide,cohort,cells,table3_final,table4_cells,age_match,slide_match,cohort_match,genes_in_table1,types_in_table5,types_observed
+exercise,OC4,19,A1,old_control,84039,84039,84039,True,True,True,300,18,18
+exercise,YC3,3,A3,young_control,67518,67518,67518,True,True,True,300,18,18
+exercise,OC2,19,B8,old_control,76673,76673,76673,True,True,True,300,18,18
+exercise,OE2,19,B6,old_exercise,76324,76324,76324,True,True,True,300,18,18
+exercise,YC2,3,B6,young_control,76090,76090,76090,True,True,True,300,18,18
+exercise,OE4,19,A2,old_exercise,71754,71754,71754,True,True,True,300,18,18
+exercise,OC3,19,A3,old_control,67148,67148,67148,True,True,True,300,18,18
+exercise,OE1,19,B8,old_exercise,77224,77224,77224,True,True,True,300,18,18
+exercise,YC1,3,B7,young_control,78277,78277,78277,True,True,True,300,18,18
+exercise,OC1,19,B7,old_control,75792,75792,75792,True,True,True,300,18,18
+exercise,OE3,19,A1,old_exercise,65942,65942,65942,True,True,True,300,18,18
+exercise,YC4,3,A2,young_control,85124,85124,85124,True,True,True,300,18,18

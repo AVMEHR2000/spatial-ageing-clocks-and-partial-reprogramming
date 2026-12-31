@@ -1,0 +1,243 @@
+sheet,panel,dataset,comparison,cell_type,notebook,cell,published_point,archived_point,point_same,published_low,archived_low,low_same,published_high,archived_high,high_same
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Neuron-Excitatory,3E,10,17.2,17.2,True,13.3,13.3,True,27.2,27.2,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Neuron-Excitatory,3E,10,15.8,15.8,True,11.7,11.7,True,24.4,24.4,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Neuron-Excitatory,3E,10,-1.4,-1.4,True,-10.2,-10.2,True,5.79,5.79,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Neuron-MSN,3E,10,10.9,10.9,True,9.11,9.11,True,15.7,15.7,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Neuron-MSN,3E,10,9.41,9.41,True,7.79,7.79,True,11.3,11.3,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Neuron-MSN,3E,10,-1.49,-1.49,True,-7.36,-7.36,True,1.61,1.61,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Astrocyte,3E,10,13.6,13.6,True,12,12.0,True,17.1,17.1,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Astrocyte,3E,10,26.1,26.1,True,23.3,23.3,True,28,28.0,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Astrocyte,3E,10,12.5,12.5,True,7.97,7.97,True,14.2,14.2,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Microglia,3E,10,6.36,6.36,True,4.63,4.63,True,11.5,11.5,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Microglia,3E,10,11.4,11.4,True,8.91,8.91,True,12.5,12.5,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Microglia,3E,10,5.02,5.02,True,-2.06,-2.06,True,7.33,7.33,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Oligodendrocyte,3E,10,12,12.0,True,11.3,11.3,True,14,14.0,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Oligodendrocyte,3E,10,15.1,15.1,True,14.5,14.5,True,16.2,16.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Oligodendrocyte,3E,10,3.1,3.1,True,1.05,1.05,True,4.35,4.35,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,OPC,3E,10,11.8,11.8,True,10.4,10.4,True,17.5,17.5,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,OPC,3E,10,23.7,23.7,True,23.2,23.2,True,24.2,24.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,OPC,3E,10,11.9,11.9,True,6.58,6.58,True,12.9,12.9,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Endothelial,3E,10,16.8,16.8,True,16,16.0,True,19.4,19.4,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Endothelial,3E,10,23.7,23.7,True,22.9,22.9,True,25.2,25.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Endothelial,3E,10,6.85,6.85,True,4.14,4.14,True,8.54,8.54,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Pericyte,3E,10,13.1,13.1,True,11,11.0,True,16.9,16.9,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Pericyte,3E,10,15,15.0,True,13,13.0,True,17.2,17.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Pericyte,3E,10,1.86,1.86,True,-0.947,-0.947,True,3.21,3.21,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,VSMC,3E,10,3.94,3.94,True,2.4,2.4,True,4.75,4.75,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,VSMC,3E,10,8.92,8.92,True,7.32,7.32,True,9.63,9.63,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,VSMC,3E,10,4.97,4.97,True,2.74,2.74,True,7.06,7.06,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Ependymal,3E,10,12,12.0,True,11.8,11.8,True,12.3,12.3,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Ependymal,3E,10,27.8,27.8,True,24.6,24.6,True,28.5,28.5,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Ependymal,3E,10,15.8,15.8,True,12.7,12.7,True,16.3,16.3,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Neuroblast,3E,10,20.3,20.3,True,16.1,16.1,True,47.4,47.4,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Neuroblast,3E,10,25.6,25.6,True,21.6,21.6,True,28.5,28.5,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Neuroblast,3E,10,5.29,5.29,True,-20.3,-20.3,True,6.8,6.8,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,NSC,3E,10,8.53,8.53,True,-5.56,-5.56,True,9.49,9.49,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,NSC,3E,10,14.3,14.3,True,11.4,11.4,True,18,18.0,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,NSC,3E,10,5.8,5.8,True,3.21,3.21,True,22.3,22.3,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,Macrophage,3E,10,13.4,13.4,True,11.1,11.1,True,16.3,16.3,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,Macrophage,3E,10,17.9,17.9,True,11.3,11.3,True,20.2,20.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,Macrophage,3E,10,4.46,4.46,True,-3.2,-3.2,True,7.32,7.32,True
+1,2d,External MERFISH dataset (140 genes),Old vs Middle-Aged,T cell,3E,10,7.49,7.49,True,1.62,1.62,True,13.9,13.9,True
+1,2d,External MERFISH dataset (140 genes),Old vs Young,T cell,3E,10,16.3,16.3,True,12.2,12.2,True,26.2,26.2,True
+1,2d,External MERFISH dataset (140 genes),Middle-Aged vs Young,T cell,3E,10,8.85,8.85,True,2.2,2.2,True,20.7,20.7,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Neuron-Excitatory,3E,36,10.9,10.9,True,6.6,6.6,True,15.4,15.4,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Neuron-MSN,3E,36,15.3,15.3,True,9.26,9.26,True,21.3,21.3,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Astrocyte,3E,36,11.1,11.1,True,7.2,7.2,True,16.3,16.3,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Microglia,3E,36,16.5,16.5,True,11.4,11.4,True,23.8,23.8,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Oligodendrocyte,3E,36,12,12.0,True,7.96,7.96,True,17.8,17.8,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,OPC,3E,36,11.7,11.7,True,8.03,8.03,True,16.2,16.2,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Endothelial,3E,36,13.9,13.9,True,9.3,9.3,True,19.7,19.7,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Pericyte,3E,36,12.4,12.4,True,7.98,7.98,True,19,19.0,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,VSMC,3E,36,11.3,11.3,True,6.88,6.88,True,16.6,16.6,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Ependymal,3E,36,12.2,12.2,True,4.86,4.86,True,17.6,17.6,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Neuroblast,3E,36,14.4,14.4,True,2.9,2.9,True,15.5,15.5,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,NSC,3E,36,13.4,13.4,True,4.31,4.31,True,14.5,14.5,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,Macrophage,3E,36,9.96,9.96,True,4.8,4.8,True,13.6,13.6,True
+1,2e,Sagittal Section Aging MERFISH dataset,Old vs Young,T cell,3E,36,7.09,7.09,True,1.05,1.05,True,11.7,11.7,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,Endothelial,4A,11,-4.91,-4.91,True,-7.67,-7.67,True,-2.17,-2.17,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,Endothelial,4A,11,1.95,1.95,True,0.0309,0.0309,True,3.95,3.95,True
+1,3d,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,Endothelial,4A,11,6.87,6.87,True,4.79,4.79,True,9.02,9.02,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,Pericyte,4A,11,-3.4,-3.4,True,-6.52,-6.52,True,1.57,1.57,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,Pericyte,4A,11,3.4,3.4,True,1.32,1.32,True,5.45,5.45,True
+1,3d,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,Pericyte,4A,11,6.8,6.8,True,1.62,1.62,True,9.22,9.22,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,VSMC,4A,11,-4.65,-4.65,True,-9.98,-9.98,True,-0.177,-0.177,True
+1,3d,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,VSMC,4A,11,1.51,1.51,True,-1.11,-1.11,True,4.26,4.26,True
+1,3d,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,VSMC,4A,11,6.16,6.16,True,1.6,1.6,True,11.3,11.3,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,Ependymal,4A,23,-0.49,-0.49,True,-2.9,-2.9,True,1.87,1.87,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,Ependymal,4A,23,11.8,11.8,True,8.61,8.61,True,13.9,13.9,True
+1,3e,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,Ependymal,4A,23,12.3,12.3,True,9.17,9.17,True,14.1,14.1,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,Neuroblast,4A,23,-2.81,-2.81,True,-7.54,-7.54,True,6.88,6.88,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,Neuroblast,4A,23,11.4,11.4,True,6.21,6.21,True,18.6,18.6,True
+1,3e,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,Neuroblast,4A,23,14.2,14.2,True,6.18,6.18,True,18.5,18.5,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,NSC,4A,23,-2.72,-2.72,True,-7.25,-7.25,True,3.26,3.26,True
+1,3e,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,NSC,4A,23,7.87,7.87,True,3.4,3.4,True,12.1,12.1,True
+1,3e,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,NSC,4A,23,10.6,10.6,True,4.03,4.03,True,14.5,14.5,True
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-Excitatory,,,-0.211,,,-0.822,,,0.442,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-Excitatory,,,0.198,,,-0.367,,,0.781,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-Excitatory,,,-0.409,,,-0.845,,,0.0867,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-MSN,,,0.845,,,0.35,,,1.27,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-MSN,,,1.14,,,0.773,,,1.52,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-MSN,,,-0.293,,,-0.789,,,0.112,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Astrocyte,,,8.97,,,5.44,,,12.2,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Astrocyte,,,4.52,,,0.89,,,7.74,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Astrocyte,,,4.45,,,2.69,,,6.52,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Microglia,,,2.01,,,1.35,,,2.86,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Microglia,,,0.132,,,-0.673,,,0.875,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Microglia,,,1.87,,,1.07,,,2.89,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Oligodendrocyte,,,5.29,,,3.58,,,6.99,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Oligodendrocyte,,,3.22,,,1.69,,,4.74,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Oligodendrocyte,,,2.07,,,1.51,,,2.7,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,OPC,,,2.19,,,1.84,,,2.63,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,OPC,,,0.388,,,-0.194,,,1.42,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,OPC,,,1.8,,,0.843,,,2.29,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Endothelial,,,3.8,,,2.51,,,4.94,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Endothelial,,,2.39,,,0.959,,,3.6,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Endothelial,,,1.41,,,1.19,,,1.81,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Pericyte,,,4.21,,,2.67,,,5.53,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Pericyte,,,2.11,,,0.752,,,3.19,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Pericyte,,,2.1,,,0.719,,,3.39,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Macrophage,,,2.01,,,1.01,,,3.09,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,Macrophage,,,-0.351,,,-1.35,,,1.16,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Macrophage,,,2.36,,,1.25,,,3.13,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Juvenile,T cell,,,2.85,,,2.07,,,3.92,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Old vs Young,T cell,,,2.05,,,1.07,,,3.87,,
+1,ED 6a,"MERFISH (Allen et al., 2023)",Young vs Juvenile,T cell,,,0.807,,,-0.869,,,1.94,,
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Neuron-Excitatory,3E,20,1.22,1.22,True,1.06,1.06,True,1.57,1.57,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Neuron-MSN,3E,20,1.34,1.34,True,0.854,0.854,True,1.81,1.81,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Astrocyte,3E,20,2.61,2.61,True,2.06,2.06,True,3.05,3.05,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Microglia,3E,20,5.5,5.5,True,4.96,4.96,True,6,6.0,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Oligodendrocyte,3E,20,8.85,8.85,True,7.02,7.02,True,10.6,10.6,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,OPC,3E,20,4.71,4.71,True,3.56,3.56,True,5.77,5.77,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Endothelial,3E,20,7.43,7.43,True,4.4,4.4,True,10.7,10.7,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Pericyte,3E,20,5.63,5.63,True,3.46,3.46,True,8.87,8.87,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Macrophage,3E,20,8.25,8.25,True,7.44,7.44,True,9.21,9.21,True
+1,ED 6b,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,T cell,3E,20,0.143,0.143,True,-2.74,-2.74,True,3.46,3.46,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Astrocyte,3E,29,1.39,1.39,True,0.535,0.535,True,2.07,2.07,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Microglia,3E,29,2.04,2.04,True,1.07,1.07,True,2.73,2.73,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Oligodendrocyte,3E,29,3.84,3.84,True,2.73,2.73,True,4.64,4.64,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,OPC,3E,29,1.92,1.92,True,0.953,0.953,True,2.55,2.55,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Ependymal,3E,29,4.45,4.45,True,3.28,3.28,True,5.78,5.78,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Neuroblast,3E,29,1.2,1.2,True,-1.08,-1.08,True,3.97,3.97,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,NSC,3E,29,1.47,1.47,True,0.171,0.171,True,2.25,2.25,True
+1,ED 6e,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Macrophage,3E,29,0.859,0.859,True,0.0636,0.0636,True,1.49,1.49,True
+1,ED 8a,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Astrocyte,4A,38,3.68,3.68,True,0.478,0.478,True,7.44,7.44,True
+1,ED 8a,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Microglia,4A,38,2.47,2.47,True,1.77,1.77,True,3.04,3.04,True
+1,ED 8a,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Oligodendrocyte,4A,38,3.51,3.51,True,1.46,1.46,True,5.49,5.49,True
+1,ED 8a,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,OPC,4A,38,4.56,4.56,True,3.69,3.69,True,5.15,5.15,True
+1,ED 8c,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Microglia,4A,51,7.45,7.45,True,4.67,4.67,True,11.1,11.1,True
+1,ED 8c,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,OPC,4A,51,3.87,3.87,True,2.34,2.34,True,5.66,5.66,True
+1,ED 8c,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Endothelial,4A,51,6.93,6.93,True,2.91,2.91,True,11.4,11.4,True
+1,ED 8c,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,VSMC,4A,51,2.96,2.96,True,0.56,0.56,True,5.75,5.75,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-Excitatory,4C,11,-0.201,-0.201,True,-0.587,-0.587,True,0.218,0.218,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-Excitatory,4C,11,-0.403,-0.403,True,-1.41,-1.41,True,0.299,0.299,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-Excitatory,4C,11,0.202,0.202,True,-0.431,-0.431,True,1.13,1.13,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-MSN,4C,11,0.865,0.865,True,0.434,0.434,True,1.23,1.23,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-MSN,4C,11,1.14,1.14,True,0.829,0.829,True,1.46,1.46,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-MSN,4C,11,-0.277,-0.277,True,-0.699,-0.699,True,0.101,0.101,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Astrocyte,4C,11,8.63,8.63,True,5.62,5.62,True,11.9,11.9,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Astrocyte,4C,11,4.55,4.55,True,1.05,1.05,True,7.74,7.74,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Astrocyte,4C,11,4.09,4.09,True,2.1,2.1,True,6.67,6.67,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Microglia,4C,11,1.13,1.13,True,0.508,0.508,True,1.98,1.98,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Microglia,4C,11,-0.159,-0.159,True,-0.746,-0.746,True,0.378,0.378,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Microglia,4C,11,1.29,1.29,True,0.55,0.55,True,2.23,2.23,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Oligodendrocyte,4C,11,7.03,7.03,True,5.91,5.91,True,8.27,8.27,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Oligodendrocyte,4C,11,4.42,4.42,True,3.34,3.34,True,5.67,5.67,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Oligodendrocyte,4C,11,2.62,2.62,True,1.88,1.88,True,3.28,3.28,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,OPC,4C,11,2.07,2.07,True,1.62,1.62,True,2.54,2.54,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,OPC,4C,11,0.846,0.846,True,0.0454,0.0454,True,1.85,1.85,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,OPC,4C,11,1.23,1.23,True,0.275,0.275,True,2.05,2.05,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Endothelial,4C,11,2.51,2.51,True,1.66,1.66,True,3.3,3.3,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Endothelial,4C,11,1.76,1.76,True,0.719,0.719,True,2.61,2.61,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Endothelial,4C,11,0.75,0.75,True,0.438,0.438,True,1.11,1.11,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Pericyte,4C,11,3.94,3.94,True,2.42,2.42,True,5.15,5.15,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Pericyte,4C,11,2.44,2.44,True,1.1,1.1,True,3.61,3.61,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Pericyte,4C,11,1.5,1.5,True,0.178,0.178,True,2.75,2.75,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Macrophage,4C,11,1.08,1.08,True,0.317,0.317,True,1.92,1.92,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Macrophage,4C,11,-0.549,-0.549,True,-1.21,-1.21,True,0.449,0.449,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Macrophage,4C,11,1.63,1.63,True,0.698,0.698,True,2.51,2.51,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,T cell,4C,11,2.76,2.76,True,1.29,1.29,True,3.81,3.81,True
+2,NA,"MERFISH (Allen et al., 2023)",Old vs Young,T cell,4C,11,1.92,1.92,True,1.24,1.24,True,3.9,3.9,True
+2,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,T cell,4C,11,0.837,0.837,True,-1.64,-1.64,True,1.66,1.66,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Neuron-Excitatory,4C,48,1.22,1.22,True,1.06,1.06,True,1.57,1.57,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Neuron-MSN,4C,48,1.34,1.34,True,0.854,0.854,True,1.81,1.81,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Astrocyte,4C,48,2.61,2.61,True,2.06,2.06,True,3.05,3.05,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Microglia,4C,48,5.5,5.5,True,4.96,4.96,True,6,6.0,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Oligodendrocyte,4C,48,8.85,8.85,True,7.02,7.02,True,10.6,10.6,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,OPC,4C,48,4.71,4.71,True,3.56,3.56,True,5.77,5.77,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Endothelial,4C,48,7.43,7.43,True,4.4,4.4,True,10.7,10.7,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Pericyte,4C,48,5.63,5.63,True,3.46,3.46,True,8.87,8.87,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,Macrophage,4C,48,8.25,8.25,True,7.44,7.44,True,9.21,9.21,True
+2,NA,"Single-nuclei RNAseq (Allen et al., 2023)",Old vs Juvenile,T cell,4C,48,0.143,0.143,True,-2.74,-2.74,True,3.46,3.46,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Astrocyte,4C,57,1.39,1.39,True,0.58,0.58,True,2.16,2.16,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Microglia,4C,57,2.04,2.04,True,1.18,1.18,True,2.75,2.75,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Oligodendrocyte,4C,57,3.84,3.84,True,2.74,2.74,True,4.6,4.6,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,OPC,4C,57,1.92,1.92,True,0.886,0.886,True,2.55,2.55,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Ependymal,4C,57,4.45,4.45,True,3.31,3.31,True,5.95,5.95,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Neuroblast,4C,57,1.2,1.2,True,-1.13,-1.13,True,4.05,4.05,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,NSC,4C,57,1.47,1.47,True,0.281,0.281,True,2.24,2.24,True
+2,NA,"Single-cell RNAseq (Ximerakis et al., 2019)",Old vs Young,Macrophage,4C,57,0.859,0.859,True,0.109,0.109,True,1.53,1.53,True
+2,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Astrocyte,4C,13,3.74,3.74,True,0.964,0.964,True,6.88,6.88,True
+2,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Microglia,4C,13,1.66,1.66,True,1.06,1.06,True,2.42,2.42,True
+2,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Oligodendrocyte,4C,13,3.39,3.39,True,1.75,1.75,True,4.91,4.91,True
+2,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,OPC,4C,13,4.31,4.31,True,3.54,3.54,True,4.96,4.96,True
+2,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Microglia,4C,21,3.82,3.82,True,0.69,0.69,True,7.87,7.87,True
+2,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,OPC,4C,21,1.92,1.92,True,-1.6,-1.6,True,5.89,5.89,True
+2,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Endothelial,4C,21,4.76,4.76,True,2.93,2.93,True,6.64,6.64,True
+2,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,VSMC,4C,21,1.82,1.82,True,0.205,0.205,True,3.55,3.55,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,Endothelial,7B,15,-5.56,-5.56,True,-9.02,-9.02,True,-1.8,-1.8,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,Endothelial,7B,15,-0.218,-0.218,True,-2.15,-2.15,True,2.2,2.2,True
+3,NA,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,Endothelial,7B,15,5.35,5.35,True,1.92,1.92,True,8.36,8.36,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,Pericyte,7B,15,-3.69,-3.69,True,-7.04,-7.04,True,1.46,1.46,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,Pericyte,7B,15,1.87,1.87,True,-0.434,-0.434,True,4.77,4.77,True
+3,NA,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,Pericyte,7B,15,5.56,5.56,True,0.198,0.198,True,8.83,8.83,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Old Sedentary,VSMC,7B,15,-4.47,-4.47,True,-10.8,-10.8,True,0.405,0.405,True
+3,NA,Exercise MERFISH dataset,Old Exercise vs Young Sedentary,VSMC,7B,15,1.27,1.27,True,-1.64,-1.64,True,4.39,4.39,True
+3,NA,Exercise MERFISH dataset,Old Sedentary vs Young Sedentary,VSMC,7B,15,5.74,5.74,True,1.53,1.53,True,11.6,11.6,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,Ependymal,7B,24,-0.915,-0.915,True,-2.33,-2.33,True,0.988,0.988,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,Ependymal,7B,24,11,11.0,True,8.73,8.73,True,12.9,12.9,True
+3,NA,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,Ependymal,7B,24,11.9,11.9,True,9.4,9.4,True,13.7,13.7,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,Neuroblast,7B,24,-1.56,-1.56,True,-5.15,-5.15,True,3.9,3.9,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,Neuroblast,7B,24,8.43,8.43,True,4.42,4.42,True,11.9,11.9,True
+3,NA,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,Neuroblast,7B,24,9.99,9.99,True,3.25,3.25,True,14.4,14.4,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Old Control,NSC,7B,24,-1.83,-1.83,True,-6.94,-6.94,True,5.13,5.13,True
+3,NA,Partial Reprogramming MERFISH dataset,Old OSKM vs Young Control,NSC,7B,24,7.84,7.84,True,2.39,2.39,True,12.5,12.5,True
+3,NA,Partial Reprogramming MERFISH dataset,Old Control vs Young Control,NSC,7B,24,9.67,9.67,True,2.73,2.73,True,14.8,14.8,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-Excitatory,7B,32,0.459,0.459,True,0.291,0.291,True,0.651,0.651,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-Excitatory,7B,32,0.661,0.661,True,0.371,0.371,True,0.983,0.983,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-Excitatory,7B,32,-0.202,-0.202,True,-0.52,-0.52,True,0.14,0.14,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Neuron-MSN,7B,32,-0.137,-0.137,True,-0.513,-0.513,True,0.234,0.234,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Neuron-MSN,7B,32,0.408,0.408,True,0.0342,0.0342,True,0.798,0.798,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Neuron-MSN,7B,32,-0.545,-0.545,True,-0.936,-0.936,True,-0.214,-0.214,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Astrocyte,7B,32,2.15,2.15,True,1.37,1.37,True,2.75,2.75,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Astrocyte,7B,32,-0.537,-0.537,True,-0.955,-0.955,True,-0.117,-0.117,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Astrocyte,7B,32,2.69,2.69,True,1.96,1.96,True,3.33,3.33,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Microglia,7B,32,2.04,2.04,True,1.54,1.54,True,2.55,2.55,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Microglia,7B,32,1.25,1.25,True,0.66,0.66,True,1.75,1.75,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Microglia,7B,32,0.794,0.794,True,0.29,0.29,True,1.33,1.33,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Oligodendrocyte,7B,32,1.67,1.67,True,0.467,0.467,True,3.17,3.17,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Oligodendrocyte,7B,32,-0.257,-0.257,True,-1.22,-1.22,True,1.06,1.06,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Oligodendrocyte,7B,32,1.93,1.93,True,0.982,0.982,True,2.84,2.84,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,OPC,7B,32,1.67,1.67,True,1.21,1.21,True,2.2,2.2,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,OPC,7B,32,0.707,0.707,True,0.275,0.275,True,1.18,1.18,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,OPC,7B,32,0.96,0.96,True,0.672,0.672,True,1.25,1.25,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Endothelial,7B,32,4.75,4.75,True,2.36,2.36,True,6.68,6.68,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Endothelial,7B,32,2.78,2.78,True,0.162,0.162,True,4.8,4.8,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Endothelial,7B,32,1.97,1.97,True,1.35,1.35,True,2.83,2.83,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Pericyte,7B,32,3.7,3.7,True,2.32,2.32,True,5.02,5.02,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Pericyte,7B,32,1.9,1.9,True,0.697,0.697,True,3.11,3.11,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Pericyte,7B,32,1.8,1.8,True,0.78,0.78,True,2.71,2.71,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,Macrophage,7B,32,1.44,1.44,True,0.366,0.366,True,2.49,2.49,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,Macrophage,7B,32,0.43,0.43,True,-0.818,-0.818,True,1.64,1.64,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,Macrophage,7B,32,1.01,1.01,True,0.293,0.293,True,1.77,1.77,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Juvenile,T cell,7B,32,1.6,1.6,True,-0.00354,-0.00354,True,3.01,3.01,True
+3,NA,"MERFISH (Allen et al., 2023)",Old vs Young,T cell,7B,32,1.52,1.52,True,-0.747,-0.747,True,3.79,3.79,True
+3,NA,"MERFISH (Allen et al., 2023)",Young vs Juvenile,T cell,7B,32,0.0868,0.0868,True,-1.92,-1.92,True,2.05,2.05,True
+3,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Astrocyte,7B,34,1.57,1.57,True,1.01,1.01,True,2.08,2.08,True
+3,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Microglia,7B,34,3.28,3.28,True,2.25,2.25,True,3.95,3.95,True
+3,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,Oligodendrocyte,7B,34,4.84,4.84,True,3.39,3.39,True,5.78,5.78,True
+3,NA,"LPS MERFISH (Allen et al., 2023)",LPS vs Control,OPC,7B,34,0.429,0.429,True,-0.285,-0.285,True,1.44,1.44,True
+3,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Microglia,7B,42,4.56,4.56,True,2.42,2.42,True,6.54,6.54,True
+3,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,OPC,7B,42,3.52,3.52,True,0.342,0.342,True,6.31,6.31,True
+3,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,Endothelial,7B,42,2.04,2.04,True,0.3,0.3,True,4.01,4.01,True
+3,NA,"Alzheimers' Disease STARmap (Zeng et al., 2023)",Alzheimer's Disease vs Control,VSMC,7B,42,1.05,1.05,True,-1.06,-1.06,True,4.28,4.28,True

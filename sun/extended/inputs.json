@@ -1,0 +1,44 @@
+{
+  "aging_coronal.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/aging_coronal.h5ad?download=1",
+    "bytes": 4227749424,
+    "sha256": "fd8952a6e5cbbc4a1d3f421a06e2ba765f2129ef8afdb8902223ab014b9bfad1"
+  },
+  "aging_sagittal.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/aging_sagittal.h5ad?download=1",
+    "bytes": 2505816999,
+    "sha256": "1e3dcf0502932524c1203bf68f72de544a1727414b01bca33718f683a6c8659f"
+  },
+  "reprogramming.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/reprogramming.h5ad?download=1",
+    "bytes": 3177749082,
+    "sha256": "8ea1861dee95295f93bc61a114a976ca36978e803537ccd8db9bdf9bc5fca7eb"
+  },
+  "exercise.h5ad": {
+    "url": "https://zenodo.org/records/13883177/files/exercise.h5ad?download=1",
+    "bytes": 2627689459,
+    "sha256": "6833b9d27c2352249d6ac967971555a9145a96680bf79960665ad29e9f4c0050"
+  },
+  "supp.zip": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08334-8/MediaObjects/41586_2024_8334_MOESM4_ESM.zip",
+    "bytes": 980857,
+    "sha256": "734397fa60093a928c7728c1bfc7cf009b0e8627fc3cdffbc00f458c088a62da"
+  },
+  "svz.zip": {
+    "url": "https://zenodo.org/records/8259942/files/svz_merfish_data.zip?download=1",
+    "bytes": 50429410,
+    "sha256": "17d4bcdf23e0315c5a41b2275fbeb1bd77273c02aa709145ec20be91d930b90a"
+  },
+  "org.Mm.eg.db_3.18.0.tar.gz": {
+    "url": "https://bioconductor.org/packages/3.18/data/annotation/src/contrib/org.Mm.eg.db_3.18.0.tar.gz",
+    "bytes": 80888723,
+    "sha256": "41ab6c87f6a8c2a13718f7b1d1bdfde37dcaf61bc34915cc3a8e2348a96b6544",
+    "sqlite_sha256": "c52ab0837038b08203f8f40f0b64def3a007b764ddaf2443e653806d6fc80486"
+  },
+  "GO.db_3.18.0.tar.gz": {
+    "url": "https://bioconductor.org/packages/3.18/data/annotation/src/contrib/GO.db_3.18.0.tar.gz",
+    "bytes": 29013599,
+    "sha256": "f580341e7fd19efa3e5789b993dd8ef0cf813a45c49a647a173c6f49c451d87e",
+    "sqlite_sha256": "541a3f56718e2e2d967b9da43b7a9e2c4bda2f036dc9ab402ec9df6bef0735ba"
+  }
+}

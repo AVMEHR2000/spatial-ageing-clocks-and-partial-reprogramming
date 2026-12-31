@@ -1,0 +1,7 @@
+dataset,mouse,age,slide,cohort,cells,table3_final,table4_cells,age_match,slide_match,cohort_match,genes_in_table1,types_in_table5,types_observed
+aging_sagittal,68,8.6,B15,aging_sagittal,154380,154380,154380,True,True,True,300,17,18
+aging_sagittal,2,3.8,A4,aging_sagittal,129656,129656,129656,True,True,True,300,17,18
+aging_sagittal,81,19.8,B16,aging_sagittal,153609,153609,153609,True,True,True,300,17,18
+aging_sagittal,34,23.5,B19,aging_sagittal,154781,154781,154781,True,True,True,300,17,18
+aging_sagittal,39,26.7,A5,aging_sagittal,137481,137481,137481,True,True,True,300,17,18
+aging_sagittal,62,6.6,B1,aging_sagittal,130810,130810,130810,True,True,True,300,17,18

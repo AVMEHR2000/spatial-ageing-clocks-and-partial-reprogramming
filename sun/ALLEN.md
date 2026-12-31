@@ -91,4 +91,4 @@ The first two commands verify the [input checksums](allen_inputs.json). The opti
 python sun/allen_archive.py ../sun-data --output ../allen-results
 ```
 
-This work covers the specified Table S12 contrasts. The regional LPS maps, the proximity analyses in notebook 5E and claims about other external datasets require separate checks.
+This work covers the specified Table S12 contrasts. The [proximity analysis](ALLEN_PROXIMITY.md) follows notebook 5E for the two Allen entries in Table S15. The [regional LPS contrasts](extended/results/allen_regions.csv), [expression tests](extended/results/allen_expression.csv) and [other validation cohorts](VERIFICATION.md) are reported separately.

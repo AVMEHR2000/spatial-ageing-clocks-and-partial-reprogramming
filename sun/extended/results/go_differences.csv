@@ -1,0 +1,36 @@
+table,sheet,term_id,reason,reported_p,recalculated_p,reported_genes,recalculated_genes
+8,Astrocyte_increasing,GO:0001794,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0001796,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0001798,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0002445,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0002474,extra,,6.913654918978837e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0002478,extra,,6.913654918978837e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0002892,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0002894,extra,,6.913654918978837e-05,,C3 Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0019884,extra,,6.913654918978837e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Astrocyte_increasing,GO:0048002,extra,,6.913654918978837e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Ependymal_increasing,GO:0002444,extra,,2.81302161229602e-06,,C3 Cx3cr1 Cxcl1 Fcgr3 H2-D1 H2-K1 Itgam
+8,Ependymal_increasing,GO:0002886,extra,,6.734208677341723e-07,,C3 Cx3cr1 Cxcl1 Fcgr3 H2-D1 H2-K1 Itgam
+8,Ependymal_increasing,GO:0002888,extra,,6.824773008349484e-06,,C3 Cxcl1 Fcgr3 H2-D1 H2-K1 Itgam
+8,Ependymal_increasing,GO:0006952,extra,,7.718393862763412e-05,,B2m Bst2 C3 Ccl5 Cx3cr1 Cxcl1 Cxcr6 Fcgr3 H2-D1 H2-K1 Ifit1 Ifitm3 Il10ra Il2ra Itgam Pik3r1 Stat1 Stat3
+8,Ependymal_increasing,GO:0006955,extra,,3.4273907612999605e-06,,B2m Bst2 C3 Ccl5 Cd274 Cd3e Cd79a Cx3cr1 Cxcl1 Cxcr6 Fcgr3 H2-D1 H2-K1 Ifit1 Ifitm3 Il2ra Itgam Pik3r1 Stat1 Stat3
+8,NSC_increasing,GO:0009617,extra,,2.3062668958387488e-05,,B2m C3 Cd274 Cx3cr1 H2-D1 H2-K1 Ifit1 Nfkb1 Stat1
+8,NSC_increasing,GO:0045087,extra,,4.772485900973381e-05,,B2m Bst2 C3 Cx3cr1 H2-D1 H2-K1 Ifit1 Nfkb1 Stat1
+8,Neuron.MSN_increasing,GO:0002474,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Neuron.MSN_increasing,GO:0002478,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Neuron.MSN_increasing,GO:0019884,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,Neuron.MSN_increasing,GO:0048002,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,OPC_increasing,GO:0002474,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,OPC_increasing,GO:0002478,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,OPC_increasing,GO:0019884,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+8,OPC_increasing,GO:0048002,extra,,2.749289675383397e-05,,B2m Fcgr3 H2-D1 H2-K1
+9,Midlife Trough,GO:0034767,extra,,5.392180962647064e-05,,Cd19 Cxcr3 Gal Ifng Ms4a1 Reln
+11,Oligodendrocyte_decreasing,GO:0021885,extra,,9.819610444882171e-05,,Cdk5r1 Dcx Drd1 Drd2 Egfr Nr2e1
+11,Oligodendrocyte_decreasing,GO:0022029,extra,,9.819610444882171e-05,,Cdk5r1 Dcx Drd1 Drd2 Egfr Nr2e1
+11,Pericyte_increasing,GO:0010977,extra,,7.56792609549123e-05,,Apoe B2m Gfap H2-D1 H2-K1 Ntm Ptprz1
+11,Pericyte_increasing,GO:0015711,extra,,1.3221111879495756e-05,,Adora2a Akt1 Apoe Gfap Gja1 Irs2 Itgb1 Kcnj8 Slc17a7 Slc1a2 Slc2a1 Slc2a4 Slc32a1
+11,Pericyte_increasing,GO:0015849,extra,,2.8479137996361265e-05,,Adora2a Akt1 Apoe Gfap Gja1 Irs2 Itgb1 Kcnj8 Slc17a7 Slc1a2 Slc2a1 Slc32a1
+11,Pericyte_increasing,GO:0031345,extra,,8.828655272881263e-06,,Akt1 Apoe B2m Gfap H2-D1 H2-K1 Itgb1 Ntm Ptprz1
+11,Pericyte_increasing,GO:0046942,extra,,2.8479137996361265e-05,,Adora2a Akt1 Apoe Gfap Gja1 Irs2 Itgb1 Kcnj8 Slc17a7 Slc1a2 Slc2a1 Slc32a1
+11,VSMC_increasing,GO:0150146,extra,,9.819610444882171e-05,,C1qa C1qb C3 Cx3cr1 Itgb1 Pik3r1
+11,VSMC_decreasing,GO:0048812,extra,,5.5434059521159016e-05,,Alcam Cdh2 Cfl1 Csf1r Efnb2 Egfr Gja1 Itga1 Itga4 Nr2e1 Nr4a2 Reln Thbs4

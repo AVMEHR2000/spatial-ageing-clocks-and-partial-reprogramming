@@ -1,0 +1,27 @@
+{
+  "3E_clocks_external_validation.ipynb": {
+    "url": "https://raw.githubusercontent.com/sunericd/spatial_aging_clocks/6fc8c3fb245d52b0c5b7abcc06e9d781d950169c/3E_clocks_external_validation.ipynb",
+    "bytes": 1380674,
+    "sha256": "cac87d9a18c3c82a99af410126cd004207ba5716dafbfef11374cf7055547232"
+  },
+  "4A_application_to_interventions.ipynb": {
+    "url": "https://raw.githubusercontent.com/sunericd/spatial_aging_clocks/6fc8c3fb245d52b0c5b7abcc06e9d781d950169c/4A_application_to_interventions.ipynb",
+    "bytes": 4805555,
+    "sha256": "8afc54e6527fd5c26674763c395bdbd425c4ea328ae23349c2a1d9ae84c3369b"
+  },
+  "4C_mean_imputation_alternative.ipynb": {
+    "url": "https://raw.githubusercontent.com/sunericd/spatial_aging_clocks/6fc8c3fb245d52b0c5b7abcc06e9d781d950169c/4C_mean_imputation_alternative.ipynb",
+    "bytes": 2766729,
+    "sha256": "52fba8ed3042c7124b14a06bfdd21444aca8ae137bbfeb09a11598bfbfee3953"
+  },
+  "5E_external_dataset_proximity_effects.ipynb": {
+    "url": "https://raw.githubusercontent.com/sunericd/spatial_aging_clocks/6fc8c3fb245d52b0c5b7abcc06e9d781d950169c/5E_external_dataset_proximity_effects.ipynb",
+    "bytes": 215564,
+    "sha256": "dbdf74abc44c76aa474822b3e25b1bb408f81ac398d5c212545a3236c8a984b6"
+  },
+  "7B_segmentation_spillover_checks.ipynb": {
+    "url": "https://raw.githubusercontent.com/sunericd/spatial_aging_clocks/6fc8c3fb245d52b0c5b7abcc06e9d781d950169c/7B_segmentation_spillover_checks.ipynb",
+    "bytes": 1410797,
+    "sha256": "67ce7a205d815964482b3693495c6fca346f4cdb6c5def001b422495aa992362"
+  }
+}

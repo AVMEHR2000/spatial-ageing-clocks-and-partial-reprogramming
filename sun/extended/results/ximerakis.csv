@@ -1,0 +1,17 @@
+sheet,cell_type,cluster,young_samples,old_samples,genes,months,paper,match_3sf
+main,Astrocyte,ASC,8,8,264,1.3870377521227581,1.39,True
+main,Microglia,MG,8,8,264,2.038706896608897,2.04,True
+main,Oligodendrocyte,OLG,8,8,264,3.838733442619847,3.84,True
+main,OPC,OPC,8,8,264,1.9156812998573005,1.92,True
+main,Ependymal,EPC|HypEPC,8,8,264,4.450541869680328,4.45,True
+main,Neuroblast,NRP,8,6,264,1.2036793622937791,1.2,True
+main,NSC,NSC,8,8,264,1.4730600088891381,1.47,True
+main,Macrophage,MAC,8,8,264,0.8589502837831449,0.859,True
+mean,Astrocyte,ASC,8,8,264,1.3870377521227581,1.39,True
+mean,Microglia,MG,8,8,264,2.038706896608897,2.04,True
+mean,Oligodendrocyte,OLG,8,8,264,3.838733442619847,3.84,True
+mean,OPC,OPC,8,8,264,1.9156812998573005,1.92,True
+mean,Ependymal,EPC|HypEPC,8,8,264,4.450541869680328,4.45,True
+mean,Neuroblast,NRP,8,6,264,1.2036793622937791,1.2,True
+mean,NSC,NSC,8,8,264,1.4730600088891381,1.47,True
+mean,Macrophage,MAC,8,8,264,0.8589502837831449,0.859,True

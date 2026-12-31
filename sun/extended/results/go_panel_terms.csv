@@ -1,0 +1,195 @@
+figure,row,term
+go_s1a,1,nuclear body organization
+go_s1a,2,"regulation of CD8-positive, alpha-beta T cell activation"
+go_s1a,3,nucleus organization
+go_s1a,4,antigen processing and presentation of peptide antigen via MHC class I
+go_s1a,5,antigen processing and presentation of exogenous peptide antigen
+go_s1a,6,antibacterial humoral response
+go_s1a,7,antibody-dependent cellular cytotoxicity
+go_s1a,8,antigen processing and presentation of peptide antigen via MHC class Ib
+go_s1a,9,antigen processing and presentation via MHC class Ib
+go_s1a,10,hypersensitivity
+go_s1a,11,regulation of acute inflammatory response to antigenic stimulus
+go_s1a,12,positive regulation of acute inflammatory response to antigenic stimulus
+go_s1a,13,response to bacterium
+go_s1a,14,T cell mediated cytotoxicity
+go_s1a,15,negative regulation of viral process
+go_s1a,16,antigen processing and presentation of exogenous antigen
+go_s1a,17,response to interferon-beta
+go_s1a,18,antigen processing and presentation
+go_s1a,19,glycerophospholipid metabolic process
+go_s1a,20,tumor necrosis factor superfamily cytokine production
+go_s1a,21,negative regulation of cell-matrix adhesion
+go_s1a,22,regulation of cell cycle G1/S phase transition
+go_s1a,23,regulation of G1/S transition of mitotic cell cycle
+go_s1a,24,estrous cycle
+go_s1a,25,positive regulation of natural killer cell mediated immune response to tumor cell
+go_s1a,26,positive regulation of natural killer cell mediated cytotoxicity directed against tumor cell target
+go_s1a,27,positive regulation of myeloid dendritic cell activation
+go_s1a,28,type IIa hypersensitivity
+go_s1a,29,regulation of type IIa hypersensitivity
+go_s1a,30,positive regulation of type IIa hypersensitivity
+go_s1a,31,antigen processing and presentation of exogenous peptide antigen via MHC class Ib
+go_s1a,32,regulation of blood pressure
+go_s1a,33,DNA biosynthetic process
+go_s1a,34,negative regulation of blood pressure
+go_s1a,35,leukocyte chemotaxis
+go_s1a,36,acute inflammatory response
+go_s1a,37,cell chemotaxis
+go_s1a,38,inflammatory response to antigenic stimulus
+go_s1a,39,immune response
+go_s1a,40,defense response to virus
+go_s1a,41,negative regulation of cell activation
+go_s1a,42,regulation of inflammatory response to wounding
+go_s1a,43,regulation of response to wounding
+go_s1b,1,response to reactive oxygen species
+go_s1b,2,cellular response to reactive oxygen species
+go_s1b,3,cellular response to oxidative stress
+go_s1b,4,nucleobase-containing compound metabolic process
+go_s1b,5,heterocycle metabolic process
+go_s1b,6,cellular aromatic compound metabolic process
+go_s1b,7,regulation of tube size
+go_s1b,8,regulation of tube diameter
+go_s1b,9,blood vessel diameter maintenance
+go_s1b,10,regulation of vasoconstriction
+go_s1b,11,regulation of anatomical structure size
+go_s1b,12,microglial cell mediated cytotoxicity
+go_s1b,13,regulation of microglial cell mediated cytotoxicity
+go_s1b,14,regulation of oligodendrocyte differentiation
+go_s1b,15,actomyosin structure organization
+go_s1b,16,regulation of glial cell differentiation
+go_s1b,17,DNA-templated DNA replication
+go_s1b,18,postreplication repair
+go_s1b,19,DNA replication
+go_s1b,20,blood circulation
+go_s1b,21,circulatory system process
+go_s1b,22,vascular process in circulatory system
+go_s1b,23,hemoglobin metabolic process
+go_s1b,24,vascular endothelial cell proliferation
+go_s1b,25,regulation of vascular endothelial cell proliferation
+go_s1b,26,positive regulation of vascular endothelial cell proliferation
+go_s1b,27,cellular response to oxygen-containing compound
+go_s1b,28,response to oxygen-containing compound
+go_s1b,29,response to mechanical stimulus
+go_s1b,30,homotypic cell-cell adhesion
+go_s1b,31,regulation of homotypic cell-cell adhesion
+go_s1b,32,positive regulation of nephron tubule epithelial cell differentiation
+go_s1b,33,organelle organization
+go_s1b,34,visual behavior
+go_s1b,35,visual learning
+go_s1b,36,ammonium ion metabolic process
+go_s1b,37,adenylate cyclase-modulating G protein-coupled receptor signaling pathway
+go_s1b,38,digestive system development
+go_s1b,39,embryonic digestive tract development
+go_s1b,40,UV protection
+go_s1b,41,regulation of endocrine process
+go_s1b,42,endocrine process
+go_s1b,43,positive regulation of protein binding
+go_s1b,44,positive regulation of binding
+go_s1b,45,endothelial cell migration
+go_s1b,46,negative regulation of translation
+go_s1b,47,response to salt
+go_s1b,48,response to ATP
+go_ed4c,1,antibacterial humoral response
+go_ed4c,2,cell killing
+go_ed4c,3,T cell mediated cytotoxicity
+go_ed4c,4,negative regulation of intracellular signal transduction
+go_ed4c,5,vasculature development
+go_ed4c,6,negative regulation of apoptotic signaling pathway
+go_ed4c,7,positive regulation of cation transmembrane transport
+go_ed4c,8,positive regulation of monoatomic ion transport
+go_ed4c,9,monoatomic ion transmembrane transport
+go_ed4c,10,response to cAMP
+go_ed4c,11,negative regulation of cell-matrix adhesion
+go_ed4c,12,negative regulation of cell-substrate adhesion
+go_ed4c,13,respiratory burst
+go_ed4c,14,positive regulation of cytosolic calcium ion concentration
+go_ed4c,15,endoderm formation
+go_ed4c,16,transforming growth factor beta1 production
+go_ed4c,17,regulation of transforming growth factor beta1 production
+go_ed4c,18,positive regulation of transforming growth factor beta1 production
+go_ed4c,19,regulation of natural killer cell mediated immune response to tumor cell
+go_ed4c,20,regulation of natural killer cell mediated cytotoxicity directed against tumor cell target
+go_ed4c,21,cardiac muscle cell proliferation
+go_ed4c,22,cellular component morphogenesis
+go_ed4c,23,cell part morphogenesis
+go_ed4c,24,cell projection morphogenesis
+go_ed4c,25,response to reactive oxygen species
+go_ed4c,26,cellular response to reactive oxygen species
+go_ed4c,27,DNA repair
+go_ed5e,1,regulation of neuron apoptotic process
+go_ed5e,2,regulation of cell projection organization
+go_ed5e,3,regulation of plasma membrane bounded cell projection organization
+go_ed5e,4,lipid oxidation
+go_ed5e,5,organic anion transport
+go_ed5e,6,organic acid catabolic process
+go_ed5e,7,antigen processing and presentation of peptide antigen via MHC class Ib
+go_ed5e,8,D-aspartate import across plasma membrane
+go_ed5e,9,D-aspartate transport
+go_ed5e,10,antigen processing and presentation of peptide antigen via MHC class I
+go_ed5e,11,antigen processing and presentation of exogenous peptide antigen
+go_ed5e,12,antigen processing and presentation of exogenous antigen
+go_ed5e,13,phospholipid biosynthetic process
+go_ed5e,14,lipid modification
+go_ed5e,15,cellular lipid metabolic process
+go_ed5e,16,negative regulation of protein kinase activity
+go_ed5e,17,negative regulation of protein binding
+go_ed5e,18,cholesterol biosynthetic process
+go_ed5e,19,organic acid transport
+go_ed5e,20,carboxylic acid transport
+go_ed5e,21,regulation of neuron projection development
+go_ed5e,22,central nervous system development
+go_ed5e,23,negative regulation of cell-matrix adhesion
+go_ed5e,24,synapse pruning
+go_ed5e,25,negative regulation of cell-substrate adhesion
+go_ed5e,26,glycerolipid metabolic process
+go_ed5e,27,catabolic process
+go_ed5e,28,hypersensitivity
+go_ed5e,29,positive regulation of acute inflammatory response to antigenic stimulus
+go_ed5e,30,regulation of hypersensitivity
+go_ed5e,31,positive regulation of type II hypersensitivity
+go_ed5e,32,long-chain fatty acid import across plasma membrane
+go_ed5e,33,long-chain fatty acid import into cell
+go_ed5e,34,lipid import into cell
+go_ed5e,35,T cell apoptotic process
+go_ed5e,36,regulation of T cell apoptotic process
+go_ed5e,37,positive regulation of T cell apoptotic process
+go_ed5f,1,organelle organization
+go_ed5f,2,negative regulation of protein-containing complex assembly
+go_ed5f,3,protein localization to synapse
+go_ed5f,4,neuron projection morphogenesis
+go_ed5f,5,neuron development
+go_ed5f,6,neuron projection development
+go_ed5f,7,embryonic organ development
+go_ed5f,8,secretion by tissue
+go_ed5f,9,eyelid development in camera-type eye
+go_ed5f,10,regulation of cytoskeleton organization
+go_ed5f,11,cellular component organization
+go_ed5f,12,cellular component organization or biogenesis
+go_ed5f,13,pallium development
+go_ed5f,14,telencephalon development
+go_ed5f,15,limbic system development
+go_ed5f,16,cell junction assembly
+go_ed5f,17,monocyte differentiation
+go_ed5f,18,kidney epithelium development
+go_ed5f,19,generation of precursor metabolites and energy
+go_ed5f,20,regulation of cell junction assembly
+go_ed5f,21,response to reactive oxygen species
+go_ed5f,22,regulation of anatomical structure size
+go_ed5f,23,cellular component morphogenesis
+go_ed5f,24,cell part morphogenesis
+go_ed5f,25,cell projection morphogenesis
+go_ed5f,26,endoderm formation
+go_ed5f,27,endodermal cell differentiation
+go_ed5f,28,autonomic nervous system development
+go_ed5f,29,pancreas development
+go_ed5f,30,regulation of supramolecular fiber organization
+go_ed5f,31,regulation of Ras protein signal transduction
+go_ed5f,32,regulation of interleukin-1 beta production
+go_ed5f,33,interleukin-1 beta production
+go_ed5f,34,regulation of amine metabolic process
+go_ed5f,35,regulation of dopamine metabolic process
+go_ed5f,36,regulation of catecholamine metabolic process
+go_ed5f,37,positive regulation of phosphatase activity
+go_ed5f,38,skeletal muscle tissue regeneration
+go_ed5f,39,immunoglobulin production involved in immunoglobulin-mediated immune response

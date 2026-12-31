@@ -1,0 +1,78 @@
+table,sheet,background,selected,no_bp,tested,reported,recalculated,matched_terms,all_fields_match
+8,Astrocyte_increasing,215,21,S100a6,5882,144,154,144,144
+8,Astrocyte_decreasing,215,4,Fcrls,5882,184,184,184,184
+8,B.cell_increasing,215,9,,5882,120,120,120,120
+8,B.cell_decreasing,215,16,,5882,9,9,9,9
+8,Endothelial_increasing,215,18,S100a6,5882,96,96,96,96
+8,Endothelial_decreasing,215,7,Fcrls,5882,137,137,137,137
+8,Ependymal_increasing,215,24,,5882,252,257,252,252
+8,Ependymal_decreasing,215,26,,5882,48,48,48,48
+8,Macrophage_increasing,215,10,,5882,222,222,222,222
+8,Macrophage_decreasing,215,20,,5882,10,10,10,10
+8,Microglia_increasing,215,37,S100a6,5882,117,117,117,117
+8,Microglia_decreasing,215,20,Fcrls H2afx,5882,27,27,27,27
+8,NSC_increasing,215,13,,5882,191,193,191,191
+8,NSC_decreasing,215,17,,5882,2,2,2,2
+8,Neuroblast_increasing,215,16,S100a6,5882,154,154,154,154
+8,Neuroblast_decreasing,215,17,H2afx,5882,47,47,47,47
+8,Neuron.Excitatory_increasing,215,9,S100a6,5882,60,60,60,60
+8,Neuron.Excitatory_decreasing,215,2,Fcrls,5882,71,71,71,71
+8,Neuron.Inhibitory_increasing,215,12,,5882,53,53,53,53
+8,Neuron.Inhibitory_decreasing,215,5,,5882,57,57,57,57
+8,Neuron.MSN_increasing,215,17,,5882,92,96,92,92
+8,Neuron.MSN_decreasing,215,4,,5882,50,50,50,50
+8,Neutrophil_increasing,215,10,,5882,65,65,65,65
+8,Neutrophil_decreasing,215,6,Fcrls,5882,95,95,95,95
+8,OPC_increasing,215,17,,5882,142,146,142,142
+8,OPC_decreasing,215,18,Fcrls,5882,74,74,74,74
+8,Oligodendrocyte_increasing,215,28,S100a6,5882,130,130,130,130
+8,Oligodendrocyte_decreasing,215,22,Fcrls Ms4a4b,5882,56,56,56,56
+8,Pericyte_increasing,215,19,S100a6,5882,77,77,77,77
+8,Pericyte_decreasing,215,10,Fcrls,5882,80,80,80,80
+8,T.cell_increasing,215,22,S100a6,5882,34,34,34,34
+8,T.cell_decreasing,215,19,,5882,68,68,68,68
+8,VLMC_increasing,215,2,,5882,38,38,38,38
+8,VLMC_decreasing,215,4,,5882,129,129,129,129
+8,VSMC_increasing,215,6,,5882,37,37,37,37
+8,VSMC_decreasing,215,12,,5882,88,88,88,88
+9,Decreasing Gradual,215,39,H2afx Ms4a4b,5882,120,120,120,120
+9,Midlife Peak,215,38,AC149090.1,5882,19,19,19,19
+9,Increasing Late,215,31,S100a6,5882,128,128,128,128
+9,Increasing Gradual,215,9,,5882,301,301,301,301
+9,Midlife Decrease,215,15,Fcrls,5882,89,89,89,89
+9,Early Peak,215,8,,5882,87,87,87,87
+9,Decreasing Early,215,28,,5882,42,42,42,42
+9,Late Peak,215,14,,5882,29,29,29,29
+9,Midlife Trough,215,33,,5882,228,229,228,228
+11,Neuron-Excitatory_increasing,295,49,S100a6,6878,106,106,106,106
+11,Neuron-Excitatory_decreasing,295,49,Fcrls,6878,104,104,104,104
+11,Neuron-MSN_increasing,295,48,AC149090.1 S100a6,6878,190,190,190,190
+11,Neuron-MSN_decreasing,295,49,Fcrls,6878,118,118,118,118
+11,Astrocyte_increasing,295,48,AC149090.1 S100a6,6878,116,116,116,116
+11,Astrocyte_decreasing,295,49,Fcrls,6878,95,95,95,95
+11,Microglia_increasing,295,48,AC149090.1 S100a6,6878,94,94,94,94
+11,Microglia_decreasing,295,49,Fcrls,6878,127,127,127,127
+11,Oligodendrocyte_increasing,295,49,AC149090.1,6878,111,111,111,111
+11,Oligodendrocyte_decreasing,295,49,Fcrls,6878,120,122,120,120
+11,OPC_increasing,295,50,,6878,91,91,91,91
+11,OPC_decreasing,295,49,Fcrls,6878,172,172,172,172
+11,Endothelial_increasing,295,48,AC149090.1 S100a6,6878,53,53,53,53
+11,Endothelial_decreasing,295,49,Fcrls,6878,99,99,99,99
+11,Pericyte_increasing,295,50,,6878,255,260,255,255
+11,Pericyte_decreasing,295,49,Fcrls,6878,43,43,43,43
+11,VSMC_increasing,295,49,S100a6,6878,53,54,53,53
+11,VSMC_decreasing,295,49,Fcrls,6878,187,188,187,187
+11,Ependymal_increasing,295,50,,6878,122,122,122,122
+11,Ependymal_decreasing,295,50,,6878,58,58,58,58
+11,Neuroblast_increasing,295,49,AC149090.1,6878,138,138,138,138
+11,Neuroblast_decreasing,295,49,Fcrls,6878,44,44,44,44
+11,NSC_increasing,295,48,AC149090.1 H2afx,6878,154,154,154,154
+11,NSC_decreasing,295,50,,6878,35,35,35,35
+11,Macrophage_increasing,295,49,S100a6,6878,71,71,71,71
+11,Macrophage_decreasing,295,48,Fcrls Ms4a4b,6878,90,90,90,90
+11,T cell_increasing,295,24,,6878,32,32,32,32
+11,T cell_decreasing,295,38,,6878,96,96,96,96
+13,Endothelial (Increasing) No VEN,295,86,Ms4a4b,6878,75,75,75,75
+13,Endothelial (Decreasing) No VEN,295,95,AC149090.1,6878,152,152,152,152
+13,Endothelial (Increasing) VEN,295,12,,6878,140,140,140,140
+13,Endothelial (Decreasing) VEN,295,11,,6878,132,132,132,132

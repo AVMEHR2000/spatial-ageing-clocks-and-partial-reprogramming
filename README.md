@@ -108,12 +108,28 @@ In the single-nucleus data, the gene name changed from `Fcrls` to `Fcrl2` betwee
 
 [Methods, results and rerun commands](sun/ALLEN.md) · [Graph audit](sun/results/allen_graphs.csv) · [All Allen point estimates](sun/results/allen_spatial.csv) · [Single-nucleus results](sun/results/allen_nuclei.csv)
 
+### Does grouping also change which cells count as neighbours?
+
+Among 1,091 cells classified as near a T cell, 32 had their nearest T cell in the other cohort. Including the cohort in each section identifier raised the mean standardized difference in relative predicted age from 0.2305 to 0.2550. Changing only how we chose the near and far cells gave 0.2503. The direction stayed the same for each of the seven eligible T-cell comparisons.
+
+![Mean differences in relative predicted age near T cells under different section definitions](sun/results/allen_proximity.png)
+
+Seven of 88 eligible cell-type pairs changed sign across the combined cohorts. Six started within 0.035 of zero. For pericytes near medium spiny neurons, the estimate shifted from +0.201 to −0.155. We selected this example after inspecting the full table. It illustrates how a section label can change a result. We cannot infer a biological interaction from the reversal.
+
+[Two Table S15 benchmarks and donor checks](sun/ALLEN_PROXIMITY.md) · [All pairs](sun/results/allen_proximity_pairs.csv) · [Group membership](sun/results/allen_proximity_membership.csv)
+
+## How much of the paper could we check?
+
+We checked the [five main figures, 12 Extended Data figures, eight supplementary figures and 16 tables](sun/COVERAGE.md#main-figures) against the available evidence. This remains a partial reproduction. We recovered 200 of 242 Table S12 point estimates and 13 of 15 Table S15 effects within the stated tolerances. The archived notebook agrees with all 42 pilot estimates, but the six-section input is missing. Both graph refits recover the directions for NSCs and T cells. Their perturbation counts differ from the paper.
+
+The [verification report and rerun instructions](sun/VERIFICATION.md) separate data reruns, comparisons with saved outputs, and open questions about classification, imaging and imputation.
+
 ## Agreement with the paper
 
 | Published result | What was checked | Agreement |
 | --- | --- | ---: |
-| Tables S3 and S4 | Final counts, ages and slide identifiers | 20 of 20 mice |
-| Figure 1c and Table S6 | Whole-section and regional correlations, p-values and interval bounds | 90 of 90 rows |
+| Tables S3 and S4 | Final counts, ages and slide identifiers | 50 of 50 mice |
+| Figure 1c and Table S6 | Whole-section and regional correlations, p-values and interval bounds | 107 of 107 rows |
 | Table S7 | Spearman correlations, p-values and interval bounds by gene and cell type | 3,960 of 3,960 associations |
 | Figure 2b | Cell and mouse correlations and their 95% interval bounds | 108 of 108 displayed values |
 | Table S10 | Standardized coefficients for the 14 published clocks | 4,200 of 4,200 coefficients |
@@ -124,11 +140,12 @@ In the single-nucleus data, the gene name changed from `Fcrls` to `Fcrl2` betwee
 | Table S14, Figure 4a–b | Near counts, t-statistics and p-values | 252 of 252 rows |
 | Table S14 | Standardized differences and omitted values | 214 estimates and 38 blanks |
 | Table S15, Figure 4c | Coronal mean effects for NSCs and T cells | 2 of 2 estimates |
+| Table S15, Allen | Mean T-cell proximity estimates for both cohorts and controls alone | 2 of 2 within 0.00002 |
 | Table S16 | Numbers of cells near NSCs or T cells | 28 of 28 counts |
 | Supplementary Figure 7b | Ordering by mean proximity effect after filtering | 18 of 18 positions |
 | Figure 5e, k and l | Printed p-values at two significant figures using the tests in the legend | 6 of 6 tests |
 
-These counts cover selected results. For Table S12 we checked 76 of 130 main, 44 of 56 mean-imputation and 52 of 56 filtered estimates. The mean-imputation sheet repeats the ten Allen single-nucleus estimates. The Allen spatial counts use the reconstruction with shared donor and slice labels. For Figure 5e, the paired Wilcoxon test specified in the legend recovers the four displayed STAT1 p-values. The Mann–Whitney test named in the article text produces different values. The [workbook analysis](sun/COVERAGE.md#which-statistical-test-reproduces-figure-5) reports both.
+The [full Table S12 audit](sun/extended/results/s12.csv) includes 88 of 130 main, 56 of 56 mean-imputation and 56 of 56 filtered estimates. The mean sheet repeats ten Allen single-nucleus and eight Ximerakis comparisons. The Allen spatial counts use the reconstruction with shared donor and slice labels. For Figure 5e, the paired Wilcoxon test specified in the legend recovers the four displayed STAT1 p-values. The Mann–Whitney test named in the article text produces different values. The [workbook analysis](sun/COVERAGE.md#which-statistical-test-reproduces-figure-5) reports both.
 
 [Additional verification counts](sun/results/followup_checks.csv) · [Verification criteria](sun/results/agreement.csv) · [Full-cohort coefficients for all 18 clocks](sun/results/coefficients.csv)
 
@@ -201,7 +218,7 @@ The first command normalizes the retained genes, refits all 18 clocks and evalua
 
 ### External validation in Allen et al.
 
-Follow the [Allen instructions](sun/ALLEN.md#reproduce-the-checks) to generate the training references, compare the section definitions and inspect the archived metadata. The [agreement counts](sun/results/allen_checks.csv) cover point estimates only.
+Follow the [Allen instructions](sun/ALLEN.md#reproduce-the-checks) to generate the training references, compare the section definitions and inspect the archived metadata. The [agreement counts](sun/results/allen_checks.csv) cover point estimates only. The [Allen proximity commands](sun/ALLEN_PROXIMITY.md#reproduce-the-analysis) reuse the 300-gene references and compare the two Table S15 entries.
 
 ## Analysis decisions
 
@@ -217,4 +234,4 @@ Follow the [Allen instructions](sun/ALLEN.md#reproduce-the-checks) to generate t
 
 ## Scope
 
-This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. Sun et al. provide four cohorts. The external comparisons use the separate Allen et al. release. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. This release covers selected panels. Other external cohorts, graph neural network perturbations and raw image quantification remain open. The [coverage guide](sun/COVERAGE.md) lists the evidence for each figure and table.
+This computational reproduction uses the authors’ processed measurements, coordinates and cell annotations. Sun et al. provide four cohorts. External analyses include Allen, Ximerakis, Zeng and Kukanja. Cells from one mouse are correlated, so the cell-level intervals in Figure 2b should be interpreted with care. The intervention comparisons measure predicted age. They cannot establish restored cell function or rejuvenation. Open questions include the pilot and injury inputs, exact graph perturbations, imputed pathways and raw image quantification. The [coverage guide](sun/COVERAGE.md) lists the evidence for each figure and table.

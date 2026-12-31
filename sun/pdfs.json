@@ -1,0 +1,12 @@
+{
+  "article.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11798877.1/PMC11798877.1.pdf",
+    "bytes": 74539813,
+    "sha256": "347ce37a37d83ce00919c038b6e6b66c1fb834569a9364051454d16d0d71c48a"
+  },
+  "supp.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11798877.1/41586_2024_8334_MOESM1_ESM.pdf",
+    "bytes": 12167569,
+    "sha256": "4d89d431608a98d79bb476a9dd48c6d689fc9d801ad1828a1ac7a3a13fcf6dad"
+  }
+}

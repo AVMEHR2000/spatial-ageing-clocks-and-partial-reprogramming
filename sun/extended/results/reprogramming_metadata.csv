@@ -1,0 +1,13 @@
+dataset,mouse,age,slide,cohort,cells,table3_final,table4_cells,age_match,slide_match,cohort_match,genes_in_table1,types_in_table5,types_observed
+reprogramming,OC903,29.2,B9,old_notreatment,89194,89194,89194,True,True,True,300,15,15
+reprogramming,OT1084,27.9,B13,old_treatment,85500,85500,85500,True,True,True,300,15,15
+reprogramming,OT1125,27.3,B10,old_treatment,85371,85371,85371,True,True,True,300,15,15
+reprogramming,OC1083,27.9,B13,old_notreatment,89363,89363,89363,True,True,True,300,15,15
+reprogramming,OC1226,25.6,B14,old_notreatment,90004,90004,90004,True,True,True,300,15,15
+reprogramming,YC1990,4.8,B12,young_notreatment,70880,70880,70880,True,True,True,300,15,15
+reprogramming,YC1982,4.9,B12,young_notreatment,72731,72731,72731,True,True,True,300,15,15
+reprogramming,YC1989,4.8,B11,young_notreatment,101192,101192,101192,True,True,True,300,15,15
+reprogramming,YC1975,4.9,B11,young_notreatment,86121,86121,86121,True,True,True,300,15,15
+reprogramming,OT1160,26.5,B14,old_treatment,88644,88644,88644,True,True,True,300,15,15
+reprogramming,OT902,29.2,B9,old_treatment,81967,81967,81967,True,True,True,300,15,15
+reprogramming,OC1138,27.0,B10,old_notreatment,74210,74210,74210,True,True,True,300,15,15
